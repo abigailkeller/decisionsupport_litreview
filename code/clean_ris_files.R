@@ -33,6 +33,7 @@ cleaned_content1 <- unlist(apply(valid_records1, 1, function(x) {
   c(raw_lines1[x[1]:x[2]])
 }))
 
+
 # 5. Write to a new file and read with synthesisr
 writeLines(cleaned_content1, "data/decisionsupport_refs1_clean.ris")
 
@@ -78,6 +79,8 @@ writeLines(cleaned_content2, "data/decisionsupport_refs2_clean.ris")
 ###############
 # deduplicate #
 ###############
+
+library(revtools)
 
 # import bibliographic information
 data <- rbind(
