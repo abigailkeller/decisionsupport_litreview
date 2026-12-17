@@ -1,0 +1,1818 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1617138113000460</prism:url><dc:identifier>doi:10.1016/j.jnc.2013.03.005</dc:identifier><eid>1-s2.0-S1617138113000460</eid><prism:doi>10.1016/j.jnc.2013.03.005</prism:doi><pii>S1617-1381(13)00046-0</pii><dc:title>A predictive diagnostic model for wild sheep (Ovis orientalis) habitat suitability in Iran </dc:title><prism:publicationName>Journal for Nature Conservation</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>16171381</prism:issn><prism:volume>21</prism:volume><prism:issueIdentifier>5</prism:issueIdentifier><prism:startingPage>319</prism:startingPage><prism:endingPage>325</prism:endingPage><prism:pageRange>319-325</prism:pageRange><prism:number>5</prism:number><dc:format>text/xml</dc:format><prism:coverDate>2013-10-31</prism:coverDate><prism:coverDisplayDate>October 2013</prism:coverDisplayDate><prism:copyright>Copyright © 2013 Elsevier GmbH. All rights reserved.</prism:copyright><prism:publisher>Elsevier GmbH.</prism:publisher><dc:creator>Bashari, Hossein</dc:creator><dc:creator>Hemami, Mahmoud-Reza</dc:creator><dc:description>
+                  Wild sheep (Ovis orientalis) as the true ancestor of domestic sheep (Ovis aries) is currently listed as vulnerable (VU) by IUCN. Effective conservation of this species requires collecting all available ecological knowledge into a single framework that could be used for management decision making. Use of Bayesian Belief Networks for such purposes have been advocated over recent decades as this approach can integrate different sources of knowledge and perform comprehensive analyses. We built a decision support tool using BBN to assist in habitat management of wild sheep populations throughout the species’ geographical range. The behaviour of the model was tested using scenario and sensitivity analysis. Habitat security, food and water suitability, and thermal cover were recognised as the main habitat variables determining wild sheep habitat suitability. Integrating the complex interactions between variables, the model can be applied for both diagnostic and predictive analyses answering “what if” and “how” questions. This approach can assist wildlife conservationists for building similar models for other poorly-studied threatened species.
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><dcterms:subject>Bayesian Belief Networks</dcterms:subject><dcterms:subject>Decision support tool</dcterms:subject><dcterms:subject>Habitat suitability</dcterms:subject><dcterms:subject>
+                     Ovis orientalis
+                  </dcterms:subject><dcterms:subject>Wild sheep</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S1617138113000460" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1617138113000460" rel="scidir"/></coredata><objects><object ref="si1" category="thumbnail" type="ALTIMG" multimediatype="GIF image file" mimetype="image/gif" width="319" height="25" size="1201">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-si1.gif?httpAccept=%2A%2F%2A</object><object ref="gr5" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="678" height="474" size="61241">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr5.jpg?httpAccept=%2A%2F%2A</object><object ref="gr4" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="809" height="301" size="51814">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr4.jpg?httpAccept=%2A%2F%2A</object><object ref="gr3" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="715" height="163" size="38985">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr3.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="452" height="375" size="45494">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr2.jpg?httpAccept=%2A%2F%2A</object><object ref="gr1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="376" height="308" size="36858">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr1.jpg?httpAccept=%2A%2F%2A</object><object ref="fx1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="376" height="395" size="63823">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-fx1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr5" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="153" size="4601">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr5.sml?httpAccept=%2A%2F%2A</object><object ref="gr4" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="82" size="4684">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr4.sml?httpAccept=%2A%2F%2A</object><object ref="gr3" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="50" size="1971">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr3.sml?httpAccept=%2A%2F%2A</object><object ref="gr2" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="197" height="164" size="4500">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr2.sml?httpAccept=%2A%2F%2A</object><object ref="gr1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="200" height="164" size="6218">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-gr1.sml?httpAccept=%2A%2F%2A</object><object ref="fx1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="156" height="164" size="9169">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138113000460-fx1.sml?httpAccept=%2A%2F%2A</object></objects><scopus-id>84883307063</scopus-id><scopus-eid>2-s2.0-84883307063</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84883307063" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>273182</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291729</xocs:ssid>
+         <xocs:ssid type="subj">291768</xocs:ssid>
+         <xocs:ssid type="subj">291780</xocs:ssid>
+         <xocs:ssid type="subj">291806</xocs:ssid>
+         <xocs:ssid type="subj">291838</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Journal for Nature Conservation</xocs:srctitle>
+      <xocs:normalized-srctitle>JOURNALFORNATURECONSERVATION</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20130726">2013-07-26</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20130726">2013-07-26</xocs:available-online-date>
+      <xocs:ew-transaction-id>2013-09-07T01:21:57</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S1617138113000460</xocs:eid>
+      <xocs:pii-formatted>S1617-1381(13)00046-0</xocs:pii-formatted>
+      <xocs:pii-unformatted>S1617138113000460</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.jnc.2013.03.005</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.2</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S1617138113X00068</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20150515">2015-05-15T06:59:21.009183-04:00</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20131001</xocs:date-search-begin>
+      <xocs:date-search-end>20131031</xocs:date-search-end>
+      <xocs:year-nav>2013</xocs:year-nav>
+      <xocs:indexeddate epoch="1374796800">2013-07-26T00:00:00Z</xocs:indexeddate>
+      <xocs:articleinfo>articleinfo crossmark dco dateupdated tomb dateloaded datesearch indexeddate issuelist volumelist yearnav articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright dateloadedtxt docsubtype doctype doi eid ewtransactionid hubeid issfirst issn issnnorm itemstage itemtransactionid itemweight openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sortorder srctitle srctitlenorm srctype subheadings volfirst volissue webpdf webpdfpagecount figure table body mmlmath acknowledge affil appendices articletitle auth authfirstini authfull authkeywords authlast primabst ref alllist content subj ssids</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>1617-1381</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>16171381</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="0">false</xocs:crossmark>
+      <xocs:vol-first>21</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>21</xocs:volume>
+      </xocs:volume-list>
+      <xocs:iss-first>5</xocs:iss-first>
+      <xocs:issue-list>
+         <xocs:issue>5</xocs:issue>
+      </xocs:issue-list>
+      <xocs:vol-iss-suppl-text>Volume 21, Issue 5</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>8</xocs:sort-order>
+      <xocs:first-fp>319</xocs:first-fp>
+      <xocs:last-lp>325</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>319</xocs:first-page>
+         <xocs:last-page>325</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201310</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>October 2013</xocs:cover-date-text>
+      <xocs:cover-date-start>2013-10-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2013-10-31</xocs:cover-date-end>
+      <xocs:cover-date-year>2013</xocs:cover-date-year>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2013 Elsevier GmbH. All rights reserved.</xocs:copyright-line>
+      <xocs:normalized-article-title>APREDICTIVEDIAGNOSTICMODELFORWILDSHEEPOVISORIENTALISHABITATSUITABILITYINIRAN</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>BASHARI</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>H</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-section-title>Methods</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-section-title>Species distribution and habitats</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-section-title>Suitability modelling</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-section-title>Conceptual model development</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-section-title>Eliciting probabilities for the model</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-section-title>Results</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-section-title>Discussion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-section-title>Management implications</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgements</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:appendices">
+            <xocs:item-toc-label>Appendix 1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Definitions for nodes and their classes in the suitability for wild sheep BBN model.</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="oref0005"/>
+         <xocs:ref-info refid="sbref0010">
+            <xocs:ref-normalized-surname>BENNETT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>LINKAGESINLANDSCAPEROLECORRIDORSCONNECTIVITYINWILDLIFECONSERVATION</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0015">
+            <xocs:ref-normalized-surname>CAIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>PLANNINGIMPROVEMENTSINNATURALRESOURCESMANAGEMENTGUIDELINESFORBAYESIANNETWORKSSUPPORTPLANNINGMANAGEMENTDEVELOPMENTPROGRAMMESINWATERSECTORBEYOND</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0020">
+            <xocs:ref-normalized-surname>CIRELLI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>74</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>FAOLEGISLATIVESTUDY</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>LEGALTRENDSINWILDLIFEMANAGEMENT</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0025">
+            <xocs:ref-normalized-surname>DARVISHSEFAT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>ATLASPROTECTEDAREASIRAN</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0030">
+            <xocs:ref-normalized-surname>FERNANDEZGIMENEZ</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2000</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1318</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1326</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0035">
+            <xocs:ref-normalized-surname>FISCHER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>101</xocs:ref-first-fp>
+            <xocs:ref-last-lp>103</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0040">
+            <xocs:ref-normalized-surname>HEMAMI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>114</xocs:ref-first-fp>
+            <xocs:ref-last-lp>118</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>ANTELOPESPART4NORTHAFRICAMIDDLEEASTASIA</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>GLOBALANTELOPESURVEYREGIONALACTIONPLANSIRAN</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0045">
+            <xocs:ref-normalized-surname>HIENDLEDER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>893</xocs:ref-first-fp>
+            <xocs:ref-last-lp>904</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0050">
+            <xocs:ref-normalized-surname>HILBORN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1265</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1266</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0055">
+            <xocs:ref-normalized-surname>HOSSEINI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>239</xocs:ref-first-fp>
+            <xocs:ref-last-lp>246</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0060">
+            <xocs:ref-normalized-surname>HOWES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>974</xocs:ref-first-fp>
+            <xocs:ref-last-lp>983</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0065"/>
+         <xocs:ref-info refid="sbref0070">
+            <xocs:ref-normalized-surname>KOLAHI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>750</xocs:ref-first-fp>
+            <xocs:ref-last-lp>765</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0075"/>
+         <xocs:ref-info refid="sbref0080">
+            <xocs:ref-normalized-surname>MALEKINAJAFABADI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1</xocs:ref-first-fp>
+            <xocs:ref-last-lp>13</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0085">
+            <xocs:ref-normalized-surname>MALEKIAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>FUNDAMENTALSCONSERVATIONBIOLOGY</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0090">
+            <xocs:ref-normalized-surname>MARCOT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>29</xocs:ref-first-fp>
+            <xocs:ref-last-lp>42</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0095">
+            <xocs:ref-normalized-surname>MARCOT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>3063</xocs:ref-first-fp>
+            <xocs:ref-last-lp>3074</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0100">
+            <xocs:ref-normalized-surname>MARTIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>266</xocs:ref-first-fp>
+            <xocs:ref-last-lp>280</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>T</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0105"/>
+         <xocs:ref-info refid="oref0110"/>
+         <xocs:ref-info refid="sbref0115">
+            <xocs:ref-normalized-surname>PAHLEVANI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2004</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1</xocs:ref-first-fp>
+            <xocs:ref-last-lp>8</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0120"/>
+         <xocs:ref-info refid="sbref0125">
+            <xocs:ref-normalized-surname>SMITH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>333</xocs:ref-first-fp>
+            <xocs:ref-last-lp>347</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0130"/>
+         <xocs:ref-info refid="sbref0135">
+            <xocs:ref-normalized-surname>VALDEZ</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1978</xocs:ref-pub-year>
+            <xocs:ref-first-fp>56</xocs:ref-first-fp>
+            <xocs:ref-last-lp>72</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0140">
+            <xocs:ref-normalized-surname>VANBEEST</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>723</xocs:ref-first-fp>
+            <xocs:ref-last-lp>735</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0145">
+            <xocs:ref-normalized-surname>ZIAIE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>FIELDGUIDEMAMMALSIRAN</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>BASHARIX2013X319</xocs:refkey3>
+         <xocs:refkey4lp>BASHARIX2013X319X325</xocs:refkey4lp>
+         <xocs:refkey4ai>BASHARIX2013X319XH</xocs:refkey4ai>
+         <xocs:refkey5>BASHARIX2013X319X325XH</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+      </xocs:open-access>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S1617-1381(13)00046-0</xocs:pii-formatted>
+         <xocs:pii-unformatted>S1617138113000460</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S1617138113000460</xocs:eid>
+         <xocs:doi>10.1016/j.jnc.2013.03.005</xocs:doi>
+         <xocs:cid>273182</xocs:cid>
+         <xocs:timestamp>2013-09-06T23:42:01.527672-04:00</xocs:timestamp>
+         <xocs:cover-date-start>2013-10-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2013-10-31</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/MAIN/application/pdf/9550761463055889af2a28cdafc455b9/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/MAIN/application/pdf/9550761463055889af2a28cdafc455b9/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>1389010</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>7</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S1617138113000460-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/PREVIEW/image/png/e2b0f4a4dd5631bdf52ccc858d6bd643/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/PREVIEW/image/png/e2b0f4a4dd5631bdf52ccc858d6bd643/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>62752</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-si1.gif</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/STRIPIN/image/gif/af27d0c92550abf7f9d97ed0be98f78a/si1.gif</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/STRIPIN/image/gif/af27d0c92550abf7f9d97ed0be98f78a/si1.gif</xocs:ucs-locator>
+               <xocs:file-basename>si1</xocs:file-basename>
+               <xocs:filename>si1.gif</xocs:filename>
+               <xocs:extension>gif</xocs:extension>
+               <xocs:filesize>1201</xocs:filesize>
+               <xocs:pixel-height>25</xocs:pixel-height>
+               <xocs:pixel-width>319</xocs:pixel-width>
+               <xocs:attachment-type>ALTIMG</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr5.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr5/DOWNSAMPLED/image/jpeg/48e9bdc3672c5794fcefade787f040c9/gr5.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr5/DOWNSAMPLED/image/jpeg/48e9bdc3672c5794fcefade787f040c9/gr5.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>61241</xocs:filesize>
+               <xocs:pixel-height>474</xocs:pixel-height>
+               <xocs:pixel-width>678</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr4.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr4/DOWNSAMPLED/image/jpeg/d99242da6f397bda960d377f5b8b5cbe/gr4.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr4/DOWNSAMPLED/image/jpeg/d99242da6f397bda960d377f5b8b5cbe/gr4.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>51814</xocs:filesize>
+               <xocs:pixel-height>301</xocs:pixel-height>
+               <xocs:pixel-width>809</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr3.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr3/DOWNSAMPLED/image/jpeg/c2fbb8634d8c7e87f8b8d7340e5bfb53/gr3.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr3/DOWNSAMPLED/image/jpeg/c2fbb8634d8c7e87f8b8d7340e5bfb53/gr3.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>38985</xocs:filesize>
+               <xocs:pixel-height>163</xocs:pixel-height>
+               <xocs:pixel-width>715</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr2.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr2/DOWNSAMPLED/image/jpeg/0284c8c5a9a11dcbc716639589406036/gr2.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr2/DOWNSAMPLED/image/jpeg/0284c8c5a9a11dcbc716639589406036/gr2.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>45494</xocs:filesize>
+               <xocs:pixel-height>375</xocs:pixel-height>
+               <xocs:pixel-width>452</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr1/DOWNSAMPLED/image/jpeg/6ab5e25be799f07f099fc462be9ec644/gr1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr1/DOWNSAMPLED/image/jpeg/6ab5e25be799f07f099fc462be9ec644/gr1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>36858</xocs:filesize>
+               <xocs:pixel-height>308</xocs:pixel-height>
+               <xocs:pixel-width>376</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-fx1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/fx1/DOWNSAMPLED/image/jpeg/5d3ac6b52caba26a8bca2f086877f782/fx1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/fx1/DOWNSAMPLED/image/jpeg/5d3ac6b52caba26a8bca2f086877f782/fx1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>fx1</xocs:file-basename>
+               <xocs:filename>fx1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>63823</xocs:filesize>
+               <xocs:pixel-height>395</xocs:pixel-height>
+               <xocs:pixel-width>376</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr5.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr5/THUMBNAIL/image/gif/384b2b6eb9dafdc03eca701d153c47cd/gr5.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr5/THUMBNAIL/image/gif/384b2b6eb9dafdc03eca701d153c47cd/gr5.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>4601</xocs:filesize>
+               <xocs:pixel-height>153</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr4.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr4/THUMBNAIL/image/gif/b6a81407d66d5f3e422d4ce0041e3a35/gr4.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr4/THUMBNAIL/image/gif/b6a81407d66d5f3e422d4ce0041e3a35/gr4.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>4684</xocs:filesize>
+               <xocs:pixel-height>82</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr3.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr3/THUMBNAIL/image/gif/51aea42c659f4142b5e52b6a122e1482/gr3.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr3/THUMBNAIL/image/gif/51aea42c659f4142b5e52b6a122e1482/gr3.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>1971</xocs:filesize>
+               <xocs:pixel-height>50</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr2.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr2/THUMBNAIL/image/gif/27d57029ded7c79983930b348a48a292/gr2.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr2/THUMBNAIL/image/gif/27d57029ded7c79983930b348a48a292/gr2.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>4500</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>197</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-gr1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/gr1/THUMBNAIL/image/gif/d9daa84f6d75d5edd59de9c5e05eaa06/gr1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/gr1/THUMBNAIL/image/gif/d9daa84f6d75d5edd59de9c5e05eaa06/gr1.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>6218</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>200</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138113000460-fx1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138113000460/fx1/THUMBNAIL/image/gif/a1c8d21d41c77357151e963ec239caca/fx1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138113000460/fx1/THUMBNAIL/image/gif/a1c8d21d41c77357151e963ec239caca/fx1.sml</xocs:ucs-locator>
+               <xocs:file-basename>fx1</xocs:file-basename>
+               <xocs:filename>fx1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>9169</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>156</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" version="5.2" xml:lang="en" docsubtype="fla">
+         <item-info>
+            <jid>JNC</jid>
+            <aid>25293</aid>
+            <ce:pii>S1617-1381(13)00046-0</ce:pii>
+            <ce:doi>10.1016/j.jnc.2013.03.005</ce:doi>
+            <ce:copyright type="full-transfer" year="2013">Elsevier GmbH</ce:copyright>
+         </item-info>
+         <ce:floats>
+            <ce:figure id="fig0005">
+               <ce:label>Fig. 1</ce:label>
+               <ce:caption id="cap0005">
+                  <ce:simple-para id="spar0010" view="all">Iran's protected areas containing wild sheep.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr1"/>
+            </ce:figure>
+            <ce:figure id="fig0010">
+               <ce:label>Fig. 2</ce:label>
+               <ce:caption id="cap0010">
+                  <ce:simple-para id="spar0015" view="all">Steps used to build a predictive Bayesian Belief Network model for wild sheep habitat suitability.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr2"/>
+            </ce:figure>
+            <ce:figure id="fig0015">
+               <ce:label>Fig. 3</ce:label>
+               <ce:caption id="cap0015">
+                  <ce:simple-para id="spar0020" view="all">Framework used to construct an influence diagram for wild sheep habitat suitability. The model shows the cause and effect relationships between ‘main habitat variables’ including food suitability, habitat security, thermal cover and a number of ‘key environmental variables’ with suitability for wild sheep.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr3"/>
+            </ce:figure>
+            <ce:figure id="fig0020">
+               <ce:label>Fig. 4</ce:label>
+               <ce:caption id="cap0020">
+                  <ce:simple-para id="spar0025" view="all">Suitability for wild sheep in the form of a Bayesian Belief Network for prediction. Each node in the model has a number of states (for example high and low for habitat security), which allows analysis of different scenarios of the input (or parent) nodes to the output (or child) node (suitability for wild sheep). A scenario (season is ‘spring’, slope is ‘moderate’, habitat protection is ‘yes’, drought is ‘no’, distance to watering point is ‘fair’ and distance to mountain is ‘near’) has been inserted by selecting particular states for the nodes shaded grey. Under this scenario the model is predicting the most likely suitability for wild sheep to “high” (80%).</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr4"/>
+            </ce:figure>
+            <ce:figure id="fig0025">
+               <ce:label>Fig. 5</ce:label>
+               <ce:caption id="cap0025">
+                  <ce:simple-para id="spar0030" view="all">Sensitivity analysis of child nodes to variations in their parent nodes. The effect of parent nodes on child nodes (consist of CPTs) are shown in the graph for each child node. The horizontal axes represent the amount of anthropy reduction based on mutual information in the sensitivity of the selected nodes due to finding at other nodes.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr5"/>
+            </ce:figure>
+            <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="tbl0010" frame="none" rowsep="0" colsep="0">
+               <ce:label>Table 1</ce:label>
+               <ce:caption id="cap0030">
+                  <ce:simple-para id="spar0035" view="all">Summary of sensitivity analysis performed on the habitat suitability and main habitat variables of the BBN model. The order of variables and their entropy reduction indicated the “mutual information” or their importance level. Variables with similar distance to the target variable (habitat suitability) are shown with the same shading (dark grey: main habitat variables; light grey: key environmental variables directly connected to main habitat variables; and no shading: outer key environmental variables).</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="fx1"/>
+               <ce:legend>
+                  <ce:simple-para id="spar0040" view="all">Sensitivity was calculated as (<ce:cross-ref id="crf0005" refid="bib0095">Marcot et al. 2006</ce:cross-ref>): <mml:math altimg="si1.gif" overflow="scroll">
+                        <mml:mrow>
+                           <mml:mi>I</mml:mi>
+                           <mml:mo>=</mml:mo>
+                           <mml:mi>H</mml:mi>
+                           <mml:mo stretchy="false">(</mml:mo>
+                           <mml:mi>Q</mml:mi>
+                           <mml:mo stretchy="false">)</mml:mo>
+                           <mml:mo>−</mml:mo>
+                           <mml:mi>H</mml:mi>
+                           <mml:mo stretchy="false">(</mml:mo>
+                           <mml:mi>Q</mml:mi>
+                           <mml:mo>|</mml:mo>
+                           <mml:mi>F</mml:mi>
+                           <mml:mo stretchy="false">)</mml:mo>
+                           <mml:mo>=</mml:mo>
+                           <mml:msub>
+                              <mml:mo>∑</mml:mo>
+                              <mml:mi>q</mml:mi>
+                           </mml:msub>
+                           <mml:mrow>
+                              <mml:msub>
+                                 <mml:mo>∑</mml:mo>
+                                 <mml:mi>f</mml:mi>
+                              </mml:msub>
+                              <mml:mrow>
+                                 <mml:mfrac>
+                                    <mml:mrow>
+                                       <mml:mi>P</mml:mi>
+                                       <mml:mo stretchy="false">(</mml:mo>
+                                       <mml:mi>q</mml:mi>
+                                       <mml:mo>,</mml:mo>
+                                       <mml:mi>f</mml:mi>
+                                       <mml:mo stretchy="false">)</mml:mo>
+                                       <mml:msub>
+                                          <mml:mrow>
+                                             <mml:mi>log</mml:mi>
+                                          </mml:mrow>
+                                          <mml:mn>2</mml:mn>
+                                       </mml:msub>
+                                       <mml:mo stretchy="false">[</mml:mo>
+                                       <mml:mi>P</mml:mi>
+                                       <mml:mo stretchy="false">(</mml:mo>
+                                       <mml:mi>q</mml:mi>
+                                       <mml:mo>,</mml:mo>
+                                       <mml:mi>f</mml:mi>
+                                       <mml:mo stretchy="false">)</mml:mo>
+                                       <mml:mo stretchy="false">]</mml:mo>
+                                    </mml:mrow>
+                                    <mml:mrow>
+                                       <mml:mi>P</mml:mi>
+                                       <mml:mo stretchy="false">(</mml:mo>
+                                       <mml:mi>q</mml:mi>
+                                       <mml:mo stretchy="false">)</mml:mo>
+                                       <mml:mi>P</mml:mi>
+                                       <mml:mo stretchy="false">(</mml:mo>
+                                       <mml:mi>f</mml:mi>
+                                       <mml:mo stretchy="false">)</mml:mo>
+                                    </mml:mrow>
+                                 </mml:mfrac>
+                              </mml:mrow>
+                           </mml:mrow>
+                        </mml:mrow>
+                     </mml:math>, where <ce:italic>I</ce:italic> is the expected reduction in mutual information of <ce:italic>Q</ce:italic> (measured in information bits), <ce:italic>H</ce:italic>(<ce:italic>Q</ce:italic>) is the entropy of <ce:italic>Q</ce:italic> with <ce:italic>q</ce:italic> states before any new findings, and <ce:italic>H</ce:italic>(<ce:italic>Q|F</ce:italic>) is the entropy of <ce:italic>Q</ce:italic> after new finding from node <ce:italic>F</ce:italic> with <ce:italic>f</ce:italic> states.</ce:simple-para>
+               </ce:legend>
+            </ce:table>
+         </ce:floats>
+         <head>
+            <ce:title id="tit0005">A predictive diagnostic model for wild sheep (<ce:italic>Ovis orientalis</ce:italic>) habitat suitability in Iran</ce:title>
+            <ce:author-group id="aug0005">
+               <ce:author id="aut0005">
+                  <ce:given-name>Hossein</ce:given-name>
+                  <ce:surname>Bashari</ce:surname>
+               </ce:author>
+               <ce:author id="aut0010">
+                  <ce:given-name>Mahmoud-Reza</ce:given-name>
+                  <ce:surname>Hemami</ce:surname>
+                  <ce:cross-ref id="crf0010" refid="cor0005">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="aff0005">
+                  <ce:textfn>Department of Natural Resources, Isfahan University of Technology, Isfahan 84156-83111, Iran</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Department of Natural Resources, Isfahan University of Technology</sa:organization>
+                     <sa:city>Isfahan</sa:city>
+                     <sa:postal-code>84156-83111</sa:postal-code>
+                     <sa:country>Iran</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:correspondence id="cor0005">
+                  <ce:label>⁎</ce:label>
+                  <ce:text>Corresponding author. Tel.: +98 311 3913576; fax: +98 311 3912840.</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="20" month="5" year="2012"/>
+            <ce:date-revised day="2" month="2" year="2013"/>
+            <ce:date-accepted day="24" month="3" year="2013"/>
+            <ce:abstract id="abs0005" view="all" class="author"><ce:abstract-sec id="abst0005" view="all">
+                  <ce:simple-para id="spar0005" view="all">Wild sheep (<ce:italic>Ovis orientalis</ce:italic>) as the true ancestor of domestic sheep (<ce:italic>Ovis aries</ce:italic>) is currently listed as vulnerable (VU) by IUCN. Effective conservation of this species requires collecting all available ecological knowledge into a single framework that could be used for management decision making. Use of Bayesian Belief Networks for such purposes have been advocated over recent decades as this approach can integrate different sources of knowledge and perform comprehensive analyses. We built a decision support tool using BBN to assist in habitat management of wild sheep populations throughout the species’ geographical range. The behaviour of the model was tested using scenario and sensitivity analysis. Habitat security, food and water suitability, and thermal cover were recognised as the main habitat variables determining wild sheep habitat suitability. Integrating the complex interactions between variables, the model can be applied for both diagnostic and predictive analyses answering “what if” and “how” questions. This approach can assist wildlife conservationists for building similar models for other poorly-studied threatened species.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:keywords id="kwd0005" class="keyword" view="all">
+               <ce:section-title id="sect0010">Keywords</ce:section-title>
+               <ce:keyword id="kw0005">
+                  <ce:text>Bayesian Belief Networks</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0010">
+                  <ce:text>Decision support tool</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0015">
+                  <ce:text>Habitat suitability</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0020">
+                  <ce:text>
+                     <ce:italic>Ovis orientalis</ce:italic>
+                  </ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0025">
+                  <ce:text>Wild sheep</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="sec0005" view="all">
+                  <ce:section-title id="sect0015">Introduction</ce:section-title>
+                  <ce:para id="par0005" view="all">Successful wildlife management, including conservation and recovery plans, requires a comprehensive understanding of wildlife population and environmental variables in the face of uncertainty. Applying decision support tools to threatened species can facilitate adaptive conservation. Wild sheep or mouflon (<ce:italic>Ovis orientalis</ce:italic> Gmelin, 1774) populations have been decreasing both in size and geographical range in Iran. Poaching, habitat destruction and competition from livestock have been recognised as the main causes of population decline (<ce:cross-ref id="crf0015" refid="bib0130">Valdez 2008</ce:cross-ref>). As a consequence, IUCN has determined the conservation status of this species as Vulnerable (A2 cde) since 1996. Wild sheep is distributed from Turkey to Kazakhstan in the north, to Iran, Pakistan and India in the south. Iran, as the central distribution zone of the species, holds a significant part of the species abundance and genetic diversity (<ce:cross-ref id="crf0020" refid="bib0135">Valdez et al. 1978</ce:cross-ref>). <ce:italic>O. orientalis</ce:italic> is recognised as the true ancestor of domestic sheep (<ce:italic>O. aries</ce:italic>) (<ce:cross-ref id="crf0025" refid="bib0045">Hiendleder et al. 2002</ce:cross-ref>) and has the potential to cross-breed with its domestic descendant (<ce:cross-ref id="crf0030" refid="bib0055">Hosseini et al. 2009</ce:cross-ref>). This represents both the conservation importance of the species and the associated hybridisation risk. Due to the degradation of habitat and the presence of different threats in most parts of the species’ distribution range, Asiatic mouflon rarely occurs outside the Iranian protected areas.</ce:para>
+                  <ce:para id="par0010" view="all">Conservation and management of wildlife populations in Iran have hitherto mostly relied on protection of areas where the species of interest occurs. Knowledge of ungulate ecology is incomplete and chiefly exists as personal experiences of field biologists and wildlife experts. The unavailability of reliable data and scientific knowledge at the time of decision making by wildlife managers and policy makers are among the reasons for the failure of conservation programmes. There is an urgent need to collect and combine the available information to provide a base for adaptive management of threatened species particularly when their ecology is not thoroughly studied.</ce:para>
+                  <ce:para id="par0015" view="all">Scientific knowledge is the result of research questions, testing hypothesis and publishing the results and conclusions in books, databases and journals. This sort of knowledge is usually scarce for wildlife species occurring in developing countries. To fill in data gaps, experiential knowledge of wildlife experts and local opinions could be another source of valuable information. This is often not formally documented, but still has great value for management. Traditional ecological knowledge of local experts comes from years of experience through testing of different strategies (<ce:cross-ref id="crf0035" refid="bib0030">Fernandez-Gimenez 2000</ce:cross-ref>). This knowledge is orally transferred through the generations and is continually adapted as socio-economic and environmental conditions are changing (<ce:cross-ref id="crf0040" refid="bib0005">Bashari 2006</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0020" view="all">Management of wildlife species in such situations requires comprehensive analyses taking all existing relevant ecological information from different sources into account, while determining the uncertainty in the analyses. Bayesian Belief Network (BBN), which is a graphical model that incorporates probabilistic relationships among variables of interest, provides the opportunity for such analyses. BBNs also offer a visual tool for communicating the uncertainty associated with potential management outcomes to conservation practitioners and decision makers, and they can also be readily updated as new evidence becomes available. The importance of applying past experiences and expert knowledge for decision making in wildlife management have been previously acknowledged (<ce:cross-refs id="crfs0005" refid="bib0015 bib0100 bib0125">Cain 2001; Martin et al. 2005; Smith et al. 2007</ce:cross-refs>). Also the practical guidelines for developing, testing and revising BBNs for wildlife and ecological assessment have been provided (<ce:cross-ref id="crf0045" refid="bib0095">Marcot et al. 2006</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0025" view="all">Wildlife conservationists often rely on empirical knowledge as a basis for their management programmes. However, managers frequently face situations where urgent decision making is unavoidable. The empirical knowledge gained by managers can potentially be used in adaptive management approaches. Using available information on the species ecology including published literature, unpublished data and expert knowledge, we built a general predictive diagnostic BBN model as a decision-making support tool for managing wild sheep populations throughout the species geographical range. The developed model also provides information on the environmental factors influencing wild sheep habitat suitability and may be adapted for particular populations or other related ungulate species.</ce:para>
+               </ce:section>
+               <ce:section id="sec0010" view="all">
+                  <ce:section-title id="sect0020">Methods</ce:section-title>
+                  <ce:section id="sec0015" view="all">
+                     <ce:section-title id="sect0025">Species distribution and habitats</ce:section-title>
+                     <ce:para id="par0030" view="all">In Iran, wild sheep generally inhabit arid and semi-arid mountains, foothills and rolling steppes, and occur in contrasting climates from the cold heights of the Alborz and Zagros Mountains to the relatively hot and humid rocky shores of the Persian Gulf (<ce:cross-ref id="crf0050" refid="bib0145">Ziaie 2008</ce:cross-ref>) (<ce:cross-ref id="crf0055" refid="fig0005">Fig. 1</ce:cross-ref>
+                        <ce:float-anchor refid="fig0005"/>). The mean annual precipitation in areas of occupancy of the species in Iran ranges approximately from 100<ce:hsp sp="0.25"/>mm in the central desert to more than 400<ce:hsp sp="0.25"/>mm in the northern and north-western part of the country (<ce:cross-ref id="crf0060" refid="bib0025">Darvishsefat 2006</ce:cross-ref>). Plant species such as <ce:italic>Artemisia</ce:italic> spp. and <ce:italic>Astragalus</ce:italic> spp. can be seen in most of the distribution range of the species (<ce:cross-ref id="crf0065" refid="bib0110">Pabot 1967</ce:cross-ref>). The main predators of Asiatic mouflon are grey wolf (<ce:italic>Canis lupus</ce:italic>) and leopard (<ce:italic>Panthera pardus</ce:italic>), which occurs sporadically in wild sheep habitats (<ce:cross-ref id="crf0070" refid="bib0145">Ziaie 2008</ce:cross-ref>).</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0020" view="all">
+                     <ce:section-title id="sect0030">Suitability modelling</ce:section-title>
+                     <ce:para id="par0035" view="all">The development of the habitat suitability model involved two main steps. First, a conceptual model (influence diagram) was developed and it was converted into a predictive BBN model. Secondly, the behaviour of the model was tested using scenario and sensitivity analysis (<ce:cross-ref id="crf0075" refid="fig0010">Fig. 2</ce:cross-ref>
+                        <ce:float-anchor refid="fig0010"/>). The details of each step are explained further below.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0025" view="all">
+                     <ce:section-title id="sect0035">Conceptual model development</ce:section-title>
+                     <ce:para id="par0040" view="all">Developing an influence diagram was the main purpose of this step. An influence diagram is a generalisation of Bayesian networks representing the system variables and the links between them, which assist in understanding the relationships between the system variables. In the influence diagram the key environmental variables believed to affect the wild sheep habitat suitability were captured. The suitable habitat for wild sheep is defined as an area, which offers food, security and thermal cover for feeding, mating and avoidance of predators.</ce:para>
+                     <ce:para id="par0045" view="all">Initially, we constructed a draft influence diagram based on a comprehensive literature review on wild sheep habitat suitability (e.g. <ce:cross-refs id="crfs0010" refid="bib0065 bib0075 bib0080 bib0115 bib0120 bib0145">Kermani Alghoreishi 2002; Maleki-Najafabadi 2008; Maleki-Najafabadi et al. 2010; Pahlevani 2004; Shams-Esfanabad 2010; Ziaie 2008</ce:cross-refs>). We followed <ce:cross-ref id="crf0080" refid="bib0090">Marcot et al. (2001)</ce:cross-ref> and <ce:cross-ref id="crf0085" refid="bib0125">Smith et al. (2007)</ce:cross-ref> for drafting the influence diagram. In the next stage, follow up workshops were conducted with three experts who had conducted long term research on a population of wild sheep (excluding the authors) to elicit their expert knowledge. The influence diagram was then modified according to the experts’ opinions. According to the level of available information, an appropriate number of states were selected for each node (variable) in the influence diagram (e.g. for ‘habitat security’ we used “high” and “low”) to ensure the desired precision and accuracy (<ce:cross-ref id="crf0090" refid="bib0090">Marcot et al. 2001</ce:cross-ref>). The states of the nodes allow running different possible scenarios by populating parent nodes. The influence diagram contained causal influence of the ‘key environmental variables’ on ‘main habitat variables’ and ‘main habitat variables’ on ‘habitat suitability’ (<ce:cross-ref id="crf0095" refid="fig0015">Fig. 3</ce:cross-ref>
+                        <ce:float-anchor refid="fig0015"/>).</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0030" view="all">
+                     <ce:section-title id="sect0040">Eliciting probabilities for the model</ce:section-title>
+                     <ce:para id="par0050" view="all">In the next step, the revised influence diagram was converted into a BBN using Netica software (<ce:cross-ref id="crf0100" refid="bib0105">Norsys Software Corporation 2008</ce:cross-ref>). Each node (variable) was converted to a set of discrete states, and arrows were used to represent cause and effects relationships between the variables. Conditional Probability Tables (CPTs) were then adjusted to explain the strength of the dependencies between the variables.</ce:para>
+                     <ce:para id="par0055" view="all">The amount of available published information about wild sheep suitability models was not adequate to extract measured probabilities for all available scenarios and could only be obtained from long-term studies. To produce a predictive model, the CPTs in the influence diagram were therefore populated using the available documented information and subjective probability estimates obtained from wildlife scientists who participated in building the influence diagram.</ce:para>
+                     <ce:para id="par0060" view="all">A CPT calculator was used in the probability elicitation process to check for logical consistency of the probabilities (<ce:cross-ref id="crf0105" refid="bib0015">Cain 2001</ce:cross-ref>). The CPT calculator works by reducing a CPT to the minimum number of scenarios for which probabilities need to be estimated. These scenarios allow the CPT calculator to determine the relative influence of each factor on the probability of outcomes. Once probabilities for these scenarios are elicited, the calculator checks for logical consistency and interpolates probabilities for all scenarios in the CPT.</ce:para>
+                     <ce:para id="par0065" view="all">To test the behaviour of the completed BBN model, two kinds of sensitivity analysis were performed: (1) a comprehensive sensitivity analysis incorporating all the variables used in the model; (2) sensitivity analyses separately for the main child nodes (variables directly influenced by their immediate neighbour variables). The results of either of these sensitivity analyses were then compared with the expectations of wildlife experts involved in the probability elicitation process to validate the model's behaviour. The measure of sensitivity used was entropy reduction (<ce:cross-ref id="crf0110" refid="bib0095">Marcot et al. 2006</ce:cross-ref>). We used an iterative process and if the results of sensitivity analysis did not meet the experts’ expectations, the conditional probability tables were readjusted accordingly. This process continued until they agreed on the relative order of influence of key environmental variables on main habitat variables and main habitat variables on habitat suitability.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec0035" view="all">
+                  <ce:section-title id="sect0045">Results</ce:section-title>
+                  <ce:para id="par0070" view="all">The developed model contains key environmental variables, main habitat variables and habitat suitability nodes (<ce:cross-ref id="crf0115" refid="fig0020">Fig. 4</ce:cross-ref>
+                     <ce:float-anchor refid="fig0020"/>). In the diagram, habitat security, food and water suitability, and thermal cover are considered as the main habitat variables determining wild sheep habitat suitability. The states and the definitions for each node in the influence diagram are presented in <ce:cross-ref id="crf0120" refid="sec0050">Appendix 1</ce:cross-ref>.</ce:para>
+                  <ce:para id="par0075" view="all">As an example for a prediction through the process of a “what if analysis” environmental and habitat variables for Ghamishlou Wildlife Refuge (32°_430′ N, 50°_520′ E) in spring 2012 is provided in <ce:cross-ref id="crf0125" refid="fig0020">Fig. 4</ce:cross-ref>. Being in the spring season, there is very low chance of snow (2%) as well as livestock grazing (10%), while forage condition is more likely to be favourable. Having this setting and considering the fair condition of wind in this season (60%), the thermal cover will be in good condition (88%). In spring when there is no drought and the distance to watering points is fair, watering point availability is also more likely to be in good condition. Snow effect, elevational gradient distance to mountain, and slope, all influence the predation risk. Inserting Ghamishlou key environmental variables in the model, a low predation risk is resulted (73.9%). As the refuge is protected the accessibility is moderate, and considering a low predation risk, habitat security happens to be rather high (82.4%). Good condition for watering point availability (90%) and favourite forage condition (93.5%) lead to good food and water suitability (86.1%). Under this scenario the model is predicting the most likely suitability for wild sheep as being high (80%).</ce:para>
+                  <ce:para id="par0080" view="all">The model can also be used in diagnosis mode to answer “how” questions. For instance, the model may be applied to answer ‘how might the suitability of a particular habitat be poor’? This condition is most likely if habitat security is low, and forage condition is rather unfavourable. The model also shows that livestock grazing reduce food and water suitability.</ce:para>
+                  <ce:para id="par0085" view="all">The sensitivity analysis suggests that habitat security is the most important habitat variable influencing wild sheep habitat suitability (<ce:cross-ref id="crf0130" refid="tbl0010">Table 1</ce:cross-ref>
+                     <ce:float-anchor refid="tbl0010"/>). The results of sensitivity analysis on child nodes are summarised in <ce:cross-ref id="crf0135" refid="fig0025">Fig. 5</ce:cross-ref>
+                     <ce:float-anchor refid="fig0025"/>. This figure highlights the relative influence of input nodes on habitat variables by showing the amount of anthropy reduction caused by changing the probability of parent nodes classes. Again, habitat security (determined mainly by habitat protection) arises as the most influential factor on wild sheep habitat suitability. Thermal cover and food and water suitability as the second order important factors have the same influence on habitat suitability. Distance to mountain has more influence on predator risk than slope, snow effect and elevational gradient. When performing overall sensitivity analysis as presented in <ce:cross-ref id="crf0140" refid="tbl0010">Table 1</ce:cross-ref>, main habitat variables receive a higher importance level on average (mean anthropy reduction<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.191) compared to directly connected key environmental variables to main habitat variables (mean anthropy reduction<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.031) and outer key environmental variables (mean anthropy reduction<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.018), as the key environmental variables have less or no parent nodes inputting influential weights to them. Performing sensitivity analysis separately for each child node as presented in <ce:cross-ref id="crf0145" refid="fig0025">Fig. 5</ce:cross-ref>, indicates the importance level of the proximate parent nodes of a given child node without diluting the influence of outer nodes.</ce:para>
+               </ce:section>
+               <ce:section id="sec0040" view="all">
+                  <ce:section-title id="sect0050">Discussion</ce:section-title>
+                  <ce:para id="par0090" view="all">According to the sensitivity analysis, habitat security (determined by habitat protection, accessibility and predation risk) is the main determinant of site appropriateness for wild sheep. Habitat protection was recognised as the most important factor determining habitat security. The importance of habitat protection is discussed further in section on management implications. Following habitat protection, accessibility of wild sheep habitats to human interference is another crucial factor determining the habitat security. The increasing trend of road and highway construction has increased the accessibility to the wild sheep habitats and decreased habitat security. Apart from increasing accessibility, roads cause more disturbances and fragment habitats. In addition, protected areas with a higher ratio of perimeter to area are more accessible to human interferences (<ce:cross-ref id="crf0150" refid="bib0010">Bennett 2003</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0095" view="all">Predators such as grey wolf, leopard, lynx and feral dogs are reported to prey on wild sheep (<ce:cross-ref id="crf0155" refid="bib0145">Ziaie 2008</ce:cross-ref>). Distance to escape terrain has more influence on predator risk than slope, snow and elevation. Wild sheep occasionally move to foothills for grazing in early spring (<ce:cross-ref id="crf0160" refid="bib0145">Ziaie 2008</ce:cross-ref>). The risk of predation is highest in the plains for this mountainous species. Slope is also closely related to escape terrain, but as long as the species is within the mountains, the escape terrain is accessible. The effect of snow is seasonal. In most parts of the distribution range of the species, the snow may cover the habitat for only a couple of months.</ce:para>
+                  <ce:para id="par0100" view="all">Next to habitat security, the sensitivity analysis suggests that thermal cover and food and water suitability have the same influence on habitat suitability. Thermal cover is determined by season, wind and geographic aspects. There is a trade off between loss of energy (thermal cover) and energy intake (food availability) (<ce:cross-ref id="crf0165" refid="bib0140">Van Beest et al. 2012</ce:cross-ref>). As there was no evidence about the importance of one of these factors (food availability and thermal cover) over the other, they received the same weight in the model.</ce:para>
+                  <ce:para id="par0105" view="all">Factors such as forage condition, presence of snow, livestock grazing and dominant winds alter with season. Other factors including thermal cover, elevational gradient and water availability are more dependent on the species habitat requirements, which change with season. For instance, the frequency of visiting water-points increases as the weather gets warmer (<ce:cross-ref id="crf0170" refid="bib0080">Maleki-Najafabadi et al. 2010</ce:cross-ref>). Similarly, <ce:cross-ref id="crf0175" refid="bib0120">Shams-Esfanabad (2010)</ce:cross-ref> revealed that the preferred elevation and geographic aspect and generally the distribution of suitable habitats of wild sheep change by season.</ce:para>
+               </ce:section>
+               <ce:section id="sec0045" view="all">
+                  <ce:section-title id="sect0055">Management implications</ce:section-title>
+                  <ce:para id="par0110" view="all">This study confirmed the importance of protected areas for conserving wild sheep populations. In Eurasia, wild sheep populations are rarely seen outside protected areas. IUCN has recognised poaching and interactions with livestock as the main threats to wild sheep throughout its geographical range (<ce:cross-ref id="crf0180" refid="bib0130">Valdez 2008</ce:cross-ref>). Effective protection can considerably reduce both illegal hunting and livestock grazing pressure. Protection not only enhances habitat security, but also provides more resources such as water and forage for wild herbivores in the absence of domestic animals. The extent and distribution of the protected areas containing a population of wild sheep are relatively good. However, the capability of maintaining viable populations in the long term is a matter of question. <ce:cross-ref id="crf0185" refid="bib0040">Hemami and Groves (2001)</ce:cross-ref> reported a considerable number of extinctions of gazelle (<ce:italic>Gazella</ce:italic> spp.) populations within the protected areas. Amongst the required factors contributing to the efficacy of the protected areas is law-making (<ce:cross-ref id="crf0190" refid="bib0020">Cirelli 2002</ce:cross-ref>) and law enforcement (<ce:cross-refs id="crfs0015" refid="bib0035 bib0050">Fischer 2008; Hilborn et al. 2006</ce:cross-refs>), and wildlife management, which is not seriously practiced in Iran.</ce:para>
+                  <ce:para id="par0115" view="all">Iranian Department of Environment (DoE) manages four classes of protected areas including National Parks, National Natural Monuments, Wildlife Refuges and Protected Areas. No wild sheep population occurs within any of the National Natural Monuments, which protect a physical or living feature. In addition, DoE defines areas where hunting is prohibited for a specified period of time as No Hunting Areas. These areas along with National Parks, Wildlife Refuges and Protected Areas constitute four levels of protection for wildlife in Iran. The level of protection decreases from National Parks to No Hunting Areas. Livestock can freely enter No Hunting Areas and most parts of the Protected Areas and Wildlife Refuges in grazing seasons (<ce:cross-ref id="crf0195" refid="bib0070">Kolahi et al. 2012</ce:cross-ref>). Hence, with the exception of National Parks, competition and other interactions with livestock remain potential problems in No Hunting Areas and to some extent in other reserves (<ce:cross-ref id="crf0200" refid="bib0085">Malekian &amp; Hemami 2012</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0120" view="all">The model presented in this paper illustrates the influencing factors on habitat suitability of wild sheep, which in turn can affect the expected performance of the population. We encourage conservationists of the countries within the distribution range of the species to use this model for assessing the effects of their management practices on wild sheep habitat suitability before implementing the management activities (the CPTs data are available from the authors on request). By monitoring and calculating growth rates of a number of wild sheep populations across a large part of the species distribution range, it will be possible to obtain an index of actual habitat suitability for the studied populations. The accuracy of the model could then be assessed by comparing the expected (model predictions) and the (index of) actual habitat suitability.</ce:para>
+                  <ce:para id="par0125" view="all">The model provides the opportunity for managers to consider season in their “what if analyses”. Management practices should be planned separately for each season e.g. the proper distribution of water should be considered particularly in summer. In winter, southern slopes may be preferred (<ce:cross-ref id="crf0205" refid="bib0120">Shams-Esfanabad 2010</ce:cross-ref>) as receive more sunshine and as a consequent have higher percent cover of annual plants. Therefore, for delineating the border of protected areas, the presence of slopes with different aspects should be quantified.</ce:para>
+                  <ce:para id="par0130" view="all">The failure of conservation strategies adopted by Iran's Department of Environment (e.g. the strategy of relying solely on protection through establishing protected areas) highlights the need to understand factors influencing the species habitat suitability, the interaction between these factors, and the importance of adaptive management. The developed BBN model is a large scale model incorporating an array of wild sheep habitats with different environmental conditions. Such general models can potentially provide a basis for establishing adaptive management programmes. Having the assistance of wildlife modellers, it will be possible for wildlife managers to adapt the current model to build site-specific models based on the habitat characteristics of the sites under their management. They may need to remove, add or modify new nodes or node classes. It will also be possible to add a GIS layer into the BBN model to map the suitability of wild sheep habitats (<ce:cross-ref id="crf0210" refid="bib0125">Smith et al. 2007</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0135" view="all">As <ce:cross-ref id="crf0215" refid="bib0125">Smith et al. (2007)</ce:cross-ref> pointed out; such a BBN approach provides a low cost and updatable tool for structuring the available knowledge for managing threatened species. This is particularly useful for wildlife conservation in developing countries where the level of knowledge is usually not enough for building data hungry models. As new knowledge may easily be included in an existing BBN, it may continuously be used for solving newly emerging management problems (<ce:cross-ref id="crf0220" refid="bib0060">Howes et al. 2010</ce:cross-ref>). With this modelling framework an expert comparing different possible scenarios may also achieve objective-based management decisions.</ce:para>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment id="ack0005" view="all">
+               <ce:section-title id="sect0060">Acknowledgements</ce:section-title>
+               <ce:para id="par0140" view="all">We are grateful to Bahram Hassanzadeh Kiabi, Abdolrasoul Salman Mahini, Josef Senn, Anne Schmidt-Kuentzel, and Carl Smith for their comments on building the model. We are also thankful to Forough Goudarzi and Saeideh Esmaeili for their assistance in developing the manuscript and to two anonymous reviewers for their constructive comments.</ce:para>
+            </ce:acknowledgment>
+            <ce:appendices view="all">
+               <ce:section id="sec0050" view="all">
+                  <ce:label>Appendix 1</ce:label>
+                  <ce:section-title id="sect0065">Definitions for nodes and their classes in the suitability for wild sheep BBN model.</ce:section-title>
+                  <ce:para id="par0145" view="all">
+                     <ce:display>
+                        <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="tbl0005" frame="topbot" rowsep="0" colsep="0">
+                           <tgroup cols="2">
+                              <colspec colname="col1"/>
+                              <colspec colname="col2"/>
+                              <thead valign="top">
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" rowsep="1" align="left">Node</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" rowsep="1" align="left">Definition and classes</entry>
+                                 </row>
+                              </thead>
+                              <tbody>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="4" align="left">Season</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the season of interest.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Spring: the season of interest is spring.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Summer: the season of interest is summer.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Winter: the season of interest is winter.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">ِAutumn: the season of interest is autumn.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Suitability for wild sheep</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">The most suitable habitat for wild sheep is a site which has a high security and thermal cover and there is no limitation in food and water supply.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: areas with high security and thermal cover, food and water supply.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: areas with moderate security and thermal cover, food and water supply.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Poor: areas with limited security and thermal cover, and lack of food and water.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Food and water suitability</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents areas where quality food is available and water resources are accessible.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Good: areas where quality food is available and water resources are in the vicinity.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: areas where forage is available to some extent and water resources are not located in the vicinity, but are within a reasonable distance.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Poor: areas where limited food or water resources are available.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Security degrees</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the security degree of a site with regard to predation risk and man-induced threats.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: areas with low predation risk and man-induced threats. High slopes and areas far from main roads (particularly within the protected areas) have the highest security degree.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: areas with high predation risk and man-induced threats. Unprotected flat areas relatively close to main roads received the lowest security degree.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Thermal cover</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the availability of habitat features that help the animal to save energy.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Good: areas with fair wind and geographical aspect with regard to the season. For instance in winter, low elevations facing south and east without wind provide the best thermal cover.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: areas where wind and geographical aspect are not fair with regard to the season, but are tolerable.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Poor: areas with unfair wind as well as geographical aspects with regard to the season. For instance in winter, high elevation windy areas in north and west aspects provide the poorest thermal cover.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Water availability</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the availability of water resources to satisfy drinking requirements of wild sheep with regard to the season and energy consumption.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Good: areas with unlimited access to water.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Poor: areas with limited access to water.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Forage condition</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the quantity and quality of forage.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Favourable: sufficient high quality food is available.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Unfavourable: forage is limited and or of low quality.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Livestock grazing</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the relationship between grazing pressure by livestock and forage availability for wild sheep.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">No: there is no livestock grazing, or still sufficient forage is available for wild sheep after livestock grazing.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Yes: insufficient forage available for wild sheep due to livestock grazing.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Habitat protection</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the protection status of wild sheep habitat.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Yes: the area is protected.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">No: the area is not protected.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Predator risk</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the risk of predation by carnivores with regard to the habitat features.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: the risk of predation is low because escape terrain is close.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: the risk of predation is high because escape terrain is far or absent.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Accessibility</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the accessibility of the habitat with regard to the shape of the area (e.g. edge effects), distance to main roads and or human settlements.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: edge effects are negligible and the area is far from main roads and or human settlements.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: edge effects are moderate and there is some distance to the main roads and or human settlements.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: edge effects are high and main roads and or human settlements are in the vicinity of the area.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Geographic aspect</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the area of the suitable aspect of terrains with regard to season.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">South/East: the most suitable expositions for the cold season.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">North/West: the most suitable expositions for the hot season.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Wind</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the frequency of windy days and its severity.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Fair: the wind does not limit the animal's vital activities.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: the wind limits the animal's vital activities to some extent.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Unfair: the wind limits the animal's vital activities.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Watering point availability</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the availability of watering points for wild sheep.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Good: the distribution of watering points is suitable for wild sheep.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Poor: wild sheep access to watering points is limited.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Drought</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node classes whether or not drought is present at the site of interest. Drought occurs when rainfall lies below ten percent of average precipitation.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">No: no drought.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Yes: drought.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Slope</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the frequency of the defined slope ranges.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: the higher slope ranges are dominant.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Moderate: the moderate slope ranges are dominant.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: the lower slope ranges are dominant.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2" align="left">Elevational gradient</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents if there is sufficient elevational gradient for seasonal migration.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: broad elevational gradient is available.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: limited elevational gradient is available.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3" align="left">Snow effect</entry>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">This node represents the effect of snow for wild sheep with regard to predator risk.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">None: there is no snow.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">Low: snow cover does limit wild sheep escape ability to some extent.</entry>
+                                 </row>
+                                 <row>
+                                    <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">High: snow cover significantly limits wild sheep escape ability.</entry>
+                                 </row>
+                              </tbody>
+                           </tgroup>
+                        </ce:table>
+                     </ce:display>
+                  </ce:para>
+               </ce:section>
+            </ce:appendices>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="bibl0005" view="all">
+               <ce:section-title id="sect0070">References</ce:section-title>
+               <ce:bibliography-sec id="bibs0005" view="all">
+                  <ce:bib-reference id="bib0005">
+                     <ce:label>Bashari, 2006</ce:label>
+                     <ce:other-ref id="oref0005">
+                        <ce:textref>Bashari, H. (2006). <ce:italic>Development of processes and tools to support adaptive management in complex rangelands systems</ce:italic>. Ph.D. thesis, The University of Queensland.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0010">
+                     <ce:label>Bennett, 2003</ce:label>
+                     <sb:reference id="sbref0010">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.F.</ce:given-name>
+                                 <ce:surname>Bennett</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Linkages in the landscape: The role of corridors and connectivity in wildlife conservation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2003</sb:date>
+                              <sb:publisher>
+                                 <sb:name>IUCN</sb:name>
+                                 <sb:location>Gland, Switzerland and Cambridge, UK</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0015">
+                     <ce:label>Cain, 2001</ce:label>
+                     <sb:reference id="sbref0015">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Cain</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Planning improvements in natural resources management. Guidelines for Bayesian networks to support the planning and management of development programmes in the water sector beyond</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2001</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Centre for Ecology and Hydrology</sb:name>
+                                 <sb:location>Wallingford, UK</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0020">
+                     <ce:label>Cirelli, 2002</ce:label>
+                     <sb:reference id="sbref0020">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.T.</ce:given-name>
+                                 <ce:surname>Cirelli</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Legal trends in wildlife management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:title>
+                                 <sb:maintitle>FAO legislative study</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2002</sb:date>
+                           </sb:book>
+                           <sb:pages>
+                              <sb:first-page>74</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0025">
+                     <ce:label>Darvishsefat, 2006</ce:label>
+                     <sb:reference id="sbref0025">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.A.</ce:given-name>
+                                 <ce:surname>Darvishsefat</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Atlas of protected areas of Iran</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2006</sb:date>
+                              <sb:publisher>
+                                 <sb:name>University of Tehran</sb:name>
+                                 <sb:location>Tehran, Iran</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0030">
+                     <ce:label>Fernandez-Gimenez, 2000</ce:label>
+                     <sb:reference id="sbref0030">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.E.</ce:given-name>
+                                 <ce:surname>Fernandez-Gimenez</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The role of Mongolian nomadic pastoralists’ ecological knowledge in rangeland management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecological Applications</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>10</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2000</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1318</sb:first-page>
+                              <sb:last-page>1326</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0035">
+                     <ce:label>Fischer, 2008</ce:label>
+                     <sb:reference id="sbref0035">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Fischer</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The importance of law enforcement for protected areas: Don’t step back! Be honest protect!</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>GAIA Ecological Perspectives for Science and Society</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>17</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>101</sb:first-page>
+                              <sb:last-page>103</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0040">
+                     <ce:label>Hemami and Groves, 2001</ce:label>
+                     <sb:reference id="sbref0040">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.R.</ce:given-name>
+                                 <ce:surname>Hemami</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.P.</ce:given-name>
+                                 <ce:surname>Groves</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Global antelope survey and regional action plans: Iran</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>D.P.</ce:given-name>
+                                    <ce:surname>Mallon</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>S.C.</ce:given-name>
+                                    <ce:surname>Kingswood</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Antelopes: Part 4. North Africa, the Middle East and Asia</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2001</sb:date>
+                              <sb:publisher>
+                                 <sb:name>IUCN</sb:name>
+                                 <sb:location>Switzerland and Cambridge</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>114</sb:first-page>
+                              <sb:last-page>118</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0045">
+                     <ce:label>Hiendleder et al., 2002</ce:label>
+                     <sb:reference id="sbref0045">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Hiendleder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Kaupe</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Wassmuth</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Janke</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Molecular analysis of wild and domestic sheep questions current nomenclature and provides evidence for domestication from two different subspecies</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Proceedings of the Royal Society of London Series B-Biological Sciences</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>269</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>893</sb:first-page>
+                              <sb:last-page>904</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0050">
+                     <ce:label>Hilborn et al., 2006</ce:label>
+                     <sb:reference id="sbref0050">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Hilborn</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Arcese</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Borner</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Hando</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.G.C.</ce:given-name>
+                                 <ce:surname>Hopcraft</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Loibooki</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effective enforcement in a conservation area</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Science</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>314</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1265</sb:first-page>
+                              <sb:last-page>1266</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0055">
+                     <ce:label>Hosseini et al., 2009</ce:label>
+                     <sb:reference id="sbref0055">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Hosseini</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fazilati</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Moulavi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Foruzanfar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Hajian</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Abedi</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Reproductive potential of domestic <ce:italic>Ovis aries</ce:italic> for preservation of threatened <ce:italic>Ovis orientalis</ce:italic> isphahanica: In vitro and in vivo studies</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>European Journal of Wildlife Research</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>55</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>239</sb:first-page>
+                              <sb:last-page>246</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0060">
+                     <ce:label>Howes et al., 2010</ce:label>
+                     <sb:reference id="sbref0060">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.L.</ce:given-name>
+                                 <ce:surname>Howes</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Maron</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.A.</ce:given-name>
+                                 <ce:surname>McAlpine</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Bayesian networks and adaptive management of wildlife habitat</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conservation Biology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>24</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>974</sb:first-page>
+                              <sb:last-page>983</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0065">
+                     <ce:label>Kermani Alghoreishi, 2002</ce:label>
+                     <ce:other-ref id="oref0065">
+                        <ce:textref>Kermani Alghoreishi, Z. (2002). <ce:italic>Determination of ecological requirement of Ovis orientalis in Khojir &amp; Sorkhe Hesar</ce:italic>. M.Sc. thesis, Tehran University.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0070">
+                     <ce:label>Kolahi et al., 2012</ce:label>
+                     <sb:reference id="sbref0070">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kolahi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Sakai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Moriya</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.F.</ce:given-name>
+                                 <ce:surname>Makhdoum</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Challenges to the future development of Iran's protected areas system</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Environmental Management</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>50</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>750</sb:first-page>
+                              <sb:last-page>765</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0075">
+                     <ce:label>Maleki-Najafabadi, 2008</ce:label>
+                     <ce:other-ref id="oref0075">
+                        <ce:textref>Maleki-Najafabadi, S. (2008). <ce:italic>Determination of habitat parameters of Ovis orientalis Isphahanica in Mouteh Wildlife Refuge by GIS</ce:italic>. M.Sc. thesis, Isfahan University of Technology.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0080">
+                     <ce:label>Maleki-Najafabadi et al., 2010</ce:label>
+                     <sb:reference id="sbref0080">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Maleki-Najafabadi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.R.</ce:given-name>
+                                 <ce:surname>Hemami</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Salman Mahini</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Determining habitat suitability of <ce:italic>Ovis orientalis</ce:italic> isphahanica in Mooteh Wildlife Refuge using ENFA</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Natural Environment</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>63</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1</sb:first-page>
+                              <sb:last-page>13</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0085">
+                     <ce:label>Malekian and Hemami, 2012</ce:label>
+                     <sb:reference id="sbref0085">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Malekian</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.R.</ce:given-name>
+                                 <ce:surname>Hemami</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Fundamentals of conservation biology</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2012</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Jahade Daneshgahi Mashhad Publication</sb:name>
+                                 <sb:location>Mashhad, Iran</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(in Farsi)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0090">
+                     <ce:label>Marcot et al., 2001</ce:label>
+                     <sb:reference id="sbref0090">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.G.</ce:given-name>
+                                 <ce:surname>Marcot</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.S.</ce:given-name>
+                                 <ce:surname>Holthausen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.G.</ce:given-name>
+                                 <ce:surname>Raphael</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.M.</ce:given-name>
+                                 <ce:surname>Rowland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.J.</ce:given-name>
+                                 <ce:surname>Wisdom</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Using Bayesian belief networks to evaluate fish and wildlife population viability under land management alternatives from an environmental impact statement</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Forest Ecology and Management</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>153</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2001</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>29</sb:first-page>
+                              <sb:last-page>42</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0095">
+                     <ce:label>Marcot et al., 2006</ce:label>
+                     <sb:reference id="sbref0095">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.G.</ce:given-name>
+                                 <ce:surname>Marcot</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.D.</ce:given-name>
+                                 <ce:surname>Steventon</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.D.</ce:given-name>
+                                 <ce:surname>Sutherland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.K.</ce:given-name>
+                                 <ce:surname>McCann</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Guidelines for developing and updating Bayesian belief networks applied to ecological modeling and conservation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Canadian Journal of Forest Research</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>36</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>3063</sb:first-page>
+                              <sb:last-page>3074</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0100">
+                     <ce:label>Martin et al., 2005</ce:label>
+                     <sb:reference id="sbref0100">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>T.G.</ce:given-name>
+                                 <ce:surname>Martin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.M.</ce:given-name>
+                                 <ce:surname>Kuhnert</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Mengersen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.P.</ce:given-name>
+                                 <ce:surname>Possingham</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The power of expert opinion in ecological models using Bayesian methods: Impact of grazing on birds</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecological Applications</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>15</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>266</sb:first-page>
+                              <sb:last-page>280</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0105">
+                     <ce:label>Norsys Software Corporation, 2008</ce:label>
+                     <ce:other-ref id="oref0105">
+                        <ce:textref>Norsys Software Corporation (2008). <ce:italic>Netica</ce:italic>. In: Vancouver, Canada.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0110">
+                     <ce:label>Pabot, 1967</ce:label>
+                     <ce:other-ref id="oref0110">
+                        <ce:textref>Pabot, H. (1967). <ce:italic>Pasture development and range improvement through botanical and ecological studies</ce:italic>. Report to the government of Iran. FAO Research Institute of Forests and Rangelands (RIFR).</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0115">
+                     <ce:label>Pahlevani, 2004</ce:label>
+                     <sb:reference id="sbref0115">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Pahlevani</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Habitat evaluation of Urial wild sheep in Golestan National Park</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Environmental Studies</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>30</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2004</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1</sb:first-page>
+                              <sb:last-page>8</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0120">
+                     <ce:label>Shams-Esfanabad, 2010</ce:label>
+                     <ce:other-ref id="oref0120">
+                        <ce:textref>Shams-Esfanabad (2010). <ce:italic>GIS-based habitat suitability modeling for wild sheep and wild goat in Haftad Gholleh Protected Area</ce:italic>. Ph.D. thesis, Islamic Azad University, Science and Research Branch.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0125">
+                     <ce:label>Smith et al., 2007</ce:label>
+                     <sb:reference id="sbref0125">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.S.</ce:given-name>
+                                 <ce:surname>Smith</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.L.</ce:given-name>
+                                 <ce:surname>Howes</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Price</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.A.</ce:given-name>
+                                 <ce:surname>McAlpine</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Using a Bayesian belief network to predict suitable habitat of an endangered mammal – The Julia Creek dunnart (Sminthopsis douglasi)</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biological Conservation</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>139</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>333</sb:first-page>
+                              <sb:last-page>347</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0130">
+                     <ce:label>Valdez, 2008</ce:label>
+                     <ce:other-ref id="oref0130">
+                        <ce:textref>Valdez, R. (2008). <ce:italic>IUCN Red List of Threatened Species</ce:italic>. Version 2011.2. Retrieved from: <ce:inter-ref id="intr0005" xlink:href="http://www.iucnredlist.org/apps/redlist/search" xlink:type="simple">http://www.iucnredlist.org/apps/redlist/search</ce:inter-ref> Accessed 22.03.12.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0135">
+                     <ce:label>Valdez et al., 1978</ce:label>
+                     <sb:reference id="sbref0135">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Valdez</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.F.</ce:given-name>
+                                 <ce:surname>Nadler</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.D.</ce:given-name>
+                                 <ce:surname>Bunch</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Evolution of wild sheep in Iran</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Evolution</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1978</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>56</sb:first-page>
+                              <sb:last-page>72</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0140">
+                     <ce:label>Van Beest et al., 2012</ce:label>
+                     <sb:reference id="sbref0140">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Van Beest</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.F.A.</ce:given-name>
+                                 <ce:surname>Van Moorter</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.M.</ce:given-name>
+                                 <ce:surname>Milner</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Temperature-mediated habitat use and selection by a heat-sensitive northern ungulate</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Animal Behaviour</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>84</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>723</sb:first-page>
+                              <sb:last-page>735</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0145">
+                     <ce:label>Ziaie, 2008</ce:label>
+                     <sb:reference id="sbref0145">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Ziaie</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Field guide to the mammals of Iran</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2008</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Wildlife Center Publication</sb:name>
+                                 <sb:location>Tehran, Iran (In Farsi)</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

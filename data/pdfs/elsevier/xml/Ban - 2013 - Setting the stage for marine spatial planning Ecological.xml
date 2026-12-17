@@ -1,0 +1,1978 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S0308597X12002163</prism:url><dc:identifier>doi:10.1016/j.marpol.2012.10.017</dc:identifier><eid>1-s2.0-S0308597X12002163</eid><prism:doi>10.1016/j.marpol.2012.10.017</prism:doi><pii>S0308-597X(12)00216-3</pii><dc:title>Setting the stage for marine spatial planning: Ecological and social data collation and analyses in Canada's Pacific waters </dc:title><prism:publicationName>Marine Policy</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>0308597X</prism:issn><prism:volume>39</prism:volume><prism:startingPage>11</prism:startingPage><prism:endingPage>20</prism:endingPage><prism:pageRange>11-20</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2013-05-31</prism:coverDate><prism:coverDisplayDate>May 2013</prism:coverDisplayDate><prism:copyright>Copyright © 2012 Elsevier Ltd. Published by Elsevier Ltd.</prism:copyright><prism:publisher>Elsevier Ltd. Published by Elsevier Ltd.</prism:publisher><dc:creator>Ban, Natalie C.</dc:creator><dc:creator>Bodtker, Karin M.</dc:creator><dc:creator>Nicolson, David</dc:creator><dc:creator>Robb, Carolyn K.</dc:creator><dc:creator>Royle, Krista</dc:creator><dc:creator>Short, Charlie</dc:creator><dc:description>
+                  Canada's Pacific coast is one region where there is a renewed commitment to pursue marine spatial planning (MSP). The British Columbia Marine Conservation Analysis (BCMCA) project aimed to set the stage for MSP, and was designed to provide resource managers, scientists, decision-makers, and stakeholders with a new set of resources to inform coast-wide integrated marine planning and management initiatives. Geographic Information Systems and the decision support tool Marxan were used to develop two main products: (1) an atlas of known marine ecological values and human uses; and (2) analyses of areas of conservation value and human use value. 110 biophysical datasets and 78 human use datasets were collated and refined where applicable, as identified through five ecological expert workshops, one expert review of physical marine classification and representation, and guidance from the human use data working group. Ecological data richness maps and Marxan results show the importance of nearshore and continental shelf regions. Data richness maps for the six categories of human uses show that all, except shipping and transport, are also closely linked to the shoreline and continental shelf. An example ecological Marxan solution identifying areas of conservation value overlapped human use sector footprints by percentages ranging from 92% (i.e., 92% of planning units selected by Marxan also contain commercial fisheries) to 3%. The experience of the BCMCA project has the potential to provide valuable guidance to regions seeking to jump-start planning processes by collating spatial information and carrying out exploratory analyses.
+               </dc:description><openaccess>1</openaccess><openaccessArticle>true</openaccessArticle><openaccessType>Full</openaccessType><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType>ElsevierWaived</openaccessSponsorType><openaccessUserLicense>http://creativecommons.org/licenses/by-nc-nd/3.0/</openaccessUserLicense><dcterms:subject>Marine spatial planning</dcterms:subject><dcterms:subject>Marine conservation</dcterms:subject><dcterms:subject>Stakeholders</dcterms:subject><dcterms:subject>Marxan</dcterms:subject><dcterms:subject>Decision-support tools</dcterms:subject><dcterms:subject>Marine use planning</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S0308597X12002163" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S0308597X12002163" rel="scidir"/></coredata><objects><object ref="gr7" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="528" height="699" size="116148">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr7.jpg?httpAccept=%2A%2F%2A</object><object ref="gr6" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="527" height="696" size="142358">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr6.jpg?httpAccept=%2A%2F%2A</object><object ref="gr5" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="527" height="696" size="148110">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr5.jpg?httpAccept=%2A%2F%2A</object><object ref="gr4" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="387" height="244" size="36389">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr4.jpg?httpAccept=%2A%2F%2A</object><object ref="gr3" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="621" height="688" size="60992">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr3.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="388" height="245" size="34170">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr2.jpg?httpAccept=%2A%2F%2A</object><object ref="gr1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="388" height="231" size="30835">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr7" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="124" height="164" size="8923">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr7.sml?httpAccept=%2A%2F%2A</object><object ref="gr6" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="124" height="164" size="10414">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr6.sml?httpAccept=%2A%2F%2A</object><object ref="gr5" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="124" height="164" size="10965">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr5.sml?httpAccept=%2A%2F%2A</object><object ref="gr4" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="138" size="14857">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr4.sml?httpAccept=%2A%2F%2A</object><object ref="gr3" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="148" height="164" size="3473">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr3.sml?httpAccept=%2A%2F%2A</object><object ref="gr2" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="138" size="10121">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr2.sml?httpAccept=%2A%2F%2A</object><object ref="gr1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="130" size="4372">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-gr1.sml?httpAccept=%2A%2F%2A</object><object ref="mmc2" category="standard" type="APPLICATION" multimediatype="Microsoft Word file" mimetype="application/word" size="83968">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-mmc2.doc?httpAccept=%2A%2F%2A</object><object ref="mmc1" category="standard" type="APPLICATION" multimediatype="Microsoft Word file" mimetype="application/word" size="369152">https://api.elsevier.com/content/object/eid/1-s2.0-S0308597X12002163-mmc1.doc?httpAccept=%2A%2F%2A</object></objects><scopus-id>84870530000</scopus-id><scopus-eid>2-s2.0-84870530000</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84870530000" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>271824</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291705</xocs:ssid>
+         <xocs:ssid type="subj">291707</xocs:ssid>
+         <xocs:ssid type="subj">291767</xocs:ssid>
+         <xocs:ssid type="subj">291771</xocs:ssid>
+         <xocs:ssid type="subj">291887</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+         <xocs:ssid type="oa">90</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Marine Policy</xocs:srctitle>
+      <xocs:normalized-srctitle>MARINEPOLICY</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20121130">2012-11-30</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20121130">2012-11-30</xocs:available-online-date>
+      <xocs:ew-transaction-id>2014-10-21T09:56:41</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S0308597X12002163</xocs:eid>
+      <xocs:pii-formatted>S0308-597X(12)00216-3</xocs:pii-formatted>
+      <xocs:pii-unformatted>S0308597X12002163</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.marpol.2012.10.017</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.3</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S0308597X12X00071</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20150514">2015-05-14T07:13:29.588437-04:00</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20130501</xocs:date-search-begin>
+      <xocs:date-search-end>20130531</xocs:date-search-end>
+      <xocs:year-nav>2013</xocs:year-nav>
+      <xocs:indexeddate epoch="1354233600">2012-11-30T00:00:00Z</xocs:indexeddate>
+      <xocs:articleinfo>articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid fundingbodyid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight oauserlicense openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sortorder sponsoredaccesstype srctitle srctitlenorm srctype ssids alllist content oa subj subheadings suppl tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav figure table e-component body acknowledge affil appendices articletitle auth authfirstini authfull authkeywords authlast primabst ref specialabst</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>0308-597X</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>0308597X</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:sponsored-access-type>UNLIMITED</xocs:sponsored-access-type>
+      <xocs:funding-body-id>NONE</xocs:funding-body-id>
+      <xocs:crossmark is-crossmark="0">false</xocs:crossmark>
+      <xocs:vol-first>39</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>39</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 39</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>3</xocs:sort-order>
+      <xocs:first-fp>11</xocs:first-fp>
+      <xocs:last-lp>20</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>11</xocs:first-page>
+         <xocs:last-page>20</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201305</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>May 2013</xocs:cover-date-text>
+      <xocs:cover-date-start>2013-05-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2013-05-31</xocs:cover-date-end>
+      <xocs:cover-date-year>2013</xocs:cover-date-year>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2012 Elsevier Ltd. Published by Elsevier Ltd.</xocs:copyright-line>
+      <xocs:normalized-article-title>SETTINGSTAGEFORMARINESPATIALPLANNINGECOLOGICALSOCIALDATACOLLATIONANALYSESINCANADASPACIFICWATERS</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>BAN</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>N</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>2</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Methods</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Collation of existing data</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Marxan analyses</xocs:item-toc-section-title>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.1</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Defining targets</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.2</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Calibration</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.3</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Ecological Marxan analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.4</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Human use Marxan analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.5</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Overlap analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>3</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Results</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Collation of existing data</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Marxan analyses</xocs:item-toc-section-title>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.2.1</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Targets</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.2.2</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Calibration</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.2.3</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Ecological Marxan analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.2.4</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Human use Marxan analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.2.5</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Overlap analyses</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>4</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Discussion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>5</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Conclusion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgements</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:appendices">
+            <xocs:item-toc-label>Appendix A</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Supplementary materials</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="bib1">
+            <xocs:ref-normalized-surname>WORM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>578</xocs:ref-first-fp>
+            <xocs:ref-last-lp>585</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib2">
+            <xocs:ref-normalized-surname>FOLEY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>955</xocs:ref-first-fp>
+            <xocs:ref-last-lp>966</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib3">
+            <xocs:ref-normalized-surname>DOUVERE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>762</xocs:ref-first-fp>
+            <xocs:ref-last-lp>771</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib4">
+            <xocs:ref-normalized-surname>MARGULES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2000</xocs:ref-pub-year>
+            <xocs:ref-first-fp>243</xocs:ref-first-fp>
+            <xocs:ref-last-lp>253</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib5">
+            <xocs:ref-normalized-surname>PRESSEY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>464</xocs:ref-first-fp>
+            <xocs:ref-last-lp>475</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib6">
+            <xocs:ref-normalized-surname>FERNANDES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1733</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1744</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib7">
+            <xocs:ref-normalized-surname>DOUVERE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>182</xocs:ref-first-fp>
+            <xocs:ref-last-lp>191</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib8">
+            <xocs:ref-normalized-surname>KLEIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>349</xocs:ref-first-fp>
+            <xocs:ref-last-lp>353</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib9">
+            <xocs:ref-normalized-surname>DAY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>535</xocs:ref-first-fp>
+            <xocs:ref-last-lp>543</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>V</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib10">
+            <xocs:ref-normalized-surname>POSSINGHAM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2000</xocs:ref-pub-year>
+            <xocs:ref-first-fp>291</xocs:ref-first-fp>
+            <xocs:ref-last-lp>305</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>QUANTITATIVEMETHODSFORCONSERVATIONBIOLOGY</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>MATHEMATICALMETHODSFORIDENTIFYINGREPRESENTATIVERESERVENETWORKS</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib11">
+            <xocs:ref-normalized-surname>BALL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>185</xocs:ref-first-fp>
+            <xocs:ref-last-lp>195</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>I</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>SPATIALCONSERVATIONPRIORITISATIONQUANTITATIVEMETHODSCOMPUTATIONALTOOLS</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>MARXANRELATIVESSOFTWAREFORSPATIALCONSERVATIONPRIORITISATION</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib12">
+            <xocs:ref-normalized-surname>WATTS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1513</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1521</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib13">
+            <xocs:ref-normalized-surname>BAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>e6258</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib14"/>
+         <xocs:ref-info refid="bib15">
+            <xocs:ref-normalized-surname>GUENETTE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>51</xocs:ref-first-fp>
+            <xocs:ref-last-lp>78</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib16">
+            <xocs:ref-normalized-surname>JESSEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>377</xocs:ref-first-fp>
+            <xocs:ref-last-lp>387</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>AQUATICPROTECTEDAREASWORKSBESTHOWKNOW</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>ESTABLISHINGMARINEPROTECTEDAREASINBRITISHCOLUMBIANGOPERSPECTIVE</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib17"/>
+         <xocs:ref-info refid="bib18"/>
+         <xocs:ref-info refid="bib19"/>
+         <xocs:ref-info refid="bib20"/>
+         <xocs:ref-info refid="bib21">
+            <xocs:ref-normalized-surname>BAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>206</xocs:ref-first-fp>
+            <xocs:ref-last-lp>215</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib22"/>
+         <xocs:ref-info refid="bib23"/>
+         <xocs:ref-info refid="bib24">
+            <xocs:ref-normalized-surname>POMEROY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>816</xocs:ref-first-fp>
+            <xocs:ref-last-lp>822</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib25">
+            <xocs:ref-normalized-surname>SALAFSKY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1469</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1479</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib26">
+            <xocs:ref-normalized-surname>GROVES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>499</xocs:ref-first-fp>
+            <xocs:ref-last-lp>512</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib27">
+            <xocs:ref-normalized-surname>KNIGHT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>739</xocs:ref-first-fp>
+            <xocs:ref-last-lp>750</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib28">
+            <xocs:ref-normalized-surname>GILLILAND</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>787</xocs:ref-first-fp>
+            <xocs:ref-last-lp>796</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib29">
+            <xocs:ref-normalized-surname>PLASMAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>811</xocs:ref-first-fp>
+            <xocs:ref-last-lp>815</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>I</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib30">
+            <xocs:ref-normalized-surname>EHLER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>840</xocs:ref-first-fp>
+            <xocs:ref-last-lp>843</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>BANX2013X11</xocs:refkey3>
+         <xocs:refkey4lp>BANX2013X11X20</xocs:refkey4lp>
+         <xocs:refkey4ai>BANX2013X11XN</xocs:refkey4ai>
+         <xocs:refkey5>BANX2013X11X20XN</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="1" is-open-archive="0">Full</xocs:oa-article-status>
+         <xocs:oa-access-effective-date>2013-07-16T20:28:06Z</xocs:oa-access-effective-date>
+         <xocs:oa-sponsor>
+            <xocs:oa-sponsor-type>ElsevierWaived</xocs:oa-sponsor-type>
+         </xocs:oa-sponsor>
+         <xocs:oa-user-license>http://creativecommons.org/licenses/by-nc-nd/3.0/</xocs:oa-user-license>
+      </xocs:open-access>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S0308-597X(12)00216-3</xocs:pii-formatted>
+         <xocs:pii-unformatted>S0308597X12002163</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S0308597X12002163</xocs:eid>
+         <xocs:doi>10.1016/j.marpol.2012.10.017</xocs:doi>
+         <xocs:cid>271824</xocs:cid>
+         <xocs:timestamp>2014-10-21T22:48:33.715729-04:00</xocs:timestamp>
+         <xocs:cover-date-start>2013-05-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2013-05-31</xocs:cover-date-end>
+         <xocs:sponsored-access-type>UNLIMITED</xocs:sponsored-access-type>
+         <xocs:funding-body-id>NONE</xocs:funding-body-id>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/MAIN/application/pdf/efb03db742d9b562b3985067aa637d1c/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/MAIN/application/pdf/efb03db742d9b562b3985067aa637d1c/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>2265042</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>10</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S0308597X12002163-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/PREVIEW/image/png/db42aeac6e9d82c5a102fb2ce3c7646a/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/PREVIEW/image/png/db42aeac6e9d82c5a102fb2ce3c7646a/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>61606</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr7.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr7/DOWNSAMPLED/image/jpeg/3ad16629b6986ef1a42a30c4961e0929/gr7.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr7/DOWNSAMPLED/image/jpeg/3ad16629b6986ef1a42a30c4961e0929/gr7.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr7</xocs:file-basename>
+               <xocs:filename>gr7.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>116148</xocs:filesize>
+               <xocs:pixel-height>699</xocs:pixel-height>
+               <xocs:pixel-width>528</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr6.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr6/DOWNSAMPLED/image/jpeg/c2057895f5672cb86066522de80b8d43/gr6.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr6/DOWNSAMPLED/image/jpeg/c2057895f5672cb86066522de80b8d43/gr6.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr6</xocs:file-basename>
+               <xocs:filename>gr6.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>142358</xocs:filesize>
+               <xocs:pixel-height>696</xocs:pixel-height>
+               <xocs:pixel-width>527</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr5.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr5/DOWNSAMPLED/image/jpeg/85569277a17b76f56dd1f63de3dfed94/gr5.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr5/DOWNSAMPLED/image/jpeg/85569277a17b76f56dd1f63de3dfed94/gr5.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>148110</xocs:filesize>
+               <xocs:pixel-height>696</xocs:pixel-height>
+               <xocs:pixel-width>527</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr4.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr4/DOWNSAMPLED/image/jpeg/1ba394e132988d8da5fcd8301bdb0816/gr4.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr4/DOWNSAMPLED/image/jpeg/1ba394e132988d8da5fcd8301bdb0816/gr4.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>36389</xocs:filesize>
+               <xocs:pixel-height>244</xocs:pixel-height>
+               <xocs:pixel-width>387</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr3.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr3/DOWNSAMPLED/image/jpeg/7681bc1c336cd04f03930f0557cb922a/gr3.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr3/DOWNSAMPLED/image/jpeg/7681bc1c336cd04f03930f0557cb922a/gr3.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>60992</xocs:filesize>
+               <xocs:pixel-height>688</xocs:pixel-height>
+               <xocs:pixel-width>621</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr2.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr2/DOWNSAMPLED/image/jpeg/f6f5631cb58ce9e4a4f3125cb5850209/gr2.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr2/DOWNSAMPLED/image/jpeg/f6f5631cb58ce9e4a4f3125cb5850209/gr2.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>34170</xocs:filesize>
+               <xocs:pixel-height>245</xocs:pixel-height>
+               <xocs:pixel-width>388</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr1/DOWNSAMPLED/image/jpeg/416bd4df593d5cbc418bb37ca7ff77c5/gr1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr1/DOWNSAMPLED/image/jpeg/416bd4df593d5cbc418bb37ca7ff77c5/gr1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>30835</xocs:filesize>
+               <xocs:pixel-height>231</xocs:pixel-height>
+               <xocs:pixel-width>388</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr7.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr7/THUMBNAIL/image/gif/4334fed667098fa928d2cd57bc09e169/gr7.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr7/THUMBNAIL/image/gif/4334fed667098fa928d2cd57bc09e169/gr7.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr7</xocs:file-basename>
+               <xocs:filename>gr7.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>8923</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>124</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr6.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr6/THUMBNAIL/image/gif/5cc4718164cf366ba339e459196d4ecd/gr6.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr6/THUMBNAIL/image/gif/5cc4718164cf366ba339e459196d4ecd/gr6.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr6</xocs:file-basename>
+               <xocs:filename>gr6.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>10414</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>124</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr5.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr5/THUMBNAIL/image/gif/6c720ab49171af89628dd7e6013603e9/gr5.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr5/THUMBNAIL/image/gif/6c720ab49171af89628dd7e6013603e9/gr5.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>10965</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>124</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr4.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr4/THUMBNAIL/image/gif/920951db2abc688289b6117cfbf03493/gr4.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr4/THUMBNAIL/image/gif/920951db2abc688289b6117cfbf03493/gr4.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>14857</xocs:filesize>
+               <xocs:pixel-height>138</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr3.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr3/THUMBNAIL/image/gif/94bf943949c0d421431fc4dfbbcb994d/gr3.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr3/THUMBNAIL/image/gif/94bf943949c0d421431fc4dfbbcb994d/gr3.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>3473</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>148</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr2.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr2/THUMBNAIL/image/gif/a89705ebf3e8afc3a724d441f163bcee/gr2.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr2/THUMBNAIL/image/gif/a89705ebf3e8afc3a724d441f163bcee/gr2.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>10121</xocs:filesize>
+               <xocs:pixel-height>138</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-gr1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/gr1/THUMBNAIL/image/gif/4d1e115ca6c3948f5b7523af24675b3b/gr1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/gr1/THUMBNAIL/image/gif/4d1e115ca6c3948f5b7523af24675b3b/gr1.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>4372</xocs:filesize>
+               <xocs:pixel-height>130</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-mmc2.doc</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/mmc2/MAIN/application/msword/569679ac3850cbb3a735c2ff5f4a8e8a/mmc2.doc</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/mmc2/MAIN/application/msword/569679ac3850cbb3a735c2ff5f4a8e8a/mmc2.doc</xocs:ucs-locator>
+               <xocs:file-basename>mmc2</xocs:file-basename>
+               <xocs:filename>mmc2.doc</xocs:filename>
+               <xocs:extension>doc</xocs:extension>
+               <xocs:filesize>83968</xocs:filesize>
+               <xocs:attachment-type>APPLICATION</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0308597X12002163-mmc1.doc</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0308597X12002163/mmc1/MAIN/application/msword/733e30f6e06f717b478d81a98a97fe17/mmc1.doc</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0308597X12002163/mmc1/MAIN/application/msword/733e30f6e06f717b478d81a98a97fe17/mmc1.doc</xocs:ucs-locator>
+               <xocs:file-basename>mmc1</xocs:file-basename>
+               <xocs:filename>mmc1.doc</xocs:filename>
+               <xocs:extension>doc</xocs:extension>
+               <xocs:filesize>369152</xocs:filesize>
+               <xocs:attachment-type>APPLICATION</xocs:attachment-type>
+            </xocs:attachment>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" docsubtype="fla" xml:lang="en" version="5.1">
+         <item-info>
+            <jid>JMPO</jid>
+            <aid>1477</aid>
+            <ce:pii>S0308-597X(12)00216-3</ce:pii>
+            <ce:doi>10.1016/j.marpol.2012.10.017</ce:doi>
+            <ce:copyright type="limited-transfer" year="2012">Elsevier Ltd</ce:copyright>
+         </item-info>
+         <ce:floats>
+            <ce:figure id="f0005">
+               <ce:label>Fig. 1</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0005" view="all">Criteria used by Project Team to set ecological targets. The flowchart indicates the process used for assigning targets to ecological features (i.e., whether features are special or representational), and the corresponding percentage targets used in the three scenarios.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr1"/>
+            </ce:figure>
+            <ce:figure id="f0010">
+               <ce:label>Fig. 2</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0010" view="all">Illustration of the problem of using two sizes of planning units. The effect was tested with one feature that was distributed across all planning units, with cost reflecting the size of planning units. The smaller planning units located inshore of the continental shelf, 2<ce:hsp sp="0.25"/>km by 2<ce:hsp sp="0.25"/>km, were selected more frequently (redder, darker colours) than the larger 4<ce:hsp sp="0.25"/>km by 4<ce:hsp sp="0.25"/>km planning units located offshore (yellow, lighter colours).</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr2"/>
+            </ce:figure>
+            <ce:figure id="f0015">
+               <ce:label>Fig. 3</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0015" view="all">Calibration used in Marxan. (A) Calibration of the number of iterations needed in Marxan to obtain efficient solutions that meet targets. Results shown are from runs using physical data only (more than 75% of the final features). (B) Calibration of the boundary length modifier (BLM).</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr3"/>
+            </ce:figure>
+            <ce:figure id="f0020">
+               <ce:label>Fig. 4</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0020" view="all">Overview map and number of ecological features found in each planning unit. Blue colours indicate few ecological features, red colours many features.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr4"/>
+            </ce:figure>
+            <ce:figure id="f0025">
+               <ce:label>Fig. 5</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0025" view="all">Selection frequency of Marxan results from ecological runs using target ranges recommended by experts. Blue colours indicate areas selected less frequently in Marxan runs, green colours those with intermediate selection, and orange colours those selected most frequently. The panels show results for the scenarios that used: (A) Low targets, medium clump size. (B) Low targets, large clump size. (C) Medium targets, medium clump size. (D) Medium targets, large clump size. (E) High targets, medium clump size. (F) High targets, large clump size.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr5"/>
+            </ce:figure>
+            <ce:figure id="f0030">
+               <ce:label>Fig. 6</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0030" view="all">Selection frequency of Marxan results from ecological runs using target ranges recommended by Project Team (see <ce:cross-ref refid="f0005">Fig. 1</ce:cross-ref>). Blue colours indicate areas selected less frequently in Marxan runs, green colours those with intermediate selection, and orange colours those selected most frequently. The panels show results for the scenarios that used: (A) Low targets, medium clump size. (B) Low targets, large clump size. (C) Medium targets, medium clump size. (D) Medium targets, large clump size. (E) High targets, medium clump size. (F) High targets, large clump size.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr6"/>
+            </ce:figure>
+            <ce:figure id="f0035">
+               <ce:label>Fig. 7</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0035" view="all">Number of human use features mapped in planning units by sector. Blue colours indicate few human use features, red colours many features. The panels show feature counts for the six human use sectors: (A) Commercial fishing, (B) sport fishing, (C) ocean energy, (D) tenures, (E) shipping and transport and (F) tourism and recreation.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr7"/>
+            </ce:figure>
+            <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="t0005" frame="topbot" rowsep="0" colsep="0">
+               <ce:label>Table 1</ce:label>
+               <ce:caption>
+                  <ce:simple-para id="sp0040" view="all">Overlap between human use sector footprints and one example of an ecological Marxan solution illustrating areas of conservation value (Project Team medium target, medium clump size, which selected 22% of Pacific Canada waters).</ce:simple-para>
+               </ce:caption>
+               <tgroup cols="3">
+                  <colspec colnum="1" colname="col1"/>
+                  <colspec colnum="2" colname="col2"/>
+                  <colspec colnum="3" colname="col3"/>
+                  <thead>
+                     <row rowsep="1">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Per cent of ecological Marxan solution in sector footprint %</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Per cent of sector footprint in ecological Marxan solution %</entry>
+                     </row>
+                  </thead>
+                  <tbody>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Commercial fishing</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">92.10</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">22.60</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Energy</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">32.66</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">22.72</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Shipping</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">92.10</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">22.36</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Sports fishing</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">15.37</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">22.80</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Tenures</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">2.61</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">17.53</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Tourism and recreation</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">10.88</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="char" char=".">23.35</entry>
+                     </row>
+                  </tbody>
+               </tgroup>
+            </ce:table>
+         </ce:floats>
+         <head>
+            <ce:title>Setting the stage for marine spatial planning: Ecological and social data collation and analyses in Canada's Pacific waters</ce:title>
+            <ce:author-group>
+               <ce:author>
+                  <ce:given-name>Natalie C.</ce:given-name>
+                  <ce:surname>Ban</ce:surname>
+                  <ce:cross-ref refid="aff1">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="cor1">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Karin M.</ce:given-name>
+                  <ce:surname>Bodtker</ce:surname>
+                  <ce:cross-ref refid="aff2">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>David</ce:given-name>
+                  <ce:surname>Nicolson</ce:surname>
+                  <ce:cross-ref refid="aff3">
+                     <ce:sup loc="post">c</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Carolyn K.</ce:given-name>
+                  <ce:surname>Robb</ce:surname>
+                  <ce:cross-ref refid="aff2">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Krista</ce:given-name>
+                  <ce:surname>Royle</ce:surname>
+                  <ce:cross-ref refid="aff4">
+                     <ce:sup loc="post">d</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Charlie</ce:given-name>
+                  <ce:surname>Short</ce:surname>
+                  <ce:cross-ref refid="aff5">
+                     <ce:sup loc="post">e</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="aff1">
+                  <ce:label>a</ce:label>
+                  <ce:textfn>Australian Research Council Centre of Excellence for Coral Reef Studies, James Cook University, Townsville, Queensland, Australia, 4811</ce:textfn>
+               </ce:affiliation>
+               <ce:affiliation id="aff2">
+                  <ce:label>b</ce:label>
+                  <ce:textfn>Living Oceans Society, PO Box 320, Sointula, British Columbia, Canada V0N 3E0</ce:textfn>
+               </ce:affiliation>
+               <ce:affiliation id="aff3">
+                  <ce:label>c</ce:label>
+                  <ce:textfn>British Columbia Marine Conservation Analysis, 4469 Annette Pl, Victoria, British Columbia, Canada V8N 3J6</ce:textfn>
+               </ce:affiliation>
+               <ce:affiliation id="aff4">
+                  <ce:label>d</ce:label>
+                  <ce:textfn>Parks Canada, 300-300 West Georgia St. Vancouver, BC, Canada V6B 6B4</ce:textfn>
+               </ce:affiliation>
+               <ce:affiliation id="aff5">
+                  <ce:label>e</ce:label>
+                  <ce:textfn>Province of British Columbia, Ministry of Forests, Lands and Natural Resource Operations, PO Box 9525 STN PROV GOV, Victoria BC, Canada V8W 9C3</ce:textfn>
+               </ce:affiliation>
+               <ce:correspondence id="cor1">
+                  <ce:label>⁎</ce:label>
+                  <ce:text>Corresponding author. Tel.: +61 7 4781 6067; fax: +61 7 4781 6722.</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="29" month="5" year="2012"/>
+            <ce:date-revised day="6" month="10" year="2012"/>
+            <ce:date-accepted day="14" month="10" year="2012"/>
+            <ce:abstract class="author"><ce:abstract-sec>
+                  <ce:simple-para id="sp0045" view="all">Canada's Pacific coast is one region where there is a renewed commitment to pursue marine spatial planning (MSP). The British Columbia Marine Conservation Analysis (BCMCA) project aimed to set the stage for MSP, and was designed to provide resource managers, scientists, decision-makers, and stakeholders with a new set of resources to inform coast-wide integrated marine planning and management initiatives. Geographic Information Systems and the decision support tool Marxan were used to develop two main products: (1) an atlas of known marine ecological values and human uses; and (2) analyses of areas of conservation value and human use value. 110 biophysical datasets and 78 human use datasets were collated and refined where applicable, as identified through five ecological expert workshops, one expert review of physical marine classification and representation, and guidance from the human use data working group. Ecological data richness maps and Marxan results show the importance of nearshore and continental shelf regions. Data richness maps for the six categories of human uses show that all, except shipping and transport, are also closely linked to the shoreline and continental shelf. An example ecological Marxan solution identifying areas of conservation value overlapped human use sector footprints by percentages ranging from 92% (i.e., 92% of planning units selected by Marxan also contain commercial fisheries) to 3%. The experience of the BCMCA project has the potential to provide valuable guidance to regions seeking to jump-start planning processes by collating spatial information and carrying out exploratory analyses.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:abstract class="graphical">
+               <ce:abstract-sec>
+                  <ce:section-title>Highlights</ce:section-title>
+                  <ce:simple-para id="sp0050" view="all">► Marine spatial planning (MSP) is a growing global phenomenon. ► MSP requires both ecological and human use data. ► An example of collation and analyses of ecological and human use datasets is provided. ► Ecological and human use experts and stakeholders were involved in the project. ► The analyses help to visualise overlap amongst users and between human uses and biodiversity hotspots.</ce:simple-para>
+               </ce:abstract-sec>
+            </ce:abstract>
+            <ce:keywords class="keyword">
+               <ce:section-title>Keywords</ce:section-title>
+               <ce:keyword>
+                  <ce:text>Marine spatial planning</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Marine conservation</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Stakeholders</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Marxan</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Decision-support tools</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Marine use planning</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="s0005" view="all">
+                  <ce:label>1</ce:label>
+                  <ce:section-title>Introduction</ce:section-title>
+                  <ce:para id="p0005" view="all">Declining marine resources and ecosystem services <ce:cross-ref refid="bib1">[1]</ce:cross-ref>, and evidence that sector-based approaches to management have been inadequate at achieving sustainability <ce:cross-ref refid="bib2">[2]</ce:cross-ref>, have led to increased global interest in marine spatial planning (MSP) <ce:cross-refs refid="bib2 bib3">[2,3]</ce:cross-refs>. MSP is a framework that informs the spatial distribution of marine activities to support current and future uses, and maintain delivery of ecosystem services to meet ecological, economic and social objectives <ce:cross-ref refid="bib2">[2]</ce:cross-ref>. Complementary literature on systematic conservation planning emphasises the importance of rigorous process, transparency and efficiency (e.g., through setting quantitative targets) throughout the planning process <ce:cross-refs refid="bib4 bib5">[4,5]</ce:cross-refs>. One example of combined systematic conservation planning and MSP is the rezoning of the Great Barrier Reef in Australia, which assigned six different zones, allowing a range of uses, in a region about 350,000<ce:hsp sp="0.25"/>km<ce:sup loc="post">2</ce:sup> 
+                     <ce:cross-ref refid="bib6">[6]</ce:cross-ref>. Many regions are following suit, instigating systematic MSP processes [e.g., Belgium, 7, California, 8, Australia, 9].</ce:para>
+                  <ce:para id="p0010" view="all">As illustrated in MSP exercises worldwide, a critical component to its efficacy is comprehensive ecological and social data to support the process <ce:cross-ref refid="bib2">[2]</ce:cross-ref>. Ecological data are necessary to identify areas of importance for biodiversity conservation and delivery of ecosystem services. Data on human activities are useful for identifying areas of importance to marine industries and other uses. The combination of ecological and human use data is particularly valuable in explicitly identifying overlapping interest to multiple users and/or biodiversity conservation, and investigating tradeoffs <ce:cross-ref refid="bib8">[8]</ce:cross-ref>. Spatial data are also necessary to use decision-support tools, such as Marxan <ce:cross-refs refid="bib10 bib11">[10,11]</ce:cross-refs> or Marxan with Zones <ce:cross-ref refid="bib12">[12]</ce:cross-ref>. Such decision-support tools can aid MSP by identifying options for areas requiring special management [e.g., marine protected areas, 6], or human use areas [e.g., designated fishing areas, 13].</ce:para>
+                  <ce:para id="p0015" view="all">Canada's Pacific coast (province of British Columbia, BC) is one region where there is a renewed commitment to carry out MSP, also referred to as “Integrated Management” in Canada <ce:cross-ref refid="bib14">[14]</ce:cross-ref>. In particular, the provincial government is partnering with some coastal First Nations to create marine plans, through what is called the Marine Planning Partnership for the North Pacific Coast (<ce:inter-ref xlink:href="http://www.mappocean.org" xlink:type="simple">www.mappocean.org</ce:inter-ref>), and the federal government is working on a planning process called the Pacific North Coast Integrated Management Area. In other areas, such as the west coast of Vancouver Island, MSP has been taking place via local community, First Nations and government partnerships (i.e., West Coast Aquatic, <ce:inter-ref xlink:href="http://westcoastaquatic.ca/plans/" xlink:type="simple">http://westcoastaquatic.ca/plans/</ce:inter-ref>). While these initiatives are promising, previous discussions about MSP have been slow to get started, which has significantly impeded progress to date <ce:cross-refs refid="bib15 bib16 bib17">[15–17]</ce:cross-refs>.</ce:para>
+                  <ce:para id="p0020" view="all">The British Columbia Marine Conservation Analysis (BCMCA) project emerged from the interest of a multitude of stakeholders to set the stage for MSP in British Columbia. The BCMCA (<ce:inter-ref xlink:href="http://www.bcmca.ca" xlink:type="simple">www.bcmca.ca</ce:inter-ref>) is a collaborative project designed to provide resource managers, scientists, decision-makers, and those with a vested interest in the marine environment with a new set of resources to inform coast-wide integrated marine planning and management initiatives. Furthermore, the BCMCA project set out to spatially identify marine areas of high conservation value and areas important to human use in Canada's Pacific Ocean. The BCMCA is not a planning process as it does not have the ability or mandate to implement management actions, and it does not seek to replace planning initiatives that are underway or in preparation. Rather, the results are intended to inform and help advance marine planning initiatives in BC by providing collaborative analyses based on the best available ecological and human use spatial data at scales relevant to a BC coast-wide analysis. The BCMCA project is coordinated by a Project Team, comprised of representatives from the Canadian government, BC government, First Nations (self-defined as observers), academia, marine users and environmental organisations, which is responsible for coordinating, organising and implementing the project. The BCMCA project's ecological objectives were to represent the diversity of BC's marine ecosystems across their natural range of variation, maintain viable populations of native species, sustain ecological and evolutionary processes within an acceptable range of variability, and build a conservation network that is resilient to environmental change. The history and approach of the project has been described by Ban et al. <ce:cross-ref refid="bib18">[18]</ce:cross-ref>, and supporting documents can be found online (<ce:inter-ref xlink:href="http://www.bcmca.ca" xlink:type="simple">www.bcmca.ca</ce:inter-ref>).</ce:para>
+                  <ce:para id="p0025" view="all">The purpose of this paper is to report the process and results of the multi-year BCMCA effort, and discuss its relevance to BC and beyond. With increasing global popularity of MSP, the impetus for the BCMCA project, an interest by a diversity of stakeholders to set the stage for MSP is likely emerging in many regions of the world. The experience of the BCMCA project has the potential to provide valuable guidance to those regions seeking to jump-start planning processes by collating spatial information and carrying out exploratory analyses.</ce:para>
+               </ce:section>
+               <ce:section id="s0010" view="all">
+                  <ce:label>2</ce:label>
+                  <ce:section-title>Methods</ce:section-title>
+                  <ce:para id="p0030" view="all">Geographic Information Systems (GIS) and the decision support tool Marxan were used to develop two main products: (1) an atlas of known marine ecological values and human uses; and (2) analyses to identify areas of high conservation value and areas important to human use. The BCMCA Project Team guided and implemented the methods, informed by ecological and human use experts who provided overarching direction and advice about the collation, use and analyses of data. All data layers were stored, mapped and documented using ArcGIS (versions 9.0–10). Key steps of the Marxan analyses, after data were collated, were to create planning units, develop targets, carry out calibration, run analyses, and draft reports explaining results.</ce:para>
+                  <ce:section id="s0015" view="all">
+                     <ce:label>2.1</ce:label>
+                     <ce:section-title>Collation of existing data</ce:section-title>
+                     <ce:para id="p0035" view="all">Differing approaches were used to identify ecological and human use data to incorporate in the BCMCA project. Ecological features and datasets recommended by experts via workshops were collated and prepared for use in Marxan. Individual workshops were held for seabirds, marine plants, marine mammals, marine and anadromous fish, and marine invertebrates. Approaches used, and other details of the workshops, are described in Ban et al. <ce:cross-ref refid="bib18">[18]</ce:cross-ref>. A list of features and datasets to represent the physical marine environment was first proposed by the BCMCA Project Team based on a review of similar projects, then revised following expert review. Once all available datasets for a given feature were obtained, data were collated using GIS and prepared following advice given at the workshops or given by data providers. Checkplots of mapped features and supporting metadata, which documented collation and preparation methods, were reviewed by workshop participants and/or data providers in a comprehensive review process. Review questionnaires asked reviewers to (1) confirm existing target ranges or recommend new values, (2) comment on data collation and preparation methods, (3) comment on the appropriateness of older data, (4) recommend dates of expiry for use of these data in a marine planning context, and (5) make the project aware of additional data sources.</ce:para>
+                     <ce:para id="p0040" view="all">Human use datasets were first sourced by BCMCA Project Team members within each of their organisations (e.g., federally held fisheries data, provincially held recreation data). Example maps were drafted and a review of these data was sought through a two-pronged strategy of group-by-group engagement and the formation of a human use data working group to advise on the collation, mapping and analysis of human use data. Six sectors or categories of human use were identified (i.e., commercial fisheries, recreational fisheries, ocean energy, shipping and transportation, tenures, and recreation and tourism), and a nomination process was held for each sector to self-identify two representatives to participate in the working group. The working group was lead by a neutral facilitator and was designed to be broadly representative of user groups, but participants were not expected to represent a constituency in any formal capacity. The working group held thirteen meetings over almost 2 years. Two of the working group representatives – with the support of the rest of the working group – also participated on the Project Team.</ce:para>
+                     <ce:para id="p0045" view="all">Due to data limitations, it was not possible to create spatial data for some recommended features, while other datasets not specifically mentioned at workshops were developed from available data (e.g., general kelp). While the focus of the BCMCA project was to collate existing data, opportunities arose to create or update some ecological and human use datasets. Known gaps in digital datasets for four ecological features were filled by digitising data (e.g., central coast Marbled Murrelet surveys). For the purposes of the BCMCA, the existing provincial benthic classification scheme was replaced by a new benthic classification developed by Parks Canada using methods published by the Nature Conservancy (TNC) <ce:cross-ref refid="bib19">[19]</ce:cross-ref>. The benthic classification combined three parameters: (i) landscape features, (ii) depth, and (iii) substrate in order to identify areas of similar benthic characteristics. Human use datasets were reviewed by the appropriate sector and some were deemed outdated or inadequate for marine planning. A comprehensive local knowledge collection project, funded and overseen by the BCMCA, was undertaken through consultation with members of the Sport Fishing Advisory Board to update sport fishing data. BCMCA also undertook work which enabled access to spatial data describing commercial fisheries including Roe Herring, Sardine, and Salmon fisheries. In addition, oil and gas prospectivity data were updated, cruise ship and ferry route data were corrected, and multiple datasets were merged and/or verified with knowledgeable users to develop updated and corrected, coast wide scuba diving, campsite and marine facilities (marinas and other tourism facilities with docks) data. The BCMCA also developed a dataset illustrating areas of interest for ocean energy (wave and tidal) through a participatory exercise at a mapping workshop.</ce:para>
+                     <ce:para id="p0050" view="all">Once all features were compiled and reviewed, maps and descriptive information were combined into atlas pages, available online (<ce:inter-ref xlink:href="http://www.bcmca.ca" xlink:type="simple">www.bcmca.ca</ce:inter-ref>). Maps showing the number of features found in each planning unit (i.e., data richness maps) were created for each ecological group and human use sector, counting only datasets designated for use in Marxan.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0020" view="all">
+                     <ce:label>2.2</ce:label>
+                     <ce:section-title>Marxan analyses</ce:section-title>
+                     <ce:para id="p0055" view="all">Marxan (version 2.1.1) was used to identify areas of high conservation value and areas important to human use. Marxan is a free decision support tool that finds efficient solutions to the problem of selecting a set of areas that meet a suite of conservation <ce:cross-refs refid="bib10 bib20">[10,20]</ce:cross-refs> or human use targets [e.g., 13]. Explanations of how Marxan works have been provided in detail elsewhere and are not repeated here (e.g., see the Marxan website <ce:inter-ref xlink:href="http://www.uq.edu.au/marxan/" xlink:type="simple">http://www.uq.edu.au/marxan/</ce:inter-ref>). An expert workshop was held in May 2009, bringing together Marxan practitioners to advise the BCMCA on its proper and robust use and make recommendations related to specific questions posed by the BCMCA (proceedings from the workshop can be found at <ce:inter-ref xlink:href="http://www.bcmca.ca/document-library/" xlink:type="simple">http://www.bcmca.ca/document-library/</ce:inter-ref>). During the Marxan experts workshop, a new tool called Marxan with Zones <ce:cross-ref refid="bib12">[12]</ce:cross-ref> was recommended for running analyses incorporating human use data. At that time BCMCA decided it was not feasible to use Marxan with Zones due to the learning curve, time constraints and the unproven nature of the new tool. Instead, all the human use scenarios were designed to use Marxan to identify areas important to human use by exploring what happens to the footprint if uses were reduced.</ce:para>
+                     <ce:section id="s0025" view="all">
+                        <ce:label>2.2.1</ce:label>
+                        <ce:section-title>Defining targets</ce:section-title>
+                        <ce:para id="p0060" view="all">Targets for ecological features are intended to quantify the amount required to meet ecological objectives. At the ecological workshops, experts were requested to recommend a range of targets for each feature, spanning a minimum to preferred amount (see Ban et al. <ce:cross-ref refid="bib18">[18]</ce:cross-ref> for details). Workshops were attended by regional species experts who drew upon their own experience and knowledge to recommend targets. Targets for physical classification and representation features were proposed by the Project Team and reviewed by experts. During data review, workshop experts and data providers were given a chance to view the collated spatial data, and were asked to review target recommendations and provide targets for any features lacking an established target range. Any targets still missing after the review were systematically assigned by the Project Team. An unanticipated result of asking experts to recommend targets through separate workshops was that values differed greatly among ecological themes (e.g., recommended seabirds targets differed from marine plant targets and invertebrate targets, etc). The BCMCA Project Team decided to illustrate solutions for three added <ce:italic>“What if…?”</ce:italic> scenarios using consistent targets for features in all ecological themes. Target ranges for these scenarios were collaboratively set by the BCMCA Project Team after consulting best practices, peer-reviewed scientific literature and the advice of the ecological experts (<ce:float-anchor refid="f0005"/>
+                           <ce:cross-ref refid="f0005">Fig. 1</ce:cross-ref>). Marxan scenarios were run using low, medium and high target values for both the expert-recommended and Project Team target ranges in order to visually display the impact that targets have on the footprint of the Marxan solutions.</ce:para>
+                        <ce:para id="p0065" view="all">To incorporate human use features, the Project Team initially suggested running Marxan for ecological features, using human uses as a ‘cost’, as is commonly done in Marxan analyses <ce:cross-ref refid="bib21">[21]</ce:cross-ref>. Alternately, an option was to set targets for human use features, which tells Marxan how much of each feature to include in the solution (i.e., to identify areas of important for all human uses, as per <ce:cross-ref refid="bib13">[13]</ce:cross-ref>). The human use data working group was introduced to Marxan and ultimately recommended using a range of targets, run through separate Marxan analyses for the six human use sectors: (1) commercial fisheries, (2) sport fishing, (3) ocean energy, (4) tourism and recreation, (5) tenures, and (6) shipping and transportation. The idea of running one combined analysis for all human uses did not receive support from the human use data working group, primarily because of the variation in metrics and quality among human use datasets (i.e. data varied from quantified use, to presence/absence to potential future areas of use), and for this reason was not performed.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0030" view="all">
+                        <ce:label>2.2.2</ce:label>
+                        <ce:section-title>Calibration</ce:section-title>
+                        <ce:para id="p0070" view="all">Calibration was conducted to ensure that Marxan was behaving in a robust and logical manner, following guidance from the BCMCA Marxan expert workshop and Marxan Good Practices handbook <ce:cross-ref refid="bib22">[22]</ce:cross-ref>. First, the influence of the boundary cost was tested in order to alleviate bias for or against external edges. This test highlighted problems inherent in using two different-sized planning units (nearshore and offshore) in the same analysis and a decision was made to use consistent 2<ce:hsp sp="0.25"/>km by 2<ce:hsp sp="0.25"/>km planning units throughout the study area (for a total of 120,499 planning units). The number of iterations was tested to determine how many were sufficient, such that Marxan consistently produced near optimal solutions. The Boundary Length Modifier (BLM) controls the importance of minimising the overall boundary length relative to minimising the total area of the selected planning units. Increasing the BLM encourages Marxan to select fewer, larger contiguous areas to meet its targets. This parameter was tested in order to fine-tune the degree of clumping present in the Marxan solutions. The Feature Penalty Factor parameter is a user-defined weighting which controls how much emphasis is placed on fully representing a particular input feature in the solution. This parameter was calibrated to ensure that Marxan was adequately reaching its targets for each input feature.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0035" view="all">
+                        <ce:label>2.2.3</ce:label>
+                        <ce:section-title>Ecological Marxan analyses</ce:section-title>
+                        <ce:para id="p0075" view="all">Once Marxan parameters were finalised through calibration, the BCMCA explored a range of “What if…?” scenarios designed to identify areas of high conservation value. Eighteen ecological scenarios were used: High, medium and low target scenarios for the targets set by experts during the workshops as well as those identified by the Project Team. Each of these six scenarios had three sub-scenarios with different BLMs. The best and summed solutions were mapped for all scenarios.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0040" view="all">
+                        <ce:label>2.2.4</ce:label>
+                        <ce:section-title>Human use Marxan analyses</ce:section-title>
+                        <ce:para id="p0080" view="all">Marxan was used to produce a range of solutions for the human use scenarios. In this case, the scenarios were designed to explore the most efficient reduction of footprint for each human use sector. For each of the six human use sectors, five separate scenarios were performed to explore how a range of reductions in each sector's use would affect that sector's footprint. Reduction values of 5%, 10%, 15%, 20%, and 25% were applied resulting in a range of corresponding Marxan targets (95%, 90%, 85%, 80%, and 75%) and a total of 30 unique scenarios. Various metrics were used in Marxan for characterising the human use data. Marxan runs for commercial fishing targeted total catch; ocean energy used a combination of area and relative importance; shipping and transport, and tourism and recreation, used relative intensity; and sport fishing and tenures used area. The best and summed solutions for all scenarios were mapped but are not shown here.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0045" view="all">
+                        <ce:label>2.2.5</ce:label>
+                        <ce:section-title>Overlap analyses</ce:section-title>
+                        <ce:para id="p0085" view="all">ArcGIS was used to identify the per cent of overlap between the six human use sectors and one example solution from an ecological Marxan scenario. The scenario with the Project Team medium targets and medium clump size was chosen for this overlap analysis because it illustrates a middle-of-the-road scenario. For each of the human use sectors, the combined footprint of all uses within each sector was used. Some caveats regarding the footprint data are that they only reflect the mapped footprint (which may or may not represent the most current footprint), and not the relative importance for any particular human use.</ce:para>
+                     </ce:section>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0050" view="all">
+                  <ce:label>3</ce:label>
+                  <ce:section-title>Results</ce:section-title>
+                  <ce:section id="s0055" view="all">
+                     <ce:label>3.1</ce:label>
+                     <ce:section-title>Collation of existing data</ce:section-title>
+                     <ce:para id="p0090" view="all">110 biophysical datasets were collated and refined, where applicable, to create 200 features, many of which were targeted by class or region in the Marxan analyses (see Supplementary <ce:cross-ref refid="s0100">Table 1</ce:cross-ref>). Reports from each of the workshops were posted online (<ce:inter-ref xlink:href="http://www.bcmca.ca/document-library/" xlink:type="simple">http://www.bcmca.ca/document-library/</ce:inter-ref>). Once the datasets were collated into the recommended features, the features were reviewed by experts. Features, and reviewer comments for each feature, can be found in the online data library (<ce:inter-ref xlink:href="http://www.bcmca.ca/data/" xlink:type="simple">http://www.bcmca.ca/data/</ce:inter-ref>).</ce:para>
+                     <ce:para id="p0095" view="all">Seventy-eight human use datasets were collated and refined where applicable (see Supplementary <ce:cross-ref refid="s0100">Table 2</ce:cross-ref>). These datasets were identified through the process described in <ce:cross-ref refid="s0015">Section 2.1</ce:cross-ref> above. Once the datasets were collated into features for each human use sector, members of the human use data working group were provided an opportunity to review relevant features. The purpose of the review was threefold; to identify deficiencies in the data, to identify missing or proprietary data, and to record concerns about use of the data. In some cases features and descriptions drafted for atlas facing pages were circulated to other experts (i.e. people who partake in those uses) for further review; in others (i.e. tenures) no review was undertaken as the data were generally considered accurate. Features, and reviewer comments for each feature or human use, can be found in the online data library (<ce:inter-ref xlink:href="http://www.bcmca.ca/data/" xlink:type="simple">http://www.bcmca.ca/data/</ce:inter-ref>).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0060" view="all">
+                     <ce:label>3.2</ce:label>
+                     <ce:section-title>Marxan analyses</ce:section-title>
+                     <ce:section id="s0065" view="all">
+                        <ce:label>3.2.1</ce:label>
+                        <ce:section-title>Targets</ce:section-title>
+                        <ce:para id="p0100" view="all">Low, medium and high values for ecological targets were identified from the ranges recommended at expert workshops (as described in <ce:cross-ref refid="s0025">Section 2.2.1</ce:cross-ref>) (see Supplementary <ce:cross-ref refid="s0100">Table 1</ce:cross-ref>). For the Project Team scenarios, features were split into two categories: representational (i.e., whether the feature represents an ecosystem or species) or special (i.e., higher target warranted if a species has been listed as endangered or threatened, for example, <ce:cross-ref refid="f0005">Fig. 1</ce:cross-ref>). Representational features were assigned low, medium and high targets of 10, 20 and 30% while special features were assigned targets of 20, 40 and 60%. The Project Team also considered using the footprint – spatial extent – of a feature to determine targets (i.e., so that features covering a large portion of the coast have smaller targets than those with small footprints), but decided not to pursue this criteria because no feature covered more than 14 per cent of the coast, and it would have raised too many additional questions (e.g., Should the % of shoreline linear features be calculated for each ecoregion? Or for the coast overall? What happens if % is high in just one region? How high is too high?).</ce:para>
+                        <ce:para id="p0105" view="all">Human use targets were set based on the human use working group recommendation of conducting analyses where the use declines by 5% for each scenario, and the metric for that use depends upon the sector. Therefore scenarios consisting of these five target values: 95%, 90%, 85%, 80% and 75% were run for each of the six human use sectors.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0070" view="all">
+                        <ce:label>3.2.2</ce:label>
+                        <ce:section-title>Calibration</ce:section-title>
+                        <ce:para id="p0110" view="all">Sensitivity tests uncovered a problem with the initial plan of using two different-sized planning units (smaller nearshore and larger offshore) in the same Marxan analysis. Marxan solutions for runs using a BLM equal to zero, area as cost, and a single feature filling all planning units equally but targeted at 30%, significantly favoured the smaller planning units (<ce:float-anchor refid="f0010"/>
+                           <ce:cross-ref refid="f0010">Fig. 2</ce:cross-ref>). The problem was resolved by using only one size of planning units, although the trade-off was increased computing time. Additional details of how the problem was discovered and solved are provided in the Marxan Good Practices Handbook, Version 2 (Box 8.1) <ce:cross-ref refid="bib22">[22]</ce:cross-ref>.</ce:para>
+                        <ce:para id="p0115" view="all">Other calibration tests included number of iterations, boundary length modifier, and feature penalty. We determined that 750 million or 1 billion iterations effectively and efficiently produced solutions that adequately considered the solution space (<ce:float-anchor refid="f0015"/>
+                           <ce:cross-ref refid="f0015">Fig. 3</ce:cross-ref>A). The ecological runs used 1 billion iterations while the human use runs used 750 million iterations because there were more ecological features than human use features, thus warranting more iterations. The BLM for the ecological analyses was determined by calibration and visual inspection of several options and consensus decision by the Project Team (<ce:cross-ref refid="f0015">Fig. 3</ce:cross-ref>B). BLMs of 0, 750, and 2500 were chosen to illustrate results with no BLM and possible solutions to the range of “What if…?” scenarios that might be recommended by planners. The human use runs used a BLM of 1000, accepted by the human use data working group as the most appropriate BLM suitable for use across all six sectors. A consistent feature penalty factor of 8 was used for ecological features, and 500 for human use features.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0075" view="all">
+                        <ce:label>3.2.3</ce:label>
+                        <ce:section-title>Ecological Marxan analyses</ce:section-title>
+                        <ce:para id="p0120" view="all">Ecological data and Marxan results show the importance of nearshore and continental shelf regions. Overlaying all ecological datasets (i.e., displaying data richness, <ce:float-anchor refid="f0020"/>
+                           <ce:cross-ref refid="f0020">Fig. 4</ce:cross-ref>) shows that much of the available data hugs the shoreline, likely the result of a combination of survey effort and actual elevated biodiversity along the nearshore and on the continental shelf. The various ecological Marxan results – low, medium, and high targets (expert [<ce:float-anchor refid="f0025"/>
+                           <ce:cross-ref refid="f0025">Fig. 5</ce:cross-ref>] and Project Team derived [<ce:float-anchor refid="f0030"/>
+                           <ce:cross-ref refid="f0030">Fig. 6</ce:cross-ref>]) using medium and large clumps – highlight similar areas as being of high conservation value. The results are intuitive: lower targets depict fewer areas as being of high importance compared to high targets, and medium clump size solutions shows smaller areas highlighted than those with large clump size (<ce:cross-refs refid="f0025 f0030">Figs. 5 and 6</ce:cross-refs>). Despite having different target ranges, the expert-set and Project Team-set target ranges (medium, high) show similar patterns and areas as being important for conservation. Targets were met 95% of the time or better. The expert recommended targets ranged up to 100%, and features targeted at this level were underrepresented more often than others.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0080" view="all">
+                        <ce:label>3.2.4</ce:label>
+                        <ce:section-title>Human use Marxan analyses</ce:section-title>
+                        <ce:para id="p0125" view="all">Data richness layers for the six categories of human uses show that all, except for shipping and transport, are closely linked to the shoreline and continental shelf (<ce:float-anchor refid="f0035"/>
+                           <ce:cross-ref refid="f0035">Fig. 7</ce:cross-ref>). As expected, the Marxan results closely mirror the data richness layers, with areas of higher data richness selected more frequently in Marxan. The human use sectors had concerns about the limitations of the input data (see discussion), and did not want the results published; hence the maps are not included.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0085" view="all">
+                        <ce:label>3.2.5</ce:label>
+                        <ce:section-title>Overlap analyses</ce:section-title>
+                        <ce:para id="p0130" view="all">Overlapping the footprint of one example solution of an ecological Marxan scenario with the footprint of each of the six human use sectors showed that all sectors utilise areas that appear in the Marxan solution as areas of high conservation value. The percentage of the Marxan solution that overlapped the sector use footprints ranged from 92% (i.e., 92% of planning units selected by Marxan also contain commercial fisheries) to 3%. Conversely, the area of each sector footprint that overlapped with the example Marxan solution ranged from 18% to 23% (<ce:float-anchor refid="t0005"/>
+                           <ce:cross-ref refid="t0005">Table 1</ce:cross-ref>).</ce:para>
+                     </ce:section>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0090" view="all">
+                  <ce:label>4</ce:label>
+                  <ce:section-title>Discussion</ce:section-title>
+                  <ce:para id="p0135" view="all">The BCMCA project's multi-year effort to collate existing data, augment existing datasets by making additional and new data available, and provide examples of Marxan analyses, has made available an impressive resource for marine planners and stakeholders in British Columbia and elsewhere. The project attempted to follow best practices for data analysis <ce:cross-ref refid="bib22">[22]</ce:cross-ref> for not only ecological conservation scenarios, but also for involving stakeholder groups and integrating human use data into analyses <ce:cross-refs refid="bib23 bib24">[23,24]</ce:cross-refs>. These data and supporting Marxan analyses may also have utility for habitat mangers, marine ecologists, oil spill response teams, coarse scale environmental assessments and marine protected area design—all applications beyond the project's intent to support MSP efforts. It provides a successful example of a collaborative effort to move ahead with preparatory work for marine planning without requiring the mandate to carry out the planning, a situation that likely applies to many other regions where marine planning has not been initiated.</ce:para>
+                  <ce:para id="p0140" view="all">While data collation is time-intensive, although relatively straightforward, the experience of the BCMCA project with Marxan analyses highlights several lessons that may be of interest to similar endeavours elsewhere. First, setting conservation targets is notoriously difficult <ce:cross-refs refid="bib25 bib26">[25,26]</ce:cross-refs> and although the BCMCA project's approach of using workshops, organised by ecological theme, provided some good input and advice, it also created several challenges. It proved difficult to get experts to recommend percentage targets for features and, for those that were provided either as specific numbers or as ranges, values differed greatly among ecological themes (e.g., recommended seabirds targets differed from marine plant targets and invertebrate targets, etc). Also, experts tended to recommend very high percentage targets, often 100% for some features, which can skew the results for features with a large spatial footprint and resulted in some feature targets not being achieved in scenario results. Follow-up sensitivity analyses with several increases to the number of iterations did not solve this problem, confirming recommendations not to use 100% target values <ce:cross-ref refid="bib22">[22]</ce:cross-ref>. As a way around these issues related to expert recommended targets, the BCMCA Project Team decided to illustrate solutions for three added “What if…?” scenarios using consistent targets for features in all ecological themes. This also served as a sensitivity analysis of the effect of varying the targets, and showed that the results (i.e., the patterns of areas of conservation value) were quite robust to such variations.</ce:para>
+                  <ce:para id="p0145" view="all">Second, the creation of a human use data working group was a key strength of the BCMCA project, but more could have been done to involve human users earlier and more effectively <ce:cross-refs refid="bib23 bib24">[23,24]</ce:cross-refs>. A common recommendation for marine planning and conservation projects is to be inclusive and transparent <ce:cross-refs refid="bib2 bib27 bib28 bib29">[2,27–29]</ce:cross-refs>. The BCMCA project started with a focus on identifying ecological areas of conservation importance in the marine environment in British Columbia <ce:cross-ref refid="bib18">[18]</ce:cross-ref>, with Project Team members or observers from academia, federal and provincial governments, environmental groups, and First Nations groups (the latter self-identified as observers). It soon became apparent that the input of marine users would be crucial in identifying these areas of importance, and the human use data working group was conceived. However, because marine users were not part of the inception of the project, a fact that could not be changed, they may have felt less ownership of the project than other project team members. It also created some challenges for the desired outputs and the overall scope of the project because some marine users wanted to amend some components. In response, the project team strengthened the terms of reference and clarified terminology based on comments from marine users. Additional time was needed to build the new relationships with marine users within the Project Team. Furthermore, members of the working group had a different background than most of the Project Team, and for this reason a concerted effort was made to introduce Marxan and systematic conservation planning concepts to them. Terminology used in conservation planning did not always directly translate to the day-to-day lexicon of members of the working group, highlighting the importance of regular, two-way communication. A facilitator, independent of the process, was hired to ensure the working group process was meaningful to participants, that all participants' input was obtained, concerns recognised, addressed where possible, and documented where they could not be addressed.</ce:para>
+                  <ce:para id="p0150" view="all">Third, experts, including human use sector representatives, were crucial to identifying the limitations of existing human use data for use in Marxan, and data gaps. Challenges are similar for ecological and human use data. For example, some species distributions and human uses are seasonal, and where spatially explicit seasonality data are missing, Marxan results do not capture such nuanced information. Similarly, some areas may be particularly important for some species or human uses (e.g., spawning grounds, shipping traffic to small communities, fishing areas close to communities), but this level of detail may not be represented in available data. Thus, although analyses were designed to identify areas important to ecosystems and human users, with little or no relative value information in the data sets, Marxan uses data density to determine areas of importance. Another data limitation is that the time period over which data were originally collected was not consistent. Some data are older, even though they may be the best-available data, and data sets for different features used in a single analysis may have been compiled for different time periods. Furthermore, data illustrated for some features may not reflect current or future reality in terms of the various measures of relative importance. Both ecological and human use features shift spatially over time due to ongoing changes in the environment and management. Thus feedback from the human use sectors was that the Marxan results for human uses were of limited value, and may not represent actual areas of importance.</ce:para>
+                  <ce:para id="p0155" view="all">Fourth, as highlighted in the Marxan Good Practices Handbook <ce:cross-ref refid="bib22">[22]</ce:cross-ref>, the BCMCA project found that calibrating parameters in Marxan and documenting and communicating data limitations was crucial. Calibration uncovered problems with the external edges and the use of two sizes of planning units. Without careful calibration, the analyses would not be robust, and the results might not have represented areas of conservation value. Similarly, because such a project involves a vast amount of data and numerous data providers, clear and transparent documentation of the limitations of each dataset is very important. Without this, the integrity of the project and its results could be compromised. One of the particular strengths of the BCMCA project's atlas is that it pairs each map with a facing page that documents details of the data sources, limitations, and any other comments noted as important by peer reviewers of the dataset(s) illustrated on the map.</ce:para>
+                  <ce:para id="p0160" view="all">Fifth, unfamiliarity with Marxan was an obstacle, but a surmountable one. Education about Marxan, how it works, what it does, and what it is used for, was necessary with most participants—e.g., ecological experts, data providers, government employees, non-profit groups and marine users. Much effort was put into educating participants about this tool and its potential uses and limitations. An ancillary benefit to the marine based community in British Columbia is a better understanding of Marxan, both its strengths and limitations. This may prove useful for marine planning processes in the future.</ce:para>
+                  <ce:para id="p0165" view="all">Finally, while the BCMCA project was made possible in part because of the commitment and dedication of many people who volunteered their time, having adequate funding ultimately made the project possible. Some groups needed funding to participate, workshops cost money, GIS contractors were needed for preparation of the many datasets, and so on. Thus, while volunteer efforts can go a long way to instigating a data collation and analysis project, to realise its full potential, the BCMCA required financial resources to be completed.</ce:para>
+                  <ce:para id="p0170" view="all">Ultimately, one of the most important benefits of a project such as the BCMCA is the development and maintenance of working relationships among stakeholder groups. As shown by the exploratory overlap analyses, marine areas of conservation value in the Canadian Pacific are also important to a variety of stakeholders. The process that the BCMCA project developed – including development of a Project Team, human use working group, user group outreach, presentations to planners – served to get parties to work together, strengthen relationships, raise awareness about the need for data collation and analysis, and educate marine users and others on the value of quality data and Marxan analyses. Communication with collaborators was a part of the project throughout. Such benefits are difficult to substantiate, yet anecdotal feedback from participants indicates that communication and collaboration among stakeholders has improved because of the project, and that the BCMCA's data products are in high demand.</ce:para>
+                  <ce:para id="p0175" view="all">This project affirmed the importance of several issues discussed in the marine spatial planning and conservation planning literatures. Involving stakeholders early in the process is important for their support for the project <ce:cross-refs refid="bib23 bib24">[23,24]</ce:cross-refs>, but it is also difficult to conceive a project with all stakeholders involved—a conundrum that most planning processes are faced with <ce:cross-refs refid="bib7 bib9 bib15 bib30">[7,9,15,30]</ce:cross-refs>. Having good data is important for achieving quality analyses, but much more emphasis exists in the literature on how to incorporate ecological than social data <ce:cross-refs refid="bib2 bib3 bib23">[2,3,23]</ce:cross-refs>. Ultimately, the acceptance of any project's analyses – and the BCMCA's in particular because the project itself does not have an implementation mandate – depends upon acceptance by stakeholders, which is partly influenced by the process followed and the quality of the data and analyses.</ce:para>
+               </ce:section>
+               <ce:section id="s0095" view="all">
+                  <ce:label>5</ce:label>
+                  <ce:section-title>Conclusion</ce:section-title>
+                  <ce:para id="p0180" view="all">The BCMCA project has been invaluable in supporting MSP initiatives in British Columbia. The BCMCA project has received additional funding for a period ending May 2013 for product support, updates to select datasets, and support (if requested) to marine planning processes that are now underway. Additional communication and outreach are also planned to help people understand and build trust in the data products and supporting analyses. Furthermore, the Project Team is interested in exploring tradeoffs and win-win solutions for human uses and conservation. The simple overlap analyses reported here were illustrative only; more sophisticated and informative analyses would be useful. For example, possible use of a sister tool of Marxan, Marxan with Zones <ce:cross-ref refid="bib12">[12]</ce:cross-ref>, to develop trade-off curves between different human uses and ecological features, is under discussion. This is one way to explore analysing and visualising overlap amongst users and between human uses and biodiversity hotspots.</ce:para>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment>
+               <ce:section-title>Acknowledgements</ce:section-title>
+               <ce:para id="p0185" view="all">We recognise and thank all the BCMCA Project Team participants and representatives on the Human Use Data Working Group for their thoughtful collaboration in steering the project (<ce:inter-ref xlink:href="http://www.bcmca.net/data/atlas/" xlink:type="simple">http://www.bcmca.net/data/atlas/</ce:inter-ref>). The BCMCA Project Team is grateful to the many people who participated in workshops, contributed data and knowledge and helped to steer this work to completion. We also wish to thank the human use sectors for feedback on a draft version of this manuscript, especially Douglas Daugert and Michelle James. The BCMCA is a project of Tides Canada Initiatives and this work would not have been possible without the funding support of the Gordon and Betty Moore Foundation (GBMF) Marine Conservation Initiative and the David and Lucile Packard Foundation. Other organisations who contributed funding include the David Suzuki Foundation, Fisheries and Oceans Canada, Living Oceans Society and the Royal Caribbean Oceans Fund. We also thank the Pacific Marine Analysis and Research Association (PacMARA) for jointly hosting and funding the PacMARA/BCMCA international Marxan workshop.</ce:para>
+            </ce:acknowledgment>
+            <ce:appendices view="all">
+               <ce:section id="s0100" view="compact-standard">
+                  <ce:label>Appendix A</ce:label>
+                  <ce:section-title>Supplementary Information</ce:section-title>
+                  <ce:para id="p0190" view="all">Supplementary data associated with this article can be found in the online version at <ce:inter-ref xlink:href="http://dx.doi.org/10.1016/j.marpol.2012.10.017" xlink:type="simple">10.1016/j.marpol.2012.10.017</ce:inter-ref>.</ce:para>
+               </ce:section>
+               <ce:section id="s0105" view="extended">
+                  <ce:label>Appendix A</ce:label>
+                  <ce:section-title>Supplementary materials</ce:section-title>
+                  <ce:para id="p0195" view="all">
+                     <ce:display>
+                        <ce:e-component id="ec0005">
+                           <ce:caption>
+                              <ce:simple-para id="sp0055" view="all">Supplementary data</ce:simple-para>
+                           </ce:caption>
+                           <ce:link locator="mmc1"/>
+                        </ce:e-component>
+                     </ce:display>
+                  </ce:para>
+                  <ce:para id="p0200" view="all">
+                     <ce:display>
+                        <ce:e-component id="ec0010">
+                           <ce:caption>
+                              <ce:simple-para id="sp0060" view="all">Supplementary data</ce:simple-para>
+                           </ce:caption>
+                           <ce:link locator="mmc2"/>
+                        </ce:e-component>
+                     </ce:display>
+                  </ce:para>
+               </ce:section>
+            </ce:appendices>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="bibliog0005" view="all">
+               <ce:section-title>References</ce:section-title>
+               <ce:bibliography-sec id="bb0005">
+                  <ce:bib-reference id="bib1">
+                     <ce:label>[1]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Worm</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Hilborn</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.K.</ce:given-name>
+                                 <ce:surname>Baum</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.A.</ce:given-name>
+                                 <ce:surname>Branch</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.S.</ce:given-name>
+                                 <ce:surname>Collie</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C</ce:given-name>
+                                 <ce:surname>Costello</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Rebuilding global fisheries</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Science</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>325</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>578</sb:first-page>
+                              <sb:last-page>585</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib2">
+                     <ce:label>[2]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.M.</ce:given-name>
+                                 <ce:surname>Foley</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.S.</ce:given-name>
+                                 <ce:surname>Halpern</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Micheli</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.H.</ce:given-name>
+                                 <ce:surname>Armsby</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.R.</ce:given-name>
+                                 <ce:surname>Caldwell</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.M.</ce:given-name>
+                                 <ce:surname>Crain</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Guiding ecological principles for marine spatial planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>34</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>955</sb:first-page>
+                              <sb:last-page>966</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib3">
+                     <ce:label>[3]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Douvere</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The importance of marine spatial planning in advancing ecosystem-based sea use management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>762</sb:first-page>
+                              <sb:last-page>771</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib4">
+                     <ce:label>[4]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.R.</ce:given-name>
+                                 <ce:surname>Margules</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.L.</ce:given-name>
+                                 <ce:surname>Pressey</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Systematic conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Nature</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>405</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2000</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>243</sb:first-page>
+                              <sb:last-page>253</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib5">
+                     <ce:label>[5]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.L.</ce:given-name>
+                                 <ce:surname>Pressey</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.C.</ce:given-name>
+                                 <ce:surname>Bottrill</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Approaches to landscape- and seascape-scale conservation planning: convergence, contrasts and challenges</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Oryx</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>43</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>464</sb:first-page>
+                              <sb:last-page>475</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib6">
+                     <ce:label>[6]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Fernandes</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Day</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Lewis</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Slegers</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Kerrigan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Breen</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Establishing representative no-take areas in the Great Barrier Reef: large-scale implementation of theory on marine protected areas</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv Biol</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>19</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1733</sb:first-page>
+                              <sb:last-page>1744</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib7">
+                     <ce:label>[7]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Douvere</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Maes</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Vanhulle</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Schrijvers</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The role of marine spatial planning in sea use management: the Belgian case</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>31</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>182</sb:first-page>
+                              <sb:last-page>191</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib8">
+                     <ce:label>[8]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.J.</ce:given-name>
+                                 <ce:surname>Klein</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Steinback</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Watts</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.J.</ce:given-name>
+                                 <ce:surname>Scholz</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.P.</ce:given-name>
+                                 <ce:surname>Possingham</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Spatial marine zoning for fisheries and conservation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Front Ecol Environ</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>8</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>349</sb:first-page>
+                              <sb:last-page>353</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib9">
+                     <ce:label>[9]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>V.</ce:given-name>
+                                 <ce:surname>Day</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Paxinos</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Emmett</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Wright</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Goecker</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The Marine Planning Framework for South Australia: a new ecosystem-based zoning policy for marine management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>535</sb:first-page>
+                              <sb:last-page>543</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib10">
+                     <ce:label>[10]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.P.</ce:given-name>
+                                 <ce:surname>Possingham</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.R.</ce:given-name>
+                                 <ce:surname>Ball</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Andelman</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Mathematical methods for identifying representative reserve networks</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>S.</ce:given-name>
+                                    <ce:surname>Ferson</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>M.</ce:given-name>
+                                    <ce:surname>Burgman</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Quantitative methods for conservation biology</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2000</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Springer-Verlag</sb:name>
+                                 <sb:location>New York</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>291</sb:first-page>
+                              <sb:last-page>305</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib11">
+                     <ce:label>[11]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>I.R.</ce:given-name>
+                                 <ce:surname>Ball</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.P.</ce:given-name>
+                                 <ce:surname>Possingham</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Watts</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marxan and relatives: software for spatial conservation prioritisation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>A.</ce:given-name>
+                                    <ce:surname>Moilanen</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>K.A.</ce:given-name>
+                                    <ce:surname>Wilson</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>H.P.</ce:given-name>
+                                    <ce:surname>Possingham</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Spatial conservation prioritisation: quantitative methods and computational tools</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Oxford University Press</sb:name>
+                                 <sb:location>Oxford, United Kingdom</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>185</sb:first-page>
+                              <sb:last-page>195</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib12">
+                     <ce:label>[12]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.E.</ce:given-name>
+                                 <ce:surname>Watts</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.R.</ce:given-name>
+                                 <ce:surname>Ball</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.S.</ce:given-name>
+                                 <ce:surname>Stewart</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.J.</ce:given-name>
+                                 <ce:surname>Klein</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Wilson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Steinback</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marxan with zones: software for optimal conservation based land- and sea-use zoning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Environ Model Software</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>24</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1513</sb:first-page>
+                              <sb:last-page>1521</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib13">
+                     <ce:label>[13]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.C.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.C.J.</ce:given-name>
+                                 <ce:surname>Vincent</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Beyond marine reserves: exploring the approach of selecting areas where fishing is permitted, rather than prohibited</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>PLoS One</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>4</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>e6258</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib14">
+                     <ce:label>[14]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Government of Canada. Canada's oceans strategy. Ottawa, Ontario. Fisheries and Oceans Canada, Oceans Directorate; 2002. p. 1–32.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib15">
+                     <ce:label>[15]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Guenette</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Alder</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Lessons from marine protected areas and integrated ocean management initiatives in Canada</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Coastal Manage</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>35</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>51</sb:first-page>
+                              <sb:last-page>78</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib16">
+                     <ce:label>[16]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Jessen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Establishing marine protected areas in British Columbia: an NGO perspective</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>J.P.</ce:given-name>
+                                    <ce:surname>Beumer</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>A.</ce:given-name>
+                                    <ce:surname>Grant</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>D.C.</ce:given-name>
+                                    <ce:surname>Smith</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Aquatic protected areas: what works best and how do we know?</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2002</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Australian Society for Fish Biology</sb:name>
+                                 <sb:location>Cairns, Australia</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>377</sb:first-page>
+                              <sb:last-page>387</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib17">
+                     <ce:label>[17]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Peterson DL, Wood A, Gardner J. As assessment of Fisheries and Oceans Canada Pacific Region's effectiveness in meeting its conservation mandate. Vancouver, BC. David Suzuki Foundation; 2005. p. 1–137.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib18">
+                     <ce:label>[18]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Ban N, Royle K, Short C, Davis N, Bodtker K, Bryan T, et al. Identifying priority areas for marine conservation in BC: a collaborative approach. In: Bondrup-Nielsen S, Beazley K, Bissix G, Colville D, Flemming S, Herman T, et al., editors. Ecosystem based management: beyond boundaries proceedings of the sixth international conference of science and the management of protected areas, 21–26 May 2007. Acadia University, Wolfville, Nova Scotia: Science and Management of Protected Areas Association, Wolfville, NS.; 2010. p. 251–62.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib19">
+                     <ce:label>[19]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Ferdaña Z. Case Study: Pacific Northwest Coast (PNWC) Ecoregion Offshore Classification Methodology. Ecoregional Assessment Toolkit; 2006. 〈<ce:inter-ref xlink:href="http://science.natureconservancy.ca/centralinterior/docs/ERAtoolbox/7/Standard7_casestudy_PNWC.pdf" xlink:type="simple">http://science.natureconservancy.ca/centralinterior/docs/ERAtoolbox/7/Standard7_casestudy_PNWC.pdf</ce:inter-ref>〉.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib20">
+                     <ce:label>[20]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Ball IR, Possingham H. Marxan (V1.8.2): marine reserve design using spatially explicit annealing. A manual. 1.8.2 ed; 2000.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib21">
+                     <ce:label>[21]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.C.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.J.</ce:given-name>
+                                 <ce:surname>Klein</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Spatial socio-economic data as a cost in systematic marine conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv Lett</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>2</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>206</sb:first-page>
+                              <sb:last-page>215</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib22">
+                     <ce:label>[22]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Ardron JA, Possingham HP, Klein CJ. Marxan good practices handbook. Version 2 Pacific Marine Analysis and Research Association, Vancouver, BC, Canada; 2010.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib23">
+                     <ce:label>[23]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Ban NC, Mills M, Tam J, Hicks C, Klain S, Stoeckl N, et al. Towards a social–ecological approach for conservation planning: embedding social considerations. Frontiers in Ecology and the Environment; <ce:inter-ref xlink:href="http://dx.doi.org/10.1890/110205" xlink:type="simple">10.1890/110205</ce:inter-ref>, in press.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib24">
+                     <ce:label>[24]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Pomeroy</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Douvere</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The engagement of stakeholders in the marine spatial planning process</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>816</sb:first-page>
+                              <sb:last-page>822</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib25">
+                     <ce:label>[25]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Salafsky</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Margoluis</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.H.</ce:given-name>
+                                 <ce:surname>Redford</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.G.</ce:given-name>
+                                 <ce:surname>Robinson</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Improving the practice of conservation: a conceptual framework and research agenda for conservation science</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv Biol</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>16</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1469</sb:first-page>
+                              <sb:last-page>1479</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib26">
+                     <ce:label>[26]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.R.</ce:given-name>
+                                 <ce:surname>Groves</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.B.</ce:given-name>
+                                 <ce:surname>Jensen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.L.</ce:given-name>
+                                 <ce:surname>Valutis</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.H.</ce:given-name>
+                                 <ce:surname>Redford</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.L.</ce:given-name>
+                                 <ce:surname>Shaffer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.M.</ce:given-name>
+                                 <ce:surname>Scott</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Planning for biodiversity conservation: putting conservation science into practice</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Bioscience</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>52</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>499</sb:first-page>
+                              <sb:last-page>512</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib27">
+                     <ce:label>[27]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.T.</ce:given-name>
+                                 <ce:surname>Knight</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.M.</ce:given-name>
+                                 <ce:surname>Cowling</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.M.</ce:given-name>
+                                 <ce:surname>Campbell</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>An operational model for implementing conservation action</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv Biol</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>739</sb:first-page>
+                              <sb:last-page>750</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib28">
+                     <ce:label>[28]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.M.</ce:given-name>
+                                 <ce:surname>Gilliland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Laffoley</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Key elements and steps in the process of developing ecosystem-based marine spatial planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>787</sb:first-page>
+                              <sb:last-page>796</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib29">
+                     <ce:label>[29]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>I.C.</ce:given-name>
+                                 <ce:surname>Plasman</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Implementing marine spatial planning: a policy perspective</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>811</sb:first-page>
+                              <sb:last-page>815</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib30">
+                     <ce:label>[30]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Ehler</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Conclusions: benefits, lessons learned, and future challenges of marine spatial planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>840</sb:first-page>
+                              <sb:last-page>843</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

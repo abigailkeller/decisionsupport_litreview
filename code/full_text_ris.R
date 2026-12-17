@@ -13,7 +13,7 @@ screened <- screened[-which(screened$citation_title == "Development and Applicat
 
 # count included
 table(screened$citation_screening_status)
-# 692 included
+# 692 included - note that some of these include books/book chapters, these were not removed prior to colandr screen
 # 1062 excluded
 
 # import bibliographic information

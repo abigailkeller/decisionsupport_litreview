@@ -1,0 +1,2497 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1617138116300978</prism:url><dc:identifier>doi:10.1016/j.jnc.2017.02.005</dc:identifier><eid>1-s2.0-S1617138116300978</eid><prism:doi>10.1016/j.jnc.2017.02.005</prism:doi><pii>S1617-1381(16)30097-8</pii><dc:title>An example of how to build conservation evidence from case studies: Fire and raking to enhance Pulsatilla vernalis populations </dc:title><prism:publicationName>Journal for Nature Conservation</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>16171381</prism:issn><prism:volume>36</prism:volume><prism:startingPage>58</prism:startingPage><prism:endingPage>64</prism:endingPage><prism:pageRange>58-64</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2017-04-30</prism:coverDate><prism:coverDisplayDate>April 2017</prism:coverDisplayDate><prism:copyright>© 2017 Elsevier GmbH. All rights reserved.</prism:copyright><prism:publisher>Elsevier GmbH.</prism:publisher><dc:creator>Sandström, Anneli</dc:creator><dc:creator>Svensson, Brita M.</dc:creator><dc:creator>Milberg, Per</dc:creator><dc:description>
+                  Can data collected by practitioners during practical conservation work be used as decision support? To find out, we used unpublished data from attempts to enhance populations of the vascular plant Pulsatilla vernalis in Sweden. About half of the 50 located cases had generated data useful for meta-analysis. We could show that burning had a positive effect while mechanical disturbance had negligible effects on number of plants in short-term follow-ups. Furthermore, we suggest that follow-up variables related to flowering are inferior for monitoring intervention success as flowering varies greatly between years. In the broader context, our example shows that simple records from practical conservation work can be a rich source of information. It was also obvious that there is great potential for more useful evidence by making just small improvements in field protocols, documentation, and archiving. Finally, we suggest that biologists and researchers need to develop an appreciation of “different levels of evidence”, and that in circumstances where we lack relevant experiments or observational studies, case studies might be useful for improving interventions.
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><link href="https://api.elsevier.com/content/article/pii/S1617138116300978" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1617138116300978" rel="scidir"/></coredata><objects><object ref="gr1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="151" height="164" size="5204">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr1.sml?httpAccept=%2A%2F%2A</object><object ref="gr2" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="129" height="164" size="4392">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr2.sml?httpAccept=%2A%2F%2A</object><object ref="gr1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="376" height="407" size="27937">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="753" height="957" size="83529">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr2.jpg?httpAccept=%2A%2F%2A</object><object ref="gr1" category="high" type="IMAGE-HIGH-RES" multimediatype="JPEG image file" mimetype="image/jpeg" width="1667" height="1806" size="208171">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr1_lrg.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="high" type="IMAGE-HIGH-RES" multimediatype="JPEG image file" mimetype="image/jpeg" width="3333" height="4236" size="704051">https://api.elsevier.com/content/object/eid/1-s2.0-S1617138116300978-gr2_lrg.jpg?httpAccept=%2A%2F%2A</object></objects><scopus-id>85013124587</scopus-id><scopus-eid>2-s2.0-85013124587</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/85013124587" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>273182</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291729</xocs:ssid>
+         <xocs:ssid type="subj">291768</xocs:ssid>
+         <xocs:ssid type="subj">291780</xocs:ssid>
+         <xocs:ssid type="subj">291806</xocs:ssid>
+         <xocs:ssid type="subj">291838</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Journal for Nature Conservation</xocs:srctitle>
+      <xocs:normalized-srctitle>JOURNALFORNATURECONSERVATION</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20170210">2017-02-10</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20170210">2017-02-10</xocs:available-online-date>
+      <xocs:vor-load-date yyyymmdd="20170217">2017-02-17</xocs:vor-load-date>
+      <xocs:vor-available-online-date yyyymmdd="20170217">2017-02-17</xocs:vor-available-online-date>
+      <xocs:ew-transaction-id>2017-03-25T20:40:07</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S1617138116300978</xocs:eid>
+      <xocs:pii-formatted>S1617-1381(16)30097-8</xocs:pii-formatted>
+      <xocs:pii-unformatted>S1617138116300978</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.jnc.2017.02.005</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.1</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S1617138117X00022</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20250716">2025-07-16T17:50:28.735775Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20170401</xocs:date-search-begin>
+      <xocs:date-search-end>20170430</xocs:date-search-end>
+      <xocs:year-nav>2017</xocs:year-nav>
+      <xocs:indexeddate epoch="1486740272">2017-02-10T15:24:32.135948Z</xocs:indexeddate>
+      <xocs:articleinfo>articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sortorder srctitle srctitlenorm srctype ssids alllist content subj subheadings suppl tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav figure table body acknowledge affil articletitle auth authfirstini authfull authlast grantsponsor primabst ref</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>1617-1381</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>16171381</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="1">true</xocs:crossmark>
+      <xocs:vol-first>36</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>36</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 36</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>8</xocs:sort-order>
+      <xocs:first-fp>58</xocs:first-fp>
+      <xocs:last-lp>64</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>58</xocs:first-page>
+         <xocs:last-page>64</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201704</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>April 2017</xocs:cover-date-text>
+      <xocs:cover-date-start>2017-04-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2017-04-30</xocs:cover-date-end>
+      <xocs:cover-date-year>2017</xocs:cover-date-year>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>© 2017 Elsevier GmbH. All rights reserved.</xocs:copyright-line>
+      <xocs:normalized-article-title>EXAMPLEHOWBUILDCONSERVATIONEVIDENCECASESTUDIESFIRERAKINGENHANCEPULSATILLAVERNALISPOPULATIONS</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>SANDSTROM</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>A</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>2</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Materials and methods</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Study organism</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Tracking and compiling the data</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Statistical analyses</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>3</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Results</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Number of clusters</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Flowering</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>4</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Discussion</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>4.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Nature conservation interventions to enforce <ce:italic>Pulsatilla vernalis</ce:italic> populations</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>4.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Building conservation evidence on unpublished case-studies</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>4.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Different levels of evidence in data collected</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgements</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="sbref0005">
+            <xocs:ref-normalized-surname>AGRAWAL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1612</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1613</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>D</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0010">
+            <xocs:ref-normalized-surname>AHLGREN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1960</xocs:ref-pub-year>
+            <xocs:ref-first-fp>431</xocs:ref-first-fp>
+            <xocs:ref-last-lp>445</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0015">
+            <xocs:ref-normalized-surname>ARTDATABANKEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2015</xocs:ref-pub-year>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0020">
+            <xocs:ref-normalized-surname>ASTROM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>117</xocs:ref-first-fp>
+            <xocs:ref-last-lp>126</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0025">
+            <xocs:ref-normalized-surname>BETZ</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>161</xocs:ref-first-fp>
+            <xocs:ref-last-lp>167</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0030">
+            <xocs:ref-normalized-surname>BORENSTEIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>INTRODUCTIONMETAANALYSIS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0035">
+            <xocs:ref-normalized-surname>BURNS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>305</xocs:ref-first-fp>
+            <xocs:ref-last-lp>310</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0040">
+            <xocs:ref-normalized-surname>GAGNON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2015</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1009</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1019</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0045">
+            <xocs:ref-normalized-surname>GATES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>547</xocs:ref-first-fp>
+            <xocs:ref-last-lp>557</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0050">
+            <xocs:ref-normalized-surname>GOLDER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>e1001026</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0055">
+            <xocs:ref-normalized-surname>GRANSTROM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>62</xocs:ref-first-fp>
+            <xocs:ref-last-lp>69</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0060">
+            <xocs:ref-normalized-surname>GRZYL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>185</xocs:ref-first-fp>
+            <xocs:ref-last-lp>194</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0065">
+            <xocs:ref-normalized-surname>GRZYL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>267</xocs:ref-first-fp>
+            <xocs:ref-last-lp>273</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0070">
+            <xocs:ref-normalized-surname>GRZYL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>457</xocs:ref-first-fp>
+            <xocs:ref-last-lp>466</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0075">
+            <xocs:ref-normalized-surname>GUREVITCH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1999</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1142</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1149</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0080">
+            <xocs:ref-normalized-surname>HARRISON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1</xocs:ref-first-fp>
+            <xocs:ref-last-lp>10</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0085">
+            <xocs:ref-normalized-surname>HEDWALL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>296</xocs:ref-first-fp>
+            <xocs:ref-last-lp>306</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0090">
+            <xocs:ref-normalized-surname>HIGGINS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2016</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>COCHRANEHANDBOOKFORSYSTEMATICREVIEWSINTERVENTIONSVERSION510</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0095">
+            <xocs:ref-normalized-surname>HULTEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1986</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>ATLASNORTHEUROPEANVASCULARPLANTSNORTHTROPICCANCERIIII</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0100">
+            <xocs:ref-normalized-surname>KALAMEES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>688</xocs:ref-first-fp>
+            <xocs:ref-last-lp>693</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0105">
+            <xocs:ref-normalized-surname>KALLIOVIRTA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>3095</xocs:ref-first-fp>
+            <xocs:ref-last-lp>3108</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0110">
+            <xocs:ref-normalized-surname>KELLNER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1993</xocs:ref-pub-year>
+            <xocs:ref-first-fp>732</xocs:ref-first-fp>
+            <xocs:ref-last-lp>736</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>O</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0115">
+            <xocs:ref-normalized-surname>KORICHEVA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>HANDBOOKMETAANALYSISINECOLOGYEVOLUTION</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0120">
+            <xocs:ref-normalized-surname>LINDELL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>305</xocs:ref-first-fp>
+            <xocs:ref-last-lp>307</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>T</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>FLORANORDICA</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>PULSATILLA</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0125">
+            <xocs:ref-normalized-surname>MALMQVIST</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>60</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0130">
+            <xocs:ref-normalized-surname>MILBERG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>18</xocs:ref-first-fp>
+            <xocs:ref-last-lp>22</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0135">
+            <xocs:ref-normalized-surname>MILBERG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>604</xocs:ref-first-fp>
+            <xocs:ref-last-lp>608</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0140">
+            <xocs:ref-normalized-surname>OTTVALL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2016</xocs:ref-pub-year>
+            <xocs:ref-first-fp>54</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0145">
+            <xocs:ref-normalized-surname>PULLIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>83</xocs:ref-first-fp>
+            <xocs:ref-last-lp>90</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0150">
+            <xocs:ref-normalized-surname>PULLIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1647</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1656</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0155">
+            <xocs:ref-normalized-surname>REYES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2015</xocs:ref-pub-year>
+            <xocs:ref-first-fp>119</xocs:ref-first-fp>
+            <xocs:ref-last-lp>133</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>O</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0160">
+            <xocs:ref-normalized-surname>RONIKIER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1650</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1664</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0165">
+            <xocs:ref-normalized-surname>SANDSTROM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>26</xocs:ref-first-fp>
+            <xocs:ref-last-lp>33</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0170">
+            <xocs:ref-normalized-surname>SANDSTROM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>MANAGEMENTPULSATILLAVERNALISINSWEDENUSINGEVIDENCEBASEDPERSPECTIVEMSCTHESIS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0175">
+            <xocs:ref-normalized-surname>SCHIMMEL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1996</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1436</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1450</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0180">
+            <xocs:ref-normalized-surname>SPOONER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2015</xocs:ref-pub-year>
+            <xocs:ref-first-fp>2</xocs:ref-first-fp>
+            <xocs:ref-last-lp>7</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="oref0185"/>
+         <xocs:ref-info refid="sbref0190">
+            <xocs:ref-normalized-surname>STEWART</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>270</xocs:ref-first-fp>
+            <xocs:ref-last-lp>278</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>G</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0195">
+            <xocs:ref-normalized-surname>STEWART</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>931</xocs:ref-first-fp>
+            <xocs:ref-last-lp>941</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>G</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0200">
+            <xocs:ref-normalized-surname>STRIDH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2016</xocs:ref-pub-year>
+            <xocs:ref-first-fp>51</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0205">
+            <xocs:ref-normalized-surname>SUTHERLAND</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2004</xocs:ref-pub-year>
+            <xocs:ref-first-fp>305</xocs:ref-first-fp>
+            <xocs:ref-last-lp>308</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>W</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0210">
+            <xocs:ref-normalized-surname>THOMPSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1559</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1573</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sbref0215">
+            <xocs:ref-normalized-surname>ZIELINSKA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2016</xocs:ref-pub-year>
+            <xocs:ref-first-fp>31913</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>SANDSTROMX2017X58</xocs:refkey3>
+         <xocs:refkey4lp>SANDSTROMX2017X58X64</xocs:refkey4lp>
+         <xocs:refkey4ai>SANDSTROMX2017X58XA</xocs:refkey4ai>
+         <xocs:refkey5>SANDSTROMX2017X58X64XA</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+      </xocs:open-access>
+      <xocs:self-archiving>
+         <xocs:sa-start-date>2019-02-17T00:00:00.000Z</xocs:sa-start-date>
+         <xocs:sa-user-license>http://creativecommons.org/licenses/by-nc-nd/4.0/</xocs:sa-user-license>
+      </xocs:self-archiving>
+      <xocs:copyright-info>
+         <xocs:cp-notices>
+            <xocs:cp-notice lang="en">© 2017 Elsevier GmbH. All rights reserved.</xocs:cp-notice>
+         </xocs:cp-notices>
+      </xocs:copyright-info>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S1617-1381(16)30097-8</xocs:pii-formatted>
+         <xocs:pii-unformatted>S1617138116300978</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S1617138116300978</xocs:eid>
+         <xocs:doi>10.1016/j.jnc.2017.02.005</xocs:doi>
+         <xocs:cid>273182</xocs:cid>
+         <xocs:timestamp>2017-03-26T22:47:38.884278-04:00</xocs:timestamp>
+         <xocs:cover-date-start>2017-04-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2017-04-30</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/MAIN/application/pdf/afb9e019c9081383c2cfe94f09de3fb8/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/MAIN/application/pdf/afb9e019c9081383c2cfe94f09de3fb8/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>1101507</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>7</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S1617138116300978-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/PREVIEW/image/png/b22af8fb65fe79ad71c8423aae0c4d78/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/PREVIEW/image/png/b22af8fb65fe79ad71c8423aae0c4d78/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>59411</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr1/THUMBNAIL/image/gif/865c4de29337ac190f4172bd7ee1ed48/gr1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr1/THUMBNAIL/image/gif/865c4de29337ac190f4172bd7ee1ed48/gr1.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>5204</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>151</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr2.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr2/THUMBNAIL/image/gif/0d46305126f924ffb95b76759e79cbd4/gr2.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr2/THUMBNAIL/image/gif/0d46305126f924ffb95b76759e79cbd4/gr2.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>4392</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>129</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr1/DOWNSAMPLED/image/jpeg/cba1629ddaabc0d7a4ee4827c337f496/gr1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr1/DOWNSAMPLED/image/jpeg/cba1629ddaabc0d7a4ee4827c337f496/gr1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>27937</xocs:filesize>
+               <xocs:pixel-height>407</xocs:pixel-height>
+               <xocs:pixel-width>376</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr2.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr2/DOWNSAMPLED/image/jpeg/97bb07a206b51e45c421a67066ab7f66/gr2.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr2/DOWNSAMPLED/image/jpeg/97bb07a206b51e45c421a67066ab7f66/gr2.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>83529</xocs:filesize>
+               <xocs:pixel-height>957</xocs:pixel-height>
+               <xocs:pixel-width>753</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr1_lrg.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr1/HIGHRES/image/jpeg/4b8b313b77f82b6652264f13c588ae2d/gr1_lrg.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr1/HIGHRES/image/jpeg/4b8b313b77f82b6652264f13c588ae2d/gr1_lrg.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1_lrg.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>208171</xocs:filesize>
+               <xocs:pixel-height>1806</xocs:pixel-height>
+               <xocs:pixel-width>1667</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-HIGH-RES</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S1617138116300978-gr2_lrg.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1617138116300978/gr2/HIGHRES/image/jpeg/c9bb0b47a4c826bbced29a188ff0456e/gr2_lrg.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1617138116300978/gr2/HIGHRES/image/jpeg/c9bb0b47a4c826bbced29a188ff0456e/gr2_lrg.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2_lrg.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>704051</xocs:filesize>
+               <xocs:pixel-height>4236</xocs:pixel-height>
+               <xocs:pixel-width>3333</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-HIGH-RES</xocs:attachment-type>
+            </xocs:attachment>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" version="5.4" xml:lang="en" docsubtype="fla">
+         <item-info>
+            <jid>JNC</jid>
+            <aid>25540</aid>
+            <ce:pii>S1617-1381(16)30097-8</ce:pii>
+            <ce:doi>10.1016/j.jnc.2017.02.005</ce:doi>
+            <ce:copyright type="full-transfer" year="2017">Elsevier GmbH</ce:copyright>
+         </item-info>
+         <ce:floats>
+            <ce:figure id="fig0005">
+               <ce:label>Fig. 1</ce:label>
+               <ce:caption id="cap0005">
+                  <ce:simple-para id="spar0005" view="all">Process scheme for finding, evaluating and compiling data from interventions to promote populations of <ce:italic>Pulsatilla vernalis</ce:italic> in Sweden.</ce:simple-para>
+               </ce:caption>
+               <ce:alt-text id="at0205" role="short">Fig. 1</ce:alt-text>
+               <ce:link locator="gr1" xlink:href="pii:S1617138116300978/gr1" xlink:type="simple" xlink:role="http://data.elsevier.com/vocabulary/ElsevierContentTypes/23.4"/>
+            </ce:figure>
+            <ce:figure id="fig0010">
+               <ce:label>Fig. 2</ce:label>
+               <ce:caption id="cap0010">
+                  <ce:simple-para id="spar0010" view="all">Change in number of <ce:italic>Pulsatilla vernalis</ce:italic> clusters after intervention (burning or mechanical). Units are logit event rates (mean<ce:hsp sp="0.25"/>±<ce:hsp sp="0.25"/>CI<ce:inf loc="post">95%</ce:inf>), with positive effect size indicating an increase in <ce:italic>P. vernali</ce:italic>s after the intervention and vice versa. 1a. Changes per case, combining both intervention types and records over 1–3 yrs and weight of each case (%) for the overall outcome. 1b. Change per intervention and year (number of cases); change also expressed in percent to the right. 1c. Change in burnt plots after one year, grouped by habitat type (number of cases); change also expressed in percent to the right.</ce:simple-para>
+               </ce:caption>
+               <ce:alt-text id="at0210" role="short">Fig. 2</ce:alt-text>
+               <ce:link locator="gr2" xlink:href="pii:S1617138116300978/gr2" xlink:type="simple" xlink:role="http://data.elsevier.com/vocabulary/ElsevierContentTypes/23.4"/>
+            </ce:figure>
+            <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="tbl0005" frame="topbot" rowsep="0" colsep="0">
+               <ce:label>Table 1</ce:label>
+               <ce:caption id="cap0015">
+                  <ce:simple-para id="spar0015" view="all">Changes in flowering attributes of <ce:italic>Pulsatilla vernalis</ce:italic> after intervention (burning or mechanical). Units are logit event rates (mean<ce:hsp sp="0.25"/>±<ce:hsp sp="0.25"/>CI<ce:inf loc="post">95%</ce:inf>), or odds ratio (±<ce:hsp sp="0.25"/>CI<ce:inf loc="post">95%</ce:inf>), with positive effect sizes indicating an increase after the intervention and vice versa. N is the number of cases included. P-values evaluate the null hypothesis that the intervention had no effect.</ce:simple-para>
+               </ce:caption>
+               <ce:alt-text id="at0215" role="short">Table 1</ce:alt-text>
+               <tgroup cols="6">
+                  <colspec colname="col1"/>
+                  <colspec colname="col2"/>
+                  <colspec colname="col3"/>
+                  <colspec colname="col4"/>
+                  <colspec colname="col5"/>
+                  <colspec colname="col6"/>
+                  <thead valign="top">
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">CI95%</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">N</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">P</entry>
+                     </row>
+                     <row rowsep="1">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <bold>Number of flowering clusters</bold>
+                        </entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">logit ER</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                     </row>
+                  </thead>
+                  <tbody>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Burning</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1.421</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.596; 2.247</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.001</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Mechanical disturbance</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.21</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.385; 0.805</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">8</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.489</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <vsp sp="0.5"/>
+                        </entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <bold>Proportion of flowering clusters</bold>
+                        </entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">log OR</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Burning</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.638</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.462; 1.738</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">2</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.239</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Mechanical disturbance</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.373</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.827; 1.573</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">7</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.526</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <vsp sp="0.5"/>
+                        </entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <bold>Number of flowers</bold>
+                        </entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">logit ER</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Burning</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−2.398</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−5.293; 0.497</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.105</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">2nd yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1.386</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.805; 3.578</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.215</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">
+                           <hsp sp="1.0"/>
+                           <hsp sp="1.0"/>Mechanical disturbance</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">1<hsp sp="0.25"/>st yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.495</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−1.585; 0.595</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">4</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.374</entry>
+                     </row>
+                     <row>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">2nd yr</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−0.064</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">−2.067; 1.939</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">3</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" align="left">0.950</entry>
+                     </row>
+                  </tbody>
+               </tgroup>
+            </ce:table>
+         </ce:floats>
+         <head>
+            <ce:title id="tit0005">An example of how to build conservation evidence from case studies: Fire and raking to enhance <ce:italic>Pulsatilla vernalis</ce:italic> populations</ce:title>
+            <ce:author-group id="aug0005">
+               <ce:author id="aut0005" author-id="S1617138116300978-e59e895529e06160e400a0c8419b34cd">
+                  <ce:given-name>Anneli</ce:given-name>
+                  <ce:surname>Sandström</ce:surname>
+                  <ce:cross-ref id="crf0005" refid="aff0005">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="aut0010" author-id="S1617138116300978-04318b4eeb15bd006856c85e83dd0577">
+                  <ce:given-name>Brita M.</ce:given-name>
+                  <ce:surname>Svensson</ce:surname>
+                  <ce:cross-ref id="crf0010" refid="aff0005">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="aut0015" author-id="S1617138116300978-0e5e94d900ce575936ce6a63ebe40fc9">
+                  <ce:given-name>Per</ce:given-name>
+                  <ce:surname>Milberg</ce:surname>
+                  <ce:cross-ref id="crf0015" refid="aff0010">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref id="crf0020" refid="cor0005">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="aff0005">
+                  <ce:label>a</ce:label>
+                  <ce:textfn>Department of Plant Ecology and Evolution, Evolutionary Biology Centre, Uppsala University, Norbyvägen 18D, SE-752 36 Uppsala, Sweden</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Department of Plant Ecology and Evolution</sa:organization>
+                     <sa:organization>Evolutionary Biology Centre</sa:organization>
+                     <sa:organization>Uppsala University</sa:organization>
+                     <sa:address-line>Norbyvägen 18D</sa:address-line>
+                     <sa:city>Uppsala</sa:city>
+                     <sa:postal-code>SE-752 36</sa:postal-code>
+                     <sa:country>Sweden</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:affiliation id="aff0010">
+                  <ce:label>b</ce:label>
+                  <ce:textfn>IFM Biology, Conservation Ecology Group, Linköping University, SE-581 83 Linköping, Sweden</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>IFM Biology</sa:organization>
+                     <sa:organization>Conservation Ecology Group</sa:organization>
+                     <sa:organization>Linköping University</sa:organization>
+                     <sa:address-line>SE-581 83</sa:address-line>
+                     <sa:city>Linköping</sa:city>
+                     <sa:country>Sweden</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:correspondence id="cor0005">
+                  <ce:label>⁎</ce:label>
+                  <ce:text>Corresponding author.</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="30" month="9" year="2016"/>
+            <ce:date-revised day="5" month="1" year="2017"/>
+            <ce:date-accepted day="8" month="2" year="2017"/>
+            <ce:abstract id="abs0005" view="all" class="author"><ce:abstract-sec id="abst0005" view="all">
+                  <ce:simple-para id="spar0020" view="all">Can data collected by practitioners during practical conservation work be used as decision support? To find out, we used unpublished data from attempts to enhance populations of the vascular plant <ce:italic>Pulsatilla vernalis</ce:italic> in Sweden. About half of the 50 located cases had generated data useful for meta-analysis. We could show that burning had a positive effect while mechanical disturbance had negligible effects on number of plants in short-term follow-ups. Furthermore, we suggest that follow-up variables related to flowering are inferior for monitoring intervention success as flowering varies greatly between years. In the broader context, our example shows that simple records from practical conservation work can be a rich source of information. It was also obvious that there is great potential for more useful evidence by making just small improvements in field protocols, documentation, and archiving. Finally, we suggest that biologists and researchers need to develop an appreciation of “different levels of evidence”, and that in circumstances where we lack relevant experiments or observational studies, case studies might be useful for improving interventions.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="sec0005" role="introduction" view="all">
+                  <ce:label>1</ce:label>
+                  <ce:section-title id="sect0010">Introduction</ce:section-title>
+                  <ce:para id="par0005" view="all">The process of implementing evidence-based conservation has begun worldwide and guidelines have developed how to organise the writing of systematic reviews (<ce:cross-ref id="crf0025" refid="bib0190">Stewart, Coles, &amp; Pullin, 2005</ce:cross-ref>; <ce:cross-ref id="crf0030" refid="bib0150">Pullin &amp; Stewart 2006</ce:cross-ref>) and how to summarise and analyse multiple independent studies using meta-analysis (<ce:cross-ref id="crf0035" refid="bib0115">Koricheva, Gurevitch, &amp; Mengersen, 2013</ce:cross-ref>). Also, mechanisms how to improve the information flow between researchers, decision-makers and practitioners have been suggested (<ce:cross-ref id="crf0040" refid="bib0145">Pullin &amp; Knight, 2003</ce:cross-ref>). Using these guidelines, we could expect a steady increase in the number of systematic conservation-focused reviews that meticulously follow the protocol inherited from evidence-based medicine. However, although evidence-based conservation has much appeal to all parties involved, primary research will never fulfil the research needed to support decision-makers (<ce:cross-ref id="crf0045" refid="bib0135">Milberg, 2014</ce:cross-ref>). In addition, a large part of the vast plethora of conservation problems will never be the subject of a systematic review. One problem, often pointed out in systematic reviews, is that data for meta-analysis often is missing, or presented in inappropriate detail. For example, <ce:cross-ref id="crf0050" refid="bib0195">Stewart, Bayliss, Showler, Sutherland, and Pullin (2009)</ce:cross-ref> reported that despite having 179 studies using the same type of intervention only 17 had enough data to be included in the meta-analysis. Furthermore, with the great diversity of conservation problems, only a small fraction could ever have a proper evidence base: there is simply too little information in the scientific literature. Hence, the practitioner often has limited use of the scientific literature and instead has to rely on “expert opinion” – own or others – or logic inference.</ce:para>
+                  <ce:para id="par0010" view="all">What to do to help build conservation evidence that matters for practitioners? In this contribution, we suggest using evidence of lower quality, and a more relaxed protocol for compiling information to be used as decision support. Often there is some type of follow-up activity when conservationists invest in an intervention to restore a habitat or enhance an endangered species. Rarely, however, do these data contribute to no more than local “expert opinions” and because of low statistical power to reject the null hypothesis of “no effect”, the results are often inconclusive. We surveyed and compiled information on the outcomes from practical conservation work, none of which had been published. In the hierarchy of quality evidence by <ce:cross-ref id="crf0055" refid="bib0145">Pullin &amp; Knight (2003)</ce:cross-ref>, such information would be close to lowest level, level IV. The information would also be somewhat comparable with “expert opinion” (for which there is no data recorded as support) but clearly below the case study/report (which is properly documented and published). The example we chose was conservation efforts in Sweden for the plant species <ce:italic>Pulsatilla vernalis</ce:italic>, knowing that its steady decline had spurred several local initiatives to promote remaining populations. This species is a conservation priority in several other countries as well (<ce:cross-ref id="crf0060" refid="bib0025">Betz, Scheuerer, &amp; Reisch, 2013</ce:cross-ref>).</ce:para>
+                  <ce:para id="par0015" view="all">More specifically, we wanted to evaluate the effects of burning and mechanical disturbance in promoting populations of <ce:italic>P. vernalis.</ce:italic> Is there an effect discernible, and if so is one method better than the other? More generally, we wanted to evaluate the usefulness of simple records from practical conservation work. Is it at all a useful source of information as decision support or for identifying areas in need of research?</ce:para>
+               </ce:section>
+               <ce:section id="sec0010" role="materials-methods" view="all">
+                  <ce:label>2</ce:label>
+                  <ce:section-title id="sect0015">Materials and methods</ce:section-title>
+                  <ce:section id="sec0015" view="all">
+                     <ce:label>2.1</ce:label>
+                     <ce:section-title id="sect0020">Study organism</ce:section-title>
+                     <ce:para id="par0020" view="all">
+                        <ce:italic>Pulsatilla vernalis</ce:italic> (L.) Mill. belongs to the family Ranunculaceae and is a hemicryptophytic perennial herb found in central Europe (<ce:cross-ref id="crf0065" refid="bib0095">Hultén &amp; Fries 1986</ce:cross-ref>; <ce:cross-ref id="crf0070" refid="bib0160">Ronikier et al., 2008</ce:cross-ref>) and in the boreo-nemoral and southern boreal zones in Sweden (<ce:cross-ref id="crf0075" refid="bib0185">Ståhl &amp; Edqvist 2006</ce:cross-ref>). The species seems to have a preference for sandy soils (<ce:cross-ref id="crf0080" refid="bib0065">Grzyl, Niewiadomski, &amp; Woziwoda, 2013</ce:cross-ref>) and the habitats of <ce:italic>P. vernalis</ce:italic> in Sweden are open pine forests, esker slopes, pastures and heathlands (<ce:cross-ref id="crf0085" refid="bib0120">Lindell 2001</ce:cross-ref>). <ce:cross-ref id="crf0090" refid="bib0020">Åström &amp; Stridh (2003)</ce:cross-ref> reported that <ce:italic>P. vernalis</ce:italic> in 2002 was considered lost or not found in 45% of previously known Swedish sites since 1965.</ce:para>
+                     <ce:para id="par0025" view="all">The decline can be explained both by an actual destruction of sites through forestry and extraction of gravel, and by a degradation of still existing sites through eutrophication and the abandonment of outfield (forest) grazing, resulting in encroachment (<ce:cross-ref id="crf0095" refid="bib0200">Stridh, Granström, &amp; Sallmén, 2016</ce:cross-ref>). There has also been a general increase in standing volume of timber in Swedish forests (<ce:cross-ref id="crf0100" refid="bib0085">Hedwall, Brunet, Nordin, &amp; Berg, 2013</ce:cross-ref>), i.e., the forests have become darker. <ce:italic>Pulsatilla vernalis</ce:italic> is considered sensitive to competition from, e.g., graminoids, dwarf shrubs, mosses and lichens suppressing plant growth and regeneration (<ce:cross-ref id="crf0105" refid="bib0200">Stridh et al., 2016</ce:cross-ref>; <ce:cross-ref id="crf0110" refid="bib0185">Ståhl &amp; Edqvist 2006</ce:cross-ref>; <ce:cross-ref id="crf0115" refid="bib0215">Zielińska, Kiedrzyński, Grzyl, &amp; Rewicz, 2016</ce:cross-ref>). Site degradation can also be related to a reduced fire frequency, both natural fire outbreaks and man-induced through an earlier slash-and-burn culture, and the former practice of preparing clearcuts for regeneration through burning (<ce:cross-ref id="crf0120" refid="bib0200">Stridh et al., 2016</ce:cross-ref>; <ce:cross-ref id="crf0125" refid="bib0185">Ståhl &amp; Edqvist 2006</ce:cross-ref>). With its rapid decrease, showy flowers and early flowering, it has become something of a flagship species for the conservation of both heathlands and dry pine forests.</ce:para>
+                     <ce:para id="par0030" view="all">
+                        <ce:italic>Pulsatilla vernalis</ce:italic> is classified as EN (<ce:italic>endangered</ce:italic>) in the Swedish Red List (<ce:cross-ref id="crf0130" refid="bib0015">ArtDatabanken, 2015</ce:cross-ref>). The Swedish Species Action Plan (<ce:cross-ref id="crf0135" refid="bib0200">Stridh et al., 2016</ce:cross-ref>) provides a specific management plan aimed at conservation organisations, e.g., county administration boards, on how to secure and manage known sites of the species. Today, recommended conservation actions involve controlled burning, reintroducing forest grazing and different kinds of mechanical disturbances, e.g., raking of ground vegetation and clearing of trees and shrubs and hand-sowing on open mineral soil (<ce:cross-ref id="crf0140" refid="bib0200">Stridh et al., 2016</ce:cross-ref>). These actions have, however, never been evaluated as to their efficiency.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0020" view="all">
+                     <ce:label>2.2</ce:label>
+                     <ce:section-title id="sect0025">Tracking and compiling the data</ce:section-title>
+                     <ce:para id="par0035" view="all">The first step involved getting in contact with those presently or previously involved in the practical work that had been conducted (<ce:cross-ref id="crf0145" refid="fig0005">Fig. 1</ce:cross-ref>
+                        <ce:float-anchor refid="fig0005"/>). One of us (AS) therefore contacted conservation managers at county administration boards as well as county coordinators within the on-going citizen-science project of the threatened Swedish flora (Flora Guardians, <ce:inter-ref id="intr0005" xlink:href="http://svenskbotanik.se/floravaktarna/" xlink:type="simple">http://svenskbotanik.se/floravaktarna/</ce:inter-ref>). Using these persons as a springboard, the information network expanded and in the end involved conservation efforts regarding <ce:italic>P. vernalis</ce:italic> among county administration boards, municipalities, companies, NGOs as well as private persons. In the following we will refer to these collectively as informants, as they were the ones providing information and data on their efforts and their outcome.</ce:para>
+                     <ce:para id="par0040" view="all">The second step involved selecting among these conservation efforts (<ce:cross-ref id="crf0150" refid="fig0005">Fig. 1</ce:cross-ref>), using the following inclusion criteria:<ce:list id="lis0005">
+                           <ce:list-item id="lsti0005">
+                              <ce:label>i.</ce:label>
+                              <ce:para id="par0045" view="all">the conservation action should have constituted an intervention directly targeting <ce:italic>P. vernalis</ce:italic> or affecting a known site of <ce:italic>P. vernalis</ce:italic>, and</ce:para>
+                           </ce:list-item>
+                           <ce:list-item id="lsti0010">
+                              <ce:label>ii.</ce:label>
+                              <ce:para id="par0050" view="all">the intervention should have affected or been distributed throughout the entire <ce:italic>P. vernalis</ce:italic> population more or less equally, and</ce:para>
+                           </ce:list-item>
+                           <ce:list-item id="lsti0015">
+                              <ce:label>iii.</ce:label>
+                              <ce:para id="par0055" view="all">the <ce:italic>P. vernalis</ce:italic> population should have been monitored, providing population data both before and after the intervention.</ce:para>
+                           </ce:list-item>
+                        </ce:list>
+                     </ce:para>
+                     <ce:para id="par0060" view="all">Monitoring data were primarily extracted from the Swedish Species Gateway (<ce:inter-ref id="intr0010" xlink:href="http://www.artportalen.se" xlink:type="simple">www.artportalen.se</ce:inter-ref>, version 26 January 2012) but complemented with inventories done by county boards, personal notes or recalled observations from botanists, conservation managers and land owners, not registered in the Species Gateway. If several people had been involved in the documentation at a particular site, the informants were further interviewed to ensure consistency. The gathering of data sets was made from January to March 2012.</ce:para>
+                     <ce:para id="par0065" view="all">As expected, the cases involved several types of interventions, and combinations thereof. The population data were of different kinds; (e.g., number of clusters of plants, flowering clusters, and flowers). Therefore, the third step involved identifying suitable outcomes from the gathered data sets. Interventions generally fell in two different groups, “disturbance treatments” and “sowing treatments”, and here we present results for the first of these. Information on sowing treatments can be found in <ce:cross-ref id="crf0155" refid="bib0170">Sandström (2013)</ce:cross-ref> and <ce:cross-ref id="crf0160" refid="bib0165">Sandström, Milberg, &amp; Svensson (2014)</ce:cross-ref>.</ce:para>
+                     <ce:para id="par0070" view="all">We investigated the following interventions and site characteristics: habitat type (coniferous forest versus heathland) and intervention type (burning or a combination of burning and mechanical disturbance versus solely mechanical disturbance). Three types of population data were distinguished and separated: number of clusters, flowering clusters, and flowers. Depending on the individual case study, the number of <ce:italic>P. vernalis</ce:italic> clusters could reflect number of plants, rosettes or compact groups of <ce:italic>P. vernalis</ce:italic> (number of rosettes being the most common).</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0025" view="all">
+                     <ce:label>2.3</ce:label>
+                     <ce:section-title id="sect0030">Statistical analyses</ce:section-title>
+                     <ce:para id="par0075" view="all">The effects of different interventions and site characteristics were analysed using meta-analyses, examining changes on the three outcomes through time. The effects were evaluated comparing data from the same year as the intervention (the “pristine number”) and with data recorded one, two and three years after the intervention (the “affected numbers”). Due to insufficient or short-time follow-ups, comparisons were not possible beyond three years. The meta-analyses were performed using the effect sizes event rate (ER) and odds ratio (OR). Event rate was calculated having <ce:italic>non-events</ce:italic> as the pristine number of <ce:italic>P. vernalis</ce:italic> and <ce:italic>events</ce:italic> as the affected number (applied to all three types of population data). For odds ratio, the pristine and affected numbers were represented by <ce:italic>control</ce:italic> and <ce:italic>treated</ce:italic>, while <ce:italic>non-events</ce:italic> and <ce:italic>events</ce:italic> were represented by the number of flowering and not flowering <ce:italic>P. vernalis</ce:italic> clusters, respectively. The size of a case study is represented by the number of clusters, number of flowering clusters, or number of flowers before and after the intervention. Event rates and odds ratios were logit and log transformed, respectively (Eq. <ce:cross-ref id="crf0165" refid="eq0005">(1)</ce:cross-ref> and <ce:cross-ref id="crf0170" refid="eq0010">(2)</ce:cross-ref>). Logit event rates &gt;0 and &lt;0 (corresponding event rates being &gt;0.5 and &lt;0.5) mean that an increase or a decrease occurred after the intervention, respectively. Log odds ratios &gt;0 or &lt;0 (corresponding odds ratios being &gt;1 or &lt;1) mean that the proportion of flowering clusters (the number of flowering clusters in relation to the total number of clusters) increased or decreased after the intervention, respectively. By back-transforming logit event rate and up-scaling it with the total number of non-events and events, the change in <ce:italic>P. vernalis</ce:italic> after an intervention could be expressed as percentages − the same is not possible for log odds ratio (<ce:cross-ref id="crf0175" refid="bib0005">Agrawal 2005</ce:cross-ref>). The analyses were performed using a random effect model since the “true” effect size were expected to differ among case studies, e.g., as a result of different site and intervention characteristics not considered in the analyses (<ce:cross-ref id="crf0180" refid="bib0075">Gurevitch &amp; Hedges 1999</ce:cross-ref>). In general the random effect model is preferred within ecology (e.g., <ce:cross-ref id="crf0185" refid="bib0045">Gates 2002</ce:cross-ref>; <ce:cross-ref id="crf0190" refid="bib0115">Koricheva et al., 2013</ce:cross-ref>; <ce:cross-ref id="crf0195" refid="bib0210">Thompson &amp; Higgins 2002</ce:cross-ref>). All analyses were done using the software Comprehensive Meta-Analyses version 2.<ce:display>
+                           <ce:formula id="eq0005">
+                              <ce:label>(1)</ce:label>
+                              <ce:chem>Logit (ER)<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>ln([events/(events<ce:hsp sp="0.25"/>+<ce:hsp sp="0.25"/>non-events)]/[1-events/(events<ce:hsp sp="0.25"/>+<ce:hsp sp="0.25"/>non-events)])</ce:chem>
+                           </ce:formula>
+                        </ce:display>
+                        <ce:display>
+                           <ce:formula id="eq0010">
+                              <ce:label>(2)</ce:label>
+                              <ce:chem>ln (OR)<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>ln(treated_events<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>control_non-events/treated_non-events<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>control_non-events)</ce:chem>
+                           </ce:formula>
+                        </ce:display>
+                     </ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec0030" role="results" view="all">
+                  <ce:label>3</ce:label>
+                  <ce:section-title id="sect0035">Results</ce:section-title>
+                  <ce:para id="par0080" view="all">The data search resulted in up to 23 case studies, depending on which population parameter that was analysed, with sufficient data to be analysed, while 26 cases had to be excluded. Excluded cases either had inconsistent inventory units or lacked documented inventories in the same year as the intervention or in the following years. The interventions were conducted between 1989 and 2010.</ce:para>
+                  <ce:section id="sec0035" view="all">
+                     <ce:label>3.1</ce:label>
+                     <ce:section-title id="sect0040">Number of clusters</ce:section-title>
+                     <ce:para id="par0085" view="all">There was substantial variation in the response of <ce:italic>P. vernalis</ce:italic> among the 19 cases involving burning or mechanical disturbance one to three years after the intervention (<ce:cross-ref id="crf0200" refid="fig0010">Fig. 2</ce:cross-ref>
+                        <ce:float-anchor refid="fig0010"/>a). Burning generally had a positive effect on number of clusters, the effect lasted up to two years after the intervention (<ce:cross-ref id="crf0205" refid="fig0010">Fig. 2</ce:cross-ref>b). Mechanical disturbance, in contrast, resulted in a small decrease in the number of clusters, particularly after two years (<ce:cross-ref id="crf0210" refid="fig0010">Fig. 2</ce:cross-ref>b). <ce:italic>Pulsatilla vernalis</ce:italic> clusters subjected to burning showed a tendency to fare better in heathland communities compared to within coniferous (<ce:italic>Pinus sylvestris</ce:italic>) forests, as illustrated by the larger overall effect size and somewhat overlapping confidence intervals (<ce:cross-ref id="crf0215" refid="fig0010">Fig. 2</ce:cross-ref>c).</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0040" view="all">
+                     <ce:label>3.2</ce:label>
+                     <ce:section-title id="sect0045">Flowering</ce:section-title>
+                     <ce:para id="par0090" view="all">Flowering overall displayed varying results, illustrated by large confidence intervals (<ce:cross-ref id="crf0220" refid="tbl0005">Table 1</ce:cross-ref>
+                        <ce:float-anchor refid="tbl0005"/>). In populations subjected to burning, the number of flowering clusters increased significantly, but was based only on a single case (logit ER<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>1.421, <ce:cross-ref id="crf0225" refid="tbl0005">Table 1</ce:cross-ref>). In contrast, where the ground surface had been disturbed mechanically there was only a small and non-significant increase (logit ER<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.21, <ce:cross-ref id="crf0230" refid="tbl0005">Table 1</ce:cross-ref>). The overall outcome one year after an intervention did not differ between the coniferous forests and heathlands (data not shown; there were no comparative data available beyond the 1-year follow-up).</ce:para>
+                     <ce:para id="par0095" view="all">Regarding the proportion flowering <ce:italic>P. vernalis</ce:italic> clusters (number of flowering in relation to the total number of clusters, i.e., log OR of flowering clusters), there was no clear difference during the first year between populations subjected to burning or to mechanical disturbance. The proportion of flowering clusters increased in both cases but with large variation (<ce:cross-ref id="crf0235" refid="tbl0005">Table 1</ce:cross-ref>) and also overlapping confidence intervals.</ce:para>
+                     <ce:para id="par0100" view="all">Also the number of flowers in each population varied greatly with no significant effects (<ce:cross-ref id="crf0240" refid="tbl0005">Table 1</ce:cross-ref>). It was noteworthy that as the number and proportion of flowering clusters increased after 1<ce:hsp sp="0.25"/>year (strongly and weakly, respectively), the number of flowers decreased, albeit weakly so (<ce:cross-ref id="crf0245" refid="tbl0005">Table 1</ce:cross-ref>).</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec0045" role="discussion" view="all">
+                  <ce:label>4</ce:label>
+                  <ce:section-title id="sect0050">Discussion</ce:section-title>
+                  <ce:para id="par0105" view="all">We selected <ce:italic>Pulsatilla vernalis</ce:italic> as an example for this study as we knew many attempts had been made to actively secure and promote its Swedish populations. The most common interventions we came across regarded disturbance in the form of burning, raking, thinning of trees and shrubs, and re-introducing forest grazing. Also, seed sowing and planting of potted plants have been used. Still, we were surprised by both the large number of cases, and that data had been recorded that, in many cases, could be subjected to meta-analysis. Simultaneously, we had to reject many data sets and available case studies, most often because they lacked repeated or consistent inventory records.</ce:para>
+                  <ce:para id="par0110" view="all">By analysing two intervention types (burning and mechanical disturbance) within two habitat types (heathland and coniferous forest) we have generated an improved evidence-base for the management of <ce:italic>P. vernalis</ce:italic> populations. We discuss these findings first, and then continue with the general implication for building conservation evidence on unpublished case studies, and other low-quality data reports.</ce:para>
+                  <ce:section id="sec0050" view="all">
+                     <ce:label>4.1</ce:label>
+                     <ce:section-title id="sect0055">Nature conservation interventions to enforce <ce:italic>Pulsatilla vernalis</ce:italic> populations</ce:section-title>
+                     <ce:para id="par0115" view="all">Our study supports an association between the vitality of <ce:italic>P. vernalis</ce:italic> populations and the occurrence of fire. Implementing fire as a conservation action increased the number of <ce:italic>P. vernalis</ce:italic> clusters. This does not necessarily mean that seedling regeneration is fire-dependent, but it does seem fire-favoured. Mechanical disturbance is often used as a substitute for fire (<ce:cross-ref id="crf0250" refid="bib0055">Granström 2001</ce:cross-ref>) but, based on the case studies included in our analysis, we cannot conclude that mechanical disturbance will have any positive effects on <ce:italic>P. vernalis</ce:italic>. Since burning in most cases were paved by a clearing of the bottom and field layer and since we found the effects of burning and mechanical disturbance to differ, we instead conclude that the positive effect of burning was related to more than the actual clearing. Therefore, mechanical disturbance cannot be regarded as equivalent to burning concerning <ce:italic>P. vernalis</ce:italic>. The positive effects of burning is probably explained by a delayed re-colonisation of competitors (<ce:cross-ref id="crf0255" refid="bib0055">Granström 2001</ce:cross-ref>; <ce:cross-ref id="crf0260" refid="bib0100">Kalamees, Püssa, Vanha-Majamaa, &amp; Zobel, 2005</ce:cross-ref>; <ce:cross-ref id="crf0265" refid="bib0175">Schimmel &amp; Granström 1996</ce:cross-ref>) while changes in soil chemistry during burning involving, e.g., an increased pH and release of mineral nutrients, may also add qualities not shared with mechanical disturbance (<ce:cross-ref id="crf0270" refid="bib0010">Ahlgren 1960</ce:cross-ref>; <ce:cross-ref id="crf0275" refid="bib0155">Reyes et al., 2015</ce:cross-ref>; <ce:cross-ref id="crf0280" refid="bib0040">Gagnon et al., 2015</ce:cross-ref>). Burning, hence, seems central for the ongoing and future conservation work regarding long-term survival of the species. This is further indicated by the increased seeding and planting success of <ce:italic>P. vernalis</ce:italic> (<ce:cross-ref id="crf0285" refid="bib0170">Sandström 2013</ce:cross-ref>; <ce:cross-ref id="crf0290" refid="bib0165">Sandström et al., 2014</ce:cross-ref>) and the closely related <ce:italic>P. patens</ce:italic> (<ce:cross-ref id="crf0295" refid="bib0100">Kalamees et al., 2005</ce:cross-ref>) in burnt compared to mechanically cleared plots.</ce:para>
+                     <ce:para id="par0120" view="all">Furthermore, our study showed that the effect of burning on the number of clusters may be related to habitat type as there was a trend towards a higher increase in the number of clusters one year after burning within heathlands compared to within coniferous forests (it was not possible to compare for a longer time-period). The possible mechanisms involved are unclear, but the tree canopy might negatively affect regeneration in the forest. Another option might be that the competitors (mainly grasses and <ce:italic>Calluna vulgaris</ce:italic>) in the heathland might be denser, and hence their elimination by fire might give a more marked ecological release than that seen after a forest fire. A positive aspect of burning should be the delayed re-colonisation and growth of competitors (<ce:cross-ref id="crf0300" refid="bib0100">Kalamees et al., 2005</ce:cross-ref>; <ce:cross-ref id="crf0305" refid="bib0175">Schimmel &amp; Granström 1996</ce:cross-ref>). This would primarily enhance seedling survival, and not germination itself. Finally, it is possible that differences among habitat might be due to the amount and nature of combustible biomass, leading to fires of different intensity and/or to different edafic conditions.</ce:para>
+                     <ce:para id="par0125" view="all">We did find some positive effects by the interventions on flowering. However, as these were variable with shifting effect sizes and wide and overlapping confidence intervals they are difficult to interpret. When monitoring a large population in lowland Poland, <ce:cross-ref id="crf0310" refid="bib0070">Grzyl et al. (2014)</ce:cross-ref> recorded much larger variation in number of flowering shoots (coefficient of variation 50.0%) than in number of clusters (18.1%). As flowering in <ce:italic>P. vernalis</ce:italic> is affected by weather (also discussed and indicated in studies concerning other <ce:italic>Pulsatilla</ce:italic> species, e.g., <ce:cross-ref id="crf0315" refid="bib0105">Kalliovirta, Ryttäri, &amp; Heikkinen, 2006</ce:cross-ref>; <ce:cross-ref id="crf0320" refid="bib0120">Lindell 2001</ce:cross-ref>) interannual variation is likely to obscure treatment-driven patterns in flowering data making them less suitable for monitoring.</ce:para>
+                     <ce:para id="par0130" view="all">The growth form of <ce:italic>P. vernalis</ce:italic> complicates the monitoring of populations, as both rhizome- and seed-originated rosettes are developed close to each other (the majority of the seeds sprout under the leaves of the rosettes; <ce:cross-ref id="crf0325" refid="bib0110">Kellner 1993</ce:cross-ref>). The plants thus display a dense appearance; compact clusters are generated and individual rosettes are hard to disentangle. These complications have probably led to the use of the total number of flowers or flowering clusters as inventory units in some case studies. Unfortunately, we consider changes in flowering and flowers being unreliable variables since a large part of the variation may depend on natural or undefined site-specific factors and weather, masking the effects of the different interventions. Including flowers as an inventory unit might illustrate the short-term vitality of the site but actual numeral changes seem less informative, the exception perhaps being when using control plants.</ce:para>
+                     <ce:para id="par0135" view="all">To sum up, best practice for conservation efforts would be burning. We also suggest that this could be done in combination with reinforcing existing populations through sowing or planting. A Polish study showed that natural regeneration from <ce:italic>P. vernalis</ce:italic> seeds in the field might be negligible (no seedlings or juvenile plants were found), despite plenty of flowering or fruiting plants (<ce:cross-ref id="crf0330" refid="bib0060">Grzyl &amp; Ronikier 2011</ce:cross-ref>) while populations have been successfully reinforced through sowing and planting (<ce:cross-ref id="crf0335" refid="bib0025">Betz et al., 2013</ce:cross-ref>). Furthermore we suggest using total number of clusters as the inventory unit as flowering data are less informative.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0055" view="all">
+                     <ce:label>4.2</ce:label>
+                     <ce:section-title id="sect0060">Building conservation evidence on unpublished case-studies</ce:section-title>
+                     <ce:para id="par0140" view="all">The used data sets were retrieved from previous and ongoing practical conservation work performed by conservationists throughout Sweden. Despite using data not primarily intended for scientific use, our study still provided important insights in the responsiveness of <ce:italic>P. vernalis</ce:italic> to different conservation actions. Hence, we believe there is potential in building conservation evidence through case studies. There is currently a journal (<ce:italic>Conservation Evidence</ce:italic>) devoted to documenting the outcome of interventions, often in the form of case studies (<ce:cross-ref id="crf0340" refid="bib0180">Spooner, Smith, &amp; Sutherland, 2015</ce:cross-ref>). Whether practitioners publish their findings is a matter of available time and resources and also a part of the traditions and culture of a workplace.</ce:para>
+                     <ce:para id="par0145" view="all">Even if <ce:italic>P. vernalis</ce:italic> might be exceptional in Sweden regarding the number of cases available, many other attempts to enhance habitats and populations of rare species have been conducted, or is in the planning phase, through the many Action Plans decided (e.g. <ce:cross-ref id="crf0345" refid="bib0125">Malmqvist, Andersson, Arup, Nilsson, &amp; Svensson, 2006</ce:cross-ref>; <ce:cross-ref id="crf0350" refid="bib0140">Ottvall 2016</ce:cross-ref>). Nevertheless, there are clear obstacles ahead. First of all, we need to involve practitioners in the process of building knowledge, so that records of interventions are properly documented. Second, there is a need for archiving such records. Third, it is apparent from our study that a large proportion of interventions conducted did not fulfil our basic quality criteria. Hence, much could be gained if there were guidelines developed for a number of typical scenarios on how to document interventions.</ce:para>
+                     <ce:para id="par0150" view="all">Insufficient documentation during practical conservation work is an already known problem inhibiting evaluation of conservation projects (<ce:cross-ref id="crf0355" refid="bib0130">Milberg &amp; Bergman 2010</ce:cross-ref>; <ce:cross-ref id="crf0360" refid="bib0205">Sutherland, Pullin, Dolman, &amp; Knight, 2004</ce:cross-ref>). Apart from proper and standardised inventory protocols, the time period and frequency of the conducted inventories are essential for evaluating the effects of conservation interventions. Doing accurate follow-ups is crucial but often found incomplete or absent (<ce:cross-ref id="crf0365" refid="bib0130">Milberg &amp; Bergman 2010</ce:cross-ref>; <ce:cross-ref id="crf0370" refid="bib0205">Sutherland et al., 2004</ce:cross-ref>). The reason for this seems, to us, to be a lack of both time and resources. An increased and more structured, easy-accessible documentation would provide a larger data set and improve both the quantity and quality of future systematic reviews (<ce:cross-ref id="crf0375" refid="bib0130">Milberg &amp; Bergman 2010</ce:cross-ref>).</ce:para>
+                     <ce:para id="par0155" view="all">A keystone within meta-analyses is the ability to weigh how much influence the outcome of each individual study should have on the final overall effect size. As is often the case, also in our study on <ce:italic>Pulsatilla vernalis</ce:italic>, individual experiments often rely on small sample sizes, and therefore have low statistical power (<ce:cross-ref id="crf0380" refid="bib0080">Harrison 2011</ce:cross-ref>). The weighing is based on the variance within each study which imply that each study is based on a number of replicates. The majority of case studies in our study, however, lacked replicates within the sites and thus prevented us from using the standardised mean difference, which is the most common measure of effect size (<ce:cross-ref id="crf0385" refid="bib0080">Harrison 2011</ce:cross-ref>). The presence of replicates would have required a monitoring of <ce:italic>P. vernalis</ce:italic> subpopulations and replicating the intervention over subpopulations. But as most populations are small, that would not have been possible. Rather, when working with species in small populations, replication needs to be between, not within, sites. To overcome this obstacle we used the effect sizes event rate and odds ratio, with some adjustments. By doing this, individual case studies could be weighed and effect sizes calculated (<ce:cross-ref id="crf0390" refid="bib0030">Borenstein, Hedges, Higgins, &amp; Rothstein, 2009</ce:cross-ref>). These adjustments are, however, subject to potential statistical critique. Event rate and odds ratio are both based on two groups, non-events vs. events and control vs. treatment, respectively, and we interpreted these as before and after the intervention. However, before and after data are not independent, something the two models do not consider. The potential effects of this are unclear and would need further study. Nonetheless, using independent case studies with both a spatial and temporal distribution served to compensate for the natural variation and the overall outcome should reflect the impact of the intervention.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec0060" view="all">
+                     <ce:label>4.3</ce:label>
+                     <ce:section-title id="sect0065">Different levels of evidence in data collected</ce:section-title>
+                     <ce:para id="par0160" view="all">In ecology, and consequently also in conservation biology, there is a tendency for considering only scientific experiments when assessing the evidence for a particular treatment. Such results mean high level of evidence that is well-documented and easily available. In contrast, ecologists seem more sceptical towards observational studies and down-right negative towards case studies. Even if case studies might not advance science much − if at all − we like to believe that many case studies put together help build an evidence-base for decision support. Within the medical field, there would have been very little advance if only well-designed experiments were published. Instead, depending on circumstances, a whole range of study design are acceptable; the Cochrane Collaboration (<ce:cross-ref id="crf0395" refid="bib0090">Higgins &amp; Green 2016</ce:cross-ref>) lists a dozen (Randomized controlled trial, Quasi-randomized controlled trial; Non-randomized controlled trial; Controlled before-and-after study; Prospective cohort study; Retrospective cohort study; Historically controlled trial; Nested case-control study; Case-control study; Cross-sectional study; Before-and-after comparison; Case report/Case series). It is noteworthy that comparisons of effect sizes recorded in study design considered better or worse rarely show systematic differences (e.g., <ce:cross-ref id="crf0400" refid="bib0050">Golder, Loke, &amp; Bland, 2011</ce:cross-ref>). Hence, we think it is high time for researchers within applied ecology to adopt a more diversified view on “evidence”, similar to that prevailing within medicine (<ce:cross-ref id="crf0405" refid="bib0035">Burns, Rohrich, &amp; Chung, 2011</ce:cross-ref>), thus allowing for decision support to accumulate at a much higher rate than at present.</ce:para>
+                  </ce:section>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment id="ack0005" view="all">
+               <ce:section-title id="sect0070">Acknowledgements</ce:section-title>
+               <ce:para id="par0165" view="all">We thank all the informants for taking time to provide information about their conservation actions across the different sites of <ce:italic>Pulsatilla vernalis</ce:italic>. This study would not have been possible without their help and devotion for <ce:italic>P. vernalis</ce:italic>. The study was financially supported by the <ce:grant-sponsor id="gs0005" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">Biology Education Centre at Uppsala University</ce:grant-sponsor>.</ce:para>
+            </ce:acknowledgment>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="bibl0005" view="all">
+               <ce:section-title id="sect0075">References</ce:section-title>
+               <ce:bibliography-sec id="bibs0005" view="all">
+                  <ce:bib-reference id="bib0005">
+                     <ce:label>Agrawal, 2005</ce:label>
+                     <sb:reference id="sbref0005">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Agrawal</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Inappropriate interpretation of the odds ratio: oddly not that uncommon</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Pediatrics</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>116</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1612</sb:first-page>
+                              <sb:last-page>1613</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0010">
+                     <ce:label>Ahlgren, 1960</ce:label>
+                     <sb:reference id="sbref0010">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.E.</ce:given-name>
+                                 <ce:surname>Ahlgren</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Some effects of fire on reproduction and growth of vegetation in northeastern Minnesota</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>41</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1960</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>431</sb:first-page>
+                              <sb:last-page>445</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0015">
+                     <ce:label>ArtDatabanken, 2015</ce:label>
+                     <sb:reference id="sbref0015">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:surname>ArtDatabanken</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Rödlistade arter i Sverige 2015</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>ArtDatabanken, SLU, Uppsala</sb:maintitle>
+                                 </sb:title>
+                              </sb:series>
+                              <sb:date>2015</sb:date>
+                           </sb:issue>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary]</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0020">
+                     <ce:label>Åström and Stridh, 2003</ce:label>
+                     <sb:reference id="sbref0020">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Åström</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Stridh</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Mosippa: Årets vöxt 2002</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Svensk Botanisk Tidskrift</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>97</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>117</sb:first-page>
+                              <sb:last-page>126</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish]</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0025">
+                     <ce:label>Betz et al., 2013</ce:label>
+                     <sb:reference id="sbref0025">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Betz</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Scheuerer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Reisch</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Population reinforcement: a glimmer of hope for the conservation of the highly endangered Spring Pasque flower (<ce:italic>Pulsatilla vernalis</ce:italic>)</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biological Conservation</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>168</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>161</sb:first-page>
+                              <sb:last-page>167</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0030">
+                     <ce:label>Borenstein et al., 2009</ce:label>
+                     <sb:reference id="sbref0030">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Borenstein</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.V.</ce:given-name>
+                                 <ce:surname>Hedges</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.P.T.</ce:given-name>
+                                 <ce:surname>Higgins</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.R.</ce:given-name>
+                                 <ce:surname>Rothstein</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Introduction to meta-analysis</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>John Wiley &amp; Sons Ltd</sb:name>
+                                 <sb:location>West Sussex</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0035">
+                     <ce:label>Burns et al., 2011</ce:label>
+                     <sb:reference id="sbref0035">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.B.</ce:given-name>
+                                 <ce:surname>Burns</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.J.</ce:given-name>
+                                 <ce:surname>Rohrich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.C.</ce:given-name>
+                                 <ce:surname>Chung</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The levels of evidence and their role in evidence-based medicine</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Plastic and Reconstructive Surgery</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>128</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>305</sb:first-page>
+                              <sb:last-page>310</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0040">
+                     <ce:label>Gagnon et al., 2015</ce:label>
+                     <sb:reference id="sbref0040">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.R.</ce:given-name>
+                                 <ce:surname>Gagnon</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.A.</ce:given-name>
+                                 <ce:surname>Passmore</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Slocum</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.A.</ce:given-name>
+                                 <ce:surname>Myers</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.E.</ce:given-name>
+                                 <ce:surname>Harms</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.J.</ce:given-name>
+                                 <ce:surname>Platt</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Fuels and fires influence vegetation via above-and belowground pathways in a high-diversity plant community</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>103</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2015</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1009</sb:first-page>
+                              <sb:last-page>1019</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0045">
+                     <ce:label>Gates, 2002</ce:label>
+                     <sb:reference id="sbref0045">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Gates</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Review of methodology of quantitative reviews using meta-analysis in ecology</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Animal Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>71</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>547</sb:first-page>
+                              <sb:last-page>557</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0050">
+                     <ce:label>Golder et al., 2011</ce:label>
+                     <sb:reference id="sbref0050">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Golder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.K.</ce:given-name>
+                                 <ce:surname>Loke</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Bland</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Meta-analyses of adverse effects data derived from randomised controlled trials as compared to observational studies: methodological overview</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>PLoS Medicine</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>8</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>e1001026</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0055">
+                     <ce:label>Granström, 2001</ce:label>
+                     <sb:reference id="sbref0055">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Granström</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Fire management for biodiversity in the European boreal forest</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Scandinavian Journal of Forest Research</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>16</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2001</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>62</sb:first-page>
+                              <sb:last-page>69</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0060">
+                     <ce:label>Grzyl and Ronikier, 2011</ce:label>
+                     <sb:reference id="sbref0060">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Grzyl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Ronikier</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Pulsatilla vernalis (Ranunculaceae) in the Polish lowlands: current population resources of a declining species</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Polish Botanical Journal</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>56</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>185</sb:first-page>
+                              <sb:last-page>194</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0065">
+                     <ce:label>Grzyl et al., 2013</ce:label>
+                     <sb:reference id="sbref0065">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Grzyl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Niewiadomski</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Woziwoda</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Soil environment of Pulsatilla vernalis (L.) Mill: at selected sites in the Polish lowland</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Acta Societatis Botanicorum Poloniae</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>82</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>267</sb:first-page>
+                              <sb:last-page>273</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0070">
+                     <ce:label>Grzyl et al., 2014</ce:label>
+                     <sb:reference id="sbref0070">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Grzyl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kiedrzynski</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.M.</ce:given-name>
+                                 <ce:surname>Zielinska</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Rewicz</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The relationship between climatic conditions and generative reproduction of a lowland population of <ce:italic>Pulsatilla vernalis</ce:italic>: the last breath of a relict plant or a fluctuating cycle of regeneration?</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Plant Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>215</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>457</sb:first-page>
+                              <sb:last-page>466</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0075">
+                     <ce:label>Gurevitch and Hedges, 1999</ce:label>
+                     <sb:reference id="sbref0075">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Gurevitch</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.V.</ce:given-name>
+                                 <ce:surname>Hedges</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Statistical issues in ecological meta-analyses</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>80</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1999</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1142</sb:first-page>
+                              <sb:last-page>1149</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0080">
+                     <ce:label>Harrison, 2011</ce:label>
+                     <sb:reference id="sbref0080">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Harrison</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Getting started with meta-analysis</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Methods in Ecology and Evolution</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>2</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1</sb:first-page>
+                              <sb:last-page>10</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0085">
+                     <ce:label>Hedwall et al., 2013</ce:label>
+                     <sb:reference id="sbref0085">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.O.</ce:given-name>
+                                 <ce:surname>Hedwall</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Brunet</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Nordin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Berg</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Changes in the abundance of keystone forest floor species in response to changes of forest structure</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Vegetation Science</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>24</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>296</sb:first-page>
+                              <sb:last-page>306</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0090">
+                     <ce:label>Higgins and Green, 2016</ce:label>
+                     <sb:reference id="sbref0090">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.P.T.</ce:given-name>
+                                 <ce:surname>Higgins</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Green</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Cochrane handbook for systematic reviews of interventions Version 5 1.0</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2016</sb:date>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>[Accessed August 2016]</sb:comment>
+                        <sb:host>
+                           <sb:e-host>
+                              <ce:inter-ref id="intr0015" xlink:href="http://handbook.cochrane.org/" xlink:type="simple">http://handbook.cochrane.org/</ce:inter-ref>
+                           </sb:e-host>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0095">
+                     <ce:label>Hultén and Fries, 1986</ce:label>
+                     <sb:reference id="sbref0095">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Hultén</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fries</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Atlas of North European vascular plants: north of the Tropic of Cancer I-III</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>1986</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Koeltz Scientific Books</sb:name>
+                                 <sb:location>Königstein</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0100">
+                     <ce:label>Kalamees et al., 2005</ce:label>
+                     <sb:reference id="sbref0100">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Kalamees</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Püssa</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Vanha-Majamaa</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Zobel</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The effects of fire and stand age on seedling establishment of <ce:italic>Pulsatilla patens</ce:italic> in a pine-dominated boreal forest</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Canadian Journal of Botany</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>83</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>688</sb:first-page>
+                              <sb:last-page>693</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0105">
+                     <ce:label>Kalliovirta et al., 2006</ce:label>
+                     <sb:reference id="sbref0105">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kalliovirta</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Ryttäri</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.K.</ce:given-name>
+                                 <ce:surname>Heikkinen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Population structure of a threatened plant, <ce:italic>Pulsatilla patens:</ce:italic> in boreal forests: modelling relationships to overgrowth and site closure</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biodiversity and Conservation</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>15</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>3095</sb:first-page>
+                              <sb:last-page>3108</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0110">
+                     <ce:label>Kellner, 1993</ce:label>
+                     <sb:reference id="sbref0110">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>O.</ce:given-name>
+                                 <ce:surname>Kellner</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effects of nitrogen addition on the population dynamics and flowering of <ce:italic>Pulsatilla vernalis</ce:italic>
+                              </sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Canadian Journal of Botany</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>71</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1993</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>732</sb:first-page>
+                              <sb:last-page>736</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0115">
+                     <ce:label>Koricheva et al., 2013</ce:label>
+                     <sb:reference id="sbref0115">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Koricheva</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Gurevitch</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Mengersen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Handbook of meta-analysis in ecology and evolution</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2013</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Princeton University Press</sb:name>
+                                 <sb:location>Princeton and Oxford</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0120">
+                     <ce:label>Lindell, 2001</ce:label>
+                     <sb:reference id="sbref0120">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Lindell</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Pulsatilla</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:book-series>
+                                 <sb:editors>
+                                    <sb:editor>
+                                       <ce:given-name>B.</ce:given-name>
+                                       <ce:surname>Jonsell</ce:surname>
+                                    </sb:editor>
+                                 </sb:editors>
+                                 <sb:series>
+                                    <sb:title>
+                                       <sb:maintitle>Flora Nordica</sb:maintitle>
+                                    </sb:title>
+                                    <sb:volume-nr>vol. 2</sb:volume-nr>
+                                 </sb:series>
+                              </sb:book-series>
+                              <sb:date>2001</sb:date>
+                              <sb:publisher>
+                                 <sb:name>The Bergius Foundation Stockholm</sb:name>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>305</sb:first-page>
+                              <sb:last-page>307</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0125">
+                     <ce:label>Malmqvist et al., 2006</ce:label>
+                     <sb:reference id="sbref0125">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Malmqvist</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Andersson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>U.</ce:given-name>
+                                 <ce:surname>Arup</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.G.</ce:given-name>
+                                 <ce:surname>Nilsson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Svensson</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Åtgärdsprogram för bevarande av sex hotade bokskogsarter</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Naturvårdsverket, Rapport</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>5553</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>60</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary.]</sb:comment>
+                        <sb:host>
+                           <sb:e-host>
+                              <ce:inter-ref id="intr0020" xlink:href="http://www.naturvardsverket.se/Documents/publikationer/620-5553-4.pdf" xlink:type="simple">http://www.naturvardsverket.se/Documents/publikationer/620-5553-4.pdf</ce:inter-ref>
+                           </sb:e-host>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0130">
+                     <ce:label>Milberg and Bergman, 2010</ce:label>
+                     <sb:reference id="sbref0130">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Milberg</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.-O.</ce:given-name>
+                                 <ce:surname>Bergman</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Evidensbaserad naturvård: nytt begrepp och ny färdriktnig?</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Svensk Botanisk Tidskrift</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>104</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>18</sb:first-page>
+                              <sb:last-page>22</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary.]</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0135">
+                     <ce:label>Milberg, 2014</ce:label>
+                     <sb:reference id="sbref0135">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Milberg</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Evidence-based vegetation management: prospects and challenges</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Applied Vegetation Science</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>17</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>604</sb:first-page>
+                              <sb:last-page>608</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0140">
+                     <ce:label>Ottvall, 2016</ce:label>
+                     <sb:reference id="sbref0140">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Ottvall</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Åtgärdsprogram för hotade vadare på strandängar</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Naturvårdsverket, Rapport</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>6680</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2016</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>54</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary.]</sb:comment>
+                        <sb:host>
+                           <sb:e-host>
+                              <ce:inter-ref id="intr0025" xlink:href="http://www.naturvardsverket.se/Documents/publikationer6400/978-91-620-6680-2.pdf?pid%20=%2015518" xlink:type="simple">http://www.naturvardsverket.se/Documents/publikationer6400/978-91-620-6680-2.pdf?pid = 15518</ce:inter-ref>
+                           </sb:e-host>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0145">
+                     <ce:label>Pullin and Knight, 2003</ce:label>
+                     <sb:reference id="sbref0145">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.S.</ce:given-name>
+                                 <ce:surname>Pullin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.M.</ce:given-name>
+                                 <ce:surname>Knight</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Support for decision making in conservation practice: an evidence-based approach</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal for Nature Conservation</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>11</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>83</sb:first-page>
+                              <sb:last-page>90</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0150">
+                     <ce:label>Pullin and Stewart, 2006</ce:label>
+                     <sb:reference id="sbref0150">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.S.</ce:given-name>
+                                 <ce:surname>Pullin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.B.</ce:given-name>
+                                 <ce:surname>Stewart</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Guidelines for systematic review in conservation and environmental management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conservation Biology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1647</sb:first-page>
+                              <sb:last-page>1656</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0155">
+                     <ce:label>Reyes et al., 2015</ce:label>
+                     <sb:reference id="sbref0155">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>O.</ce:given-name>
+                                 <ce:surname>Reyes</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Kaal</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Aran</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Gago</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Bernal</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Garcia-Duro</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The effects of ash and black carbon (biochar) on germination of different tree species</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Fire Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>11</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2015</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>119</sb:first-page>
+                              <sb:last-page>133</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0160">
+                     <ce:label>Ronikier et al., 2008</ce:label>
+                     <sb:reference id="sbref0160">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Ronikier</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Costa</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.F.</ce:given-name>
+                                 <ce:surname>Aguilar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.N.</ce:given-name>
+                                 <ce:surname>Feliner</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Küpfer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Mirek</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Phylogeography of <ce:italic>Pulsatilla vernalis</ce:italic> (L.) Mill: (Ranunculaceae): chloroplast DNA reveals two evolutionary lineages across central Europe and Scandinavia</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Biogeography</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>35</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1650</sb:first-page>
+                              <sb:last-page>1664</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0165">
+                     <ce:label>Sandström et al., 2014</ce:label>
+                     <sb:reference id="sbref0165">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Sandström</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Milberg</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.M.</ce:given-name>
+                                 <ce:surname>Svensson</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Har tidigare åtgärder för att stärka mosippan varit effektiva? Ett steg mot evidensbaserad naturvård i Sverige</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Svensk Botanisk Tidskrift</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>108</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>26</sb:first-page>
+                              <sb:last-page>33</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary]</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0170">
+                     <ce:label>Sandström, 2013</ce:label>
+                     <sb:reference id="sbref0170">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Sandström</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Management of Pulsatilla vernalis in Sweden using an evidence-based perspective. MSc thesis</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2013</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Institutionen för biologisk grundutbildning, Uppsala University</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0175">
+                     <ce:label>Schimmel and Granström, 1996</ce:label>
+                     <sb:reference id="sbref0175">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Schimmel</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Granström</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Fire severity and vegetation response in the boreal Swedish forest</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>77</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1996</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1436</sb:first-page>
+                              <sb:last-page>1450</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0180">
+                     <ce:label>Spooner et al., 2015</ce:label>
+                     <sb:reference id="sbref0180">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Spooner</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.K.</ce:given-name>
+                                 <ce:surname>Smith</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.J.</ce:given-name>
+                                 <ce:surname>Sutherland</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Trends, biases and effectiveness in reported conservation interventions</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conservation Evidence</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>12</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2015</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>2</sb:first-page>
+                              <sb:last-page>7</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0185">
+                     <ce:label>Ståhl and Edqvist, 2006</ce:label>
+                     <ce:other-ref id="oref0185">
+                        <ce:textref>Ståhl, P., Edqvist, M., (2006). <ce:italic>Pulsatilla vernalis</ce:italic> − mosippa. <ce:inter-ref id="intr0030" xlink:href="http://artfakta.artdatabanken.se/taxon/185" xlink:type="simple">http://artfakta.artdatabanken.se/taxon/185</ce:inter-ref> 3. Date visited 15 May 2015. ArtDatabanken, Uppsala, Sweden. In Swedish.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0190">
+                     <ce:label>Stewart et al., 2005</ce:label>
+                     <sb:reference id="sbref0190">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>G.B.</ce:given-name>
+                                 <ce:surname>Stewart</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.F.</ce:given-name>
+                                 <ce:surname>Coles</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.S.</ce:given-name>
+                                 <ce:surname>Pullin</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Applying evidence-based practice in conservation management: lessons from the first systematic review and dissemination projects</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biological Conservation</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>126</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>270</sb:first-page>
+                              <sb:last-page>278</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0195">
+                     <ce:label>Stewart et al., 2009</ce:label>
+                     <sb:reference id="sbref0195">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>G.B.</ce:given-name>
+                                 <ce:surname>Stewart</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.R.</ce:given-name>
+                                 <ce:surname>Bayliss</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.A.</ce:given-name>
+                                 <ce:surname>Showler</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.J.</ce:given-name>
+                                 <ce:surname>Sutherland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.S.</ce:given-name>
+                                 <ce:surname>Pullin</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effectiveness of engineered in-stream structure mitigation measures to increase salmonid abundance: a systematic review</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecological Applications</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>19</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>931</sb:first-page>
+                              <sb:last-page>941</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0200">
+                     <ce:label>Stridh et al., 2016</ce:label>
+                     <sb:reference id="sbref0200">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Stridh</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Granström</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Sallmén</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>ötgérdsprogram fÅr mosippa 2016–2020</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Naturvärdsverket. Rappport</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>6726</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2016</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>51</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[In Swedish with English summary]</sb:comment>
+                        <sb:host>
+                           <sb:e-host>
+                              <ce:inter-ref id="intr0035" xlink:href="http://www.naturvardsverket.se/Documents/publikationer6400/978-91-620-6726-7.pdf" xlink:type="simple">http://www.naturvardsverket.se/Documents/publikationer6400/978-91-620-6726-7.pdf</ce:inter-ref>
+                           </sb:e-host>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0205">
+                     <ce:label>Sutherland et al., 2004</ce:label>
+                     <sb:reference id="sbref0205">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>W.J.</ce:given-name>
+                                 <ce:surname>Sutherland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.S.</ce:given-name>
+                                 <ce:surname>Pullin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.M.</ce:given-name>
+                                 <ce:surname>Dolman</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.M.</ce:given-name>
+                                 <ce:surname>Knight</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The need for evidence-based conservation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Trends in Ecology and Evolution</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>19</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2004</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>305</sb:first-page>
+                              <sb:last-page>308</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0210">
+                     <ce:label>Thompson and Higgins, 2002</ce:label>
+                     <sb:reference id="sbref0210">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.G.</ce:given-name>
+                                 <ce:surname>Thompson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.P.T.</ce:given-name>
+                                 <ce:surname>Higgins</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>How should meta-regression analyses be undertaken and interpreted?</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Statistics in Medicine</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>21</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1559</sb:first-page>
+                              <sb:last-page>1573</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0215">
+                     <ce:label>Zielińska et al., 2016</ce:label>
+                     <sb:reference id="sbref0215">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.M.</ce:given-name>
+                                 <ce:surname>Zielińska</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kiedrzyński</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Grzyl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Rewicz</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Forest roadsides harbour less competitive habitats for a relict mountain plant (<ce:italic>Pulsatilla vernalis</ce:italic>) in lowlands</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Scientific Reports</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>6</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2016</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>31913</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

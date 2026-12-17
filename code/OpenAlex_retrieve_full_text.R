@@ -20,7 +20,7 @@ suppressPackageStartupMessages({
 library(synthesisr)
 library(revtools)
 ris_path <- "data/abstracts_include.ris"
-out_dir  <- "data/pdfs"
+out_dir  <- "data/pdfs/openalex"
 email    <- "agkeller@berkeley.edu"
 oa_key   <- NA            
 

@@ -1,0 +1,1900 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1574954115001405</prism:url><dc:identifier>doi:10.1016/j.ecoinf.2015.08.004</dc:identifier><eid>1-s2.0-S1574954115001405</eid><prism:doi>10.1016/j.ecoinf.2015.08.004</prism:doi><pii>S1574-9541(15)00140-5</pii><dc:title>Combining a growth-simulation model with acoustic-wood tomography as a decision-support tool for adaptive management and conservation of forest ecosystems </dc:title><prism:publicationName>Ecological Informatics</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>15749541</prism:issn><prism:volume>30</prism:volume><prism:startingPage>309</prism:startingPage><prism:endingPage>312</prism:endingPage><prism:pageRange>309-312</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2015-11-30</prism:coverDate><prism:coverDisplayDate>November 2015</prism:coverDisplayDate><prism:copyright>Copyright © 2015 Elsevier B.V. All rights reserved.</prism:copyright><prism:publisher>Elsevier B.V.</prism:publisher><dc:creator>Simon, Jaroslav</dc:creator><dc:creator>Machar, Ivo</dc:creator><dc:creator>Brus, Jan</dc:creator><dc:creator>Pechanec, Vilém</dc:creator><dc:description>
+                  The paper deals with the application of growth-simulation model SYBILA in conjunction with pulse tomography ARBOTOM for the evaluation of the strategy that was chosen for the management and protection of hardwood floodplain-forest in two study sites in Litovelske Pomoravi Protected Landscape Area (Czech Republic). The results of the simulation-growth model, supplemented by wood tomography showed that the current method of protection and management of the studied floodplain-forest ecosystems would lead to a change in habitat character, which is in conflict with the basic mission of Natura 2000. Simultaneous application of both non-invasive methods enables adjustments to the protected area management plan in accordance with the principles of adaptive ecosystem management. The results of the paper show that the combination of the two relatively new non-invasive methods of ecological research can be a promising support tool for adaptive ecosystem management and protection of forest ecosystems in protected areas.
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><dcterms:subject>ARBOTOM</dcterms:subject><dcterms:subject>Biodiversity</dcterms:subject><dcterms:subject>Lowland hardwood floodplain-forest</dcterms:subject><dcterms:subject>Natura 2000</dcterms:subject><dcterms:subject>SYBILA</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S1574954115001405" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1574954115001405" rel="scidir"/></coredata><scopus-id>84948764970</scopus-id><scopus-eid>2-s2.0-84948764970</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84948764970" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>273474</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291728</xocs:ssid>
+         <xocs:ssid type="subj">291780</xocs:ssid>
+         <xocs:ssid type="subj">291840</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Ecological Informatics</xocs:srctitle>
+      <xocs:normalized-srctitle>ECOLOGICALINFORMATICS</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20150904">2015-09-04</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20150904">2015-09-04</xocs:available-online-date>
+      <xocs:vor-load-date yyyymmdd="20151129">2015-11-29</xocs:vor-load-date>
+      <xocs:vor-available-online-date yyyymmdd="20151129">2015-11-29</xocs:vor-available-online-date>
+      <xocs:ew-transaction-id>2019-10-28T15:26:05</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S1574954115001405</xocs:eid>
+      <xocs:pii-formatted>S1574-9541(15)00140-5</xocs:pii-formatted>
+      <xocs:pii-unformatted>S1574954115001405</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.ecoinf.2015.08.004</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.4</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S1574954115X00082</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20191029">2019-10-29T13:43:10.881234Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20151101</xocs:date-search-begin>
+      <xocs:date-search-end>20151130</xocs:date-search-end>
+      <xocs:year-nav>2015</xocs:year-nav>
+      <xocs:indexeddate epoch="1441353590">2015-09-04T07:59:50.750871Z</xocs:indexeddate>
+      <xocs:articleinfo>articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sectiontitle sortorder srctitle srctitlenorm srctype ssids alllist content subj subheadings suppl tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav body acknowledge affil articletitle auth authfirstini authfull authkeywords authlast grantsponsor grantsponsorid primabst ref</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>1574-9541</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>15749541</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="1">true</xocs:crossmark>
+      <xocs:vol-first>30</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>30</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 30</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>20</xocs:sort-order>
+      <xocs:first-fp>309</xocs:first-fp>
+      <xocs:last-lp>312</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>309</xocs:first-page>
+         <xocs:last-page>312</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201511</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>November 2015</xocs:cover-date-text>
+      <xocs:cover-date-start>2015-11-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2015-11-30</xocs:cover-date-end>
+      <xocs:cover-date-year>2015</xocs:cover-date-year>
+      <xocs:hub-sec>
+         <xocs:hub-sec-title>Special Issue on The use of spatial ecology to underpin conservation action; Edited by Mark O’Connell, Richard Smithers</xocs:hub-sec-title>
+      </xocs:hub-sec>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2015 Elsevier B.V. All rights reserved.</xocs:copyright-line>
+      <xocs:normalized-article-title>COMBININGAGROWTHSIMULATIONMODELACOUSTICWOODTOMOGRAPHYADECISIONSUPPORTTOOLFORADAPTIVEMANAGEMENTCONSERVATIONFORESTECOSYSTEMS</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>SIMON</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>J</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>2</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Materials and methods</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Study sites</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>History, forest management and conservation at the study sites</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Forest growth-simulation model and its verification by the method of acoustic-wood tomography</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>3</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Results</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Results of growth-simulation models</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Results</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Combining both methods as a decision-support tool</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>4</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Discussion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>5</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Conclusion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgement</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="rf0135">
+            <xocs:ref-normalized-surname>ARCINIEGAS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0005">
+            <xocs:ref-normalized-surname>COOK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>531</xocs:ref-first-fp>
+            <xocs:ref-last-lp>541</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf9000">
+            <xocs:ref-normalized-surname>DACKERMANN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>787</xocs:ref-first-fp>
+            <xocs:ref-last-lp>803</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>U</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0140">
+            <xocs:ref-normalized-surname>FABRIKA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>315</xocs:ref-first-fp>
+            <xocs:ref-last-lp>341</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>SUSTAINABLEFORESTMANAGEMENTGROWTHMODELSFOREUROPE</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>IMPLEMENTINGTREEGROWTHMODELSINSLOVAKIA</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0010">
+            <xocs:ref-normalized-surname>FABRIKA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>155</xocs:ref-first-fp>
+            <xocs:ref-last-lp>164</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-article-title>MODELINGNATURALDISTURBANCESINTREEGROWTHMODELSIBYLA</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0015">
+            <xocs:ref-normalized-surname>FLIERVOET</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1033</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1042</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0020">
+            <xocs:ref-normalized-surname>JOHNSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>ECOLOGYSILVICULTUREOAKS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0025">
+            <xocs:ref-normalized-surname>JONSSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>9</xocs:ref-first-fp>
+            <xocs:ref-last-lp>29</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>SETTINGCONSERVATIONTARGETSFORMANAGEDFORESTLANDSCAPES</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>SETTINGCONSERVATIONTARGETSPASTPRESENTAPPROACHES</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0145">
+            <xocs:ref-normalized-surname>KANGAS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>222</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>MANAGINGFORESTECOSYSTEMS</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>DECISIONSUPPORTFORFORESTMANAGEMENT</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0045">
+            <xocs:ref-normalized-surname>KLIMO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>623</xocs:ref-first-fp>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf5140">
+            <xocs:ref-normalized-surname>MACKA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>27</xocs:ref-first-fp>
+            <xocs:ref-last-lp>40</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Z</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>HISTORYBIODIVERSITYMANAGEMENTFLOODPLAINFORESTCASESTUDYNATIONALNATURERESERVEVRAPACCZECHREPUBLIC</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>GEOLOGYGEOMORPHOLOGYHUMANIMPACTOVERFLUVIALSYSTEM</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0050">
+            <xocs:ref-normalized-surname>MACHAR</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>I</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>HISTORYBIODIVERSITYMANAGEMENTFLOODPLAINFORESTCASESTUDYNATIONALNATURERESERVEVRAPACCZECHREPUBLIC</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0055">
+            <xocs:ref-normalized-surname>MACHAR</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>I</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>HISTORYBIODIVERSITYMANAGEMENTFLOODPLAINFORESTINRESERVECASESTUDYLOCALITYBAHNANEARLITOVELCZECHREPUBLIC</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0155">
+            <xocs:ref-normalized-surname>MADERA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>54</xocs:ref-first-fp>
+            <xocs:ref-last-lp>80</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>BIODIVERSITYTARGETMANAGEMENTFLOODPLAINFORESTSINMORAVARIVERBASIN</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>EVALUATIONBIODIVERSITYVASCULARPLANTSINFLOODPLAINFORESTSMORAVARIVERALUVIUM</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0160">
+            <xocs:ref-normalized-surname>MIKO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>43</xocs:ref-first-fp>
+            <xocs:ref-last-lp>49</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>OCHRPRIRAKRAJVCESKEREPUBLICE</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>NATURELANDSCAPEPROTECTIONINEUROPEANCONTEXT</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0165">
+            <xocs:ref-normalized-surname>MUYS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>86</xocs:ref-first-fp>
+            <xocs:ref-last-lp>99</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0075">
+            <xocs:ref-normalized-surname>PRETZSCH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>3</xocs:ref-first-fp>
+            <xocs:ref-last-lp>21</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0170">
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-normalized-srctitle>MANAGINGFORESTECOSYSTEMS</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>MULTIOBJECTIVEFORESTPLANNING</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0175">
+            <xocs:ref-normalized-surname>RINN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1999</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>F</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>DEVICEFORINVESTIGATIONMATERIALSCOMBINEDTHREEDIMENSIONALSTRESSWAVEIMPEDANCETOMOGRAPHYUSINGSENZORCHAINS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0085">
+            <xocs:ref-normalized-surname>ROMPORTL</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>16</xocs:ref-first-fp>
+            <xocs:ref-last-lp>39</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>D</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0090">
+            <xocs:ref-normalized-surname>SCHNITZLER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>97</xocs:ref-first-fp>
+            <xocs:ref-last-lp>117</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0095">
+            <xocs:ref-normalized-surname>SCHUBERT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>107</xocs:ref-first-fp>
+            <xocs:ref-last-lp>112</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0180">
+            <xocs:ref-normalized-surname>SEDMAK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>IMPLEMENTATIONDSSTOOLSFORESTRYPRACTICEZVOLEN</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>APPLICATIONSIMULATIONOPTIMIZATIONTOOLSFORDEVELOPINGFORESTMANAGEMENTPLANSINSLOVAKNATURALMANAGEMENTCONDITIONS</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0100">
+            <xocs:ref-normalized-surname>SIMON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>213</xocs:ref-first-fp>
+            <xocs:ref-last-lp>224</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0195">
+            <xocs:ref-normalized-surname>SIMON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>273</xocs:ref-first-fp>
+            <xocs:ref-last-lp>288</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0110">
+            <xocs:ref-normalized-surname>TUCEK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>179</xocs:ref-first-fp>
+            <xocs:ref-last-lp>182</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0125">
+            <xocs:ref-normalized-surname>VANDEKERKHOVE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>425</xocs:ref-first-fp>
+            <xocs:ref-last-lp>435</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0130">
+            <xocs:ref-normalized-surname>WANG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>127</xocs:ref-first-fp>
+            <xocs:ref-last-lp>137</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>X</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0185">
+            <xocs:ref-normalized-surname>YANG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>2270</xocs:ref-first-fp>
+            <xocs:ref-last-lp>2276</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>X</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>INTCONFERENCEENERGYENVIRONMENTALSCIENCE</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>STUDYCORRELATIONBETWEENMECHANICALCHARACTERISTICSNONDESTRUCTIVETESTINGSTRESSWAVEINPOPLARLOGS</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0120">
+            <xocs:ref-normalized-surname>YU</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>48</xocs:ref-first-fp>
+            <xocs:ref-last-lp>54</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0190">
+            <xocs:ref-normalized-surname>ZVARA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>BIOSTATISTIKA</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>SIMONX2015X309</xocs:refkey3>
+         <xocs:refkey4lp>SIMONX2015X309X312</xocs:refkey4lp>
+         <xocs:refkey4ai>SIMONX2015X309XJ</xocs:refkey4ai>
+         <xocs:refkey5>SIMONX2015X309X312XJ</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+      </xocs:open-access>
+      <xocs:self-archiving>
+         <xocs:sa-start-date>2017-11-29T00:00:00Z</xocs:sa-start-date>
+         <xocs:sa-user-license>http://creativecommons.org/licenses/by-nc-nd/4.0/</xocs:sa-user-license>
+      </xocs:self-archiving>
+      <xocs:funding-list has-funding-info="1">
+         <xocs:funding-addon-generated-timestamp>2019-03-29T22:00:32.977Z</xocs:funding-addon-generated-timestamp>
+         <xocs:funding-addon-type>http://vtw.elsevier.com/data/voc/AddOnTypes/50.7/nlp</xocs:funding-addon-type>
+         <xocs:funding-source-document source-document-type="pii">S1574954115001405</xocs:funding-source-document>
+         <xocs:funding>
+            <xocs:funding-agency-matched-string>European Social Fund</xocs:funding-agency-matched-string>
+            <xocs:funding-agency>European Social Fund</xocs:funding-agency>
+            <xocs:funding-agency-id>http://data.elsevier.com/vocabulary/SciValFunders/501100004895</xocs:funding-agency-id>
+            <xocs:funding-agency-country>http://sws.geonames.org/6695072/</xocs:funding-agency-country>
+         </xocs:funding>
+         <xocs:funding>
+            <xocs:funding-agency-matched-string>Czech Ministry of Environment</xocs:funding-agency-matched-string>
+            <xocs:funding-id>CZ.1.07/2.3.00/30.0041</xocs:funding-id>
+            <xocs:funding-id>SP/2D4/59/07</xocs:funding-id>
+         </xocs:funding>
+         <xocs:funding-text>This work was founded by a grant from the Czech Ministry of Environment (SP/2D4/59/07): “Target management of endangered species in habitats of coppice and coppice-with-standards forests of the Natura 2000 network”; and POST-UP II, CZ.1.07/2.3.00/30.0041 financed by the European Social Fund and the state budget of the Czech Republic.  </xocs:funding-text>
+      </xocs:funding-list>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S1574-9541(15)00140-5</xocs:pii-formatted>
+         <xocs:pii-unformatted>S1574954115001405</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S1574954115001405</xocs:eid>
+         <xocs:doi>10.1016/j.ecoinf.2015.08.004</xocs:doi>
+         <xocs:cid>273474</xocs:cid>
+         <xocs:timestamp>2019-10-29T13:43:10.881234Z</xocs:timestamp>
+         <xocs:cover-date-start>2015-11-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2015-11-30</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S1574954115001405-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1574954115001405/MAIN/application/pdf/46cf289141a9bb00471582c1257cff38/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>225838</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>4</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S1574954115001405-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1574954115001405/PREVIEW/image/png/7024da80ab017eec50676bf33da830ae/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>59106</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" version="5.4" docsubtype="fla" xml:lang="en">
+         <item-info>
+            <jid>ECOINF</jid>
+            <aid>597</aid>
+            <ce:pii>S1574-9541(15)00140-5</ce:pii>
+            <ce:doi>10.1016/j.ecoinf.2015.08.004</ce:doi>
+            <ce:copyright type="full-transfer" year="2015">Elsevier B.V.</ce:copyright>
+         </item-info>
+         <head>
+            <ce:title id="ti0005">Combining a growth-simulation model with acoustic-wood tomography as a decision-support tool for adaptive management and conservation of forest ecosystems</ce:title>
+            <ce:author-group id="ag0005">
+               <ce:author id="au0005">
+                  <ce:given-name>Jaroslav</ce:given-name>
+                  <ce:surname>Simon</ce:surname>
+                  <ce:cross-ref refid="af0005" id="cf0005">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au0010">
+                  <ce:given-name>Ivo</ce:given-name>
+                  <ce:surname>Machar</ce:surname>
+                  <ce:cross-ref refid="af0010" id="cf0010">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au0015">
+                  <ce:given-name>Jan</ce:given-name>
+                  <ce:surname>Brus</ce:surname>
+                  <ce:cross-ref refid="af0015" id="cf0015">
+                     <ce:sup loc="post">c</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="cr0005" id="cf2040">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au0020">
+                  <ce:given-name>Vilém</ce:given-name>
+                  <ce:surname>Pechanec</ce:surname>
+                  <ce:cross-ref refid="af0015" id="cf0020">
+                     <ce:sup loc="post">c</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="af0005">
+                  <ce:label>a</ce:label>
+                  <ce:textfn id="tn0005">Department of Forest Management and Applied Geoinformatics, Faculty of Forestry and Wood Technology, Mendel University in Brno, Zemědělská 3, 613 00 Brno, Czech Republic</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Department of Forest Management and Applied Geoinformatics</sa:organization>
+                     <sa:organization>Faculty of Forestry and Wood Technology</sa:organization>
+                     <sa:organization>Mendel University in Brno</sa:organization>
+                     <sa:address-line>Zemědělská 3</sa:address-line>
+                     <sa:city>Brno</sa:city>
+                     <sa:postal-code>613 00</sa:postal-code>
+                     <sa:country>Czech Republic</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:affiliation id="af0010">
+                  <ce:label>b</ce:label>
+                  <ce:textfn id="tn0010">Department of Biology, Faculty of Education, Palacky University, Olomouc, Purkrabská 2, 771 46 Olomouc, Czech Republic</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Department of Biology</sa:organization>
+                     <sa:organization>Faculty of Education</sa:organization>
+                     <sa:organization>Palacky University, Olomouc</sa:organization>
+                     <sa:address-line>Purkrabská 2</sa:address-line>
+                     <sa:city>Olomouc</sa:city>
+                     <sa:postal-code>771 46</sa:postal-code>
+                     <sa:country>Czech Republic</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:affiliation id="af0015">
+                  <ce:label>c</ce:label>
+                  <ce:textfn id="tn0015">Department of Geoinformatics, Faculty of Science, Palacky University, Olomouc, 17. listopadu 50, 771 46 Olomouc, Czech Republic</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Department of Geoinformatics</sa:organization>
+                     <sa:organization>Faculty of Science</sa:organization>
+                     <sa:organization>Palacky University, Olomouc</sa:organization>
+                     <sa:address-line>17. listopadu 50</sa:address-line>
+                     <sa:city>Olomouc</sa:city>
+                     <sa:postal-code>771 46</sa:postal-code>
+                     <sa:country>Czech Republic</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:correspondence id="cr0005">
+                  <ce:label>⁎</ce:label>
+                  <ce:text id="tx2005">Corresponding author.</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="30" month="12" year="2014"/>
+            <ce:date-revised day="14" month="8" year="2015"/>
+            <ce:date-accepted day="28" month="8" year="2015"/>
+            <ce:abstract id="ab0005" view="all" class="author"><ce:abstract-sec id="as0005" view="all">
+                  <ce:simple-para id="sp0005" view="all">The paper deals with the application of growth-simulation model SYBILA in conjunction with pulse tomography ARBOTOM for the evaluation of the strategy that was chosen for the management and protection of hardwood floodplain-forest in two study sites in Litovelske Pomoravi Protected Landscape Area (Czech Republic). The results of the simulation-growth model, supplemented by wood tomography showed that the current method of protection and management of the studied floodplain-forest ecosystems would lead to a change in habitat character, which is in conflict with the basic mission of Natura 2000. Simultaneous application of both non-invasive methods enables adjustments to the protected area management plan in accordance with the principles of adaptive ecosystem management. The results of the paper show that the combination of the two relatively new non-invasive methods of ecological research can be a promising support tool for adaptive ecosystem management and protection of forest ecosystems in protected areas.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:keywords id="ks0005" view="all" class="keyword">
+               <ce:section-title id="st0010">Keywords</ce:section-title>
+               <ce:keyword id="kw0030">
+                  <ce:text id="tx0005">ARBOTOM</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0035">
+                  <ce:text id="tx0010">Biodiversity</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0040">
+                  <ce:text id="tx0015">Lowland hardwood floodplain-forest</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0045">
+                  <ce:text id="tx0020">Natura 2000</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0050">
+                  <ce:text id="tx0025">SYBILA</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="s0005" view="all">
+                  <ce:label>1</ce:label>
+                  <ce:section-title id="st0015">Introduction</ce:section-title>
+                  <ce:para id="p0005" view="all">Floodplain-forests are among the key types of ecosystems of large rivers' floodplains of the European temperate zone (<ce:cross-ref refid="bb0055" id="cf0025">Klimo et al., 2008</ce:cross-ref>) and represent valuable refugia for biodiversity (<ce:cross-ref refid="bb0115" id="cf0030">Schnitzler, Hale, 2005</ce:cross-ref>). The increasing frequency of floods in large rivers floodplains in the context of climate change leads to the need for integrated floodplain management (<ce:cross-ref refid="bb0025" id="cf0035">Fliervoet et al., 2013</ce:cross-ref>). Therefore, floodplain-forest management is at the centre of environmentalists' attention, especially in seeking decision-support tools for conservation strategies applicable to Natura 2000 sites.</ce:para>
+                  <ce:para id="p0010" view="all">This article demonstrates the application of an innovative decision-support tool for sustainable management and protection of floodplain-forest ecosystems in the Czech Republic, which are protected under the European Natura 2000 network (<ce:cross-ref refid="bb0110" id="cf0040">Romportl et al., 2013</ce:cross-ref>). This decision-support tool is based on the application of a growth-simulation model in conjunction with wood-acoustic tomography. Growth-simulation models have been increasingly used as a support tool for the development of forest management plans in the last decade (<ce:cross-ref refid="bb0125" id="cf0045">Sedmak et al., 2013</ce:cross-ref>). Acoustic tomography has been applied in non-destructive analyses of the quality of wooden materials (<ce:cross-ref refid="bb0160" id="cf0050">Wang et al., 2009</ce:cross-ref>) and in arboriculture for non-invasive examinations of the mechanical stability of living trees (<ce:cross-ref refid="bb0120" id="cf0055">Schubert et al., 2009</ce:cross-ref>). The combination of a growth-simulation model and wood-acoustic tomography and its use for the evaluation of forest ecosystem management strategies is a totally innovative approach that has not been applied in European nature conservation so far.</ce:para>
+                  <ce:para id="p0015" view="all">Indent the present paper is to show that the combination of these two modern and non-invasive research methods could be considered as a promising support tool for the development of strategies for the protection and sustainable management of forest ecosystems in protected areas of international importance.</ce:para>
+               </ce:section>
+               <ce:section id="s0010" view="all">
+                  <ce:label>2</ce:label>
+                  <ce:section-title id="st0020">Materials and methods</ce:section-title>
+                  <ce:section id="s0015" view="all">
+                     <ce:label>2.1</ce:label>
+                     <ce:section-title id="st0025">Study sites</ce:section-title>
+                     <ce:para id="p0020" view="all">The research was conducted at two study sites Bahna and Vrapač situated in Litovelske Pomoravi Protected Landscape Area (PLA). The Bahna study site (33.34<ce:hsp sp="0.25"/>ha) and Vrapač study site (80.69<ce:hsp sp="0.25"/>ha) comprise the PLA core zone. Forest ecosystems at both study sites form a continuous complex of floodplain-forests classified as hardwood floodplain-forest of lowland rivers within the Natura 2000 classification (code 91F0). In spite of the differences in historical development of the study sites (see below), the character and species composition of the floodplain-forest vegetation at both study sites is very similar. The main stand level of the floodplain-forest ecosystem at both sites is formed by two dominant species (<ce:italic>Quercus robur</ce:italic> and <ce:italic>Fraxinus excelsior</ce:italic>).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0020" view="all">
+                     <ce:label>2.2</ce:label>
+                     <ce:section-title id="st0030">History, forest management and conservation at the study sites</ce:section-title>
+                     <ce:para id="p0025" view="all">Both study sites differ in the history of anthropogenic impacts on the forest ecosystems. The floodplain-forest ecosystem at the Bahna study site originated from a coppice-with-standards forest. The lower storey was managed as a sprout forest until the 1950s. The upper storey was established by planting seedlings in the 1930s. The seedlings were grown from seeds of local origin from the area of today's PLA. The coppice forest management was terminated in the 1950s and since then the forest has been left to develop naturally as a forest reserve (for details see <ce:cross-ref refid="bb0065" id="cf0060">Machar et al., 2012</ce:cross-ref>). In contrast, the floodplain-forest ecosystem at the Vrapač study site had been managed, as a high forest with a deliberate preference for oak (<ce:italic>Q. robur</ce:italic>) as the main economic tree species since 1872. The current forest stands were established by planting seedlings in the 1930s (i.e. at about the same time as at the Bahna study site). The planting stock of oak trees was grown from acorns purchased from southern Europe (the Sava River catchment) and the planting stock of other tree species was of local origin (for details see <ce:cross-ref refid="bb0060" id="cf0065">Machar et al., 2009</ce:cross-ref>).</ce:para>
+                     <ce:para id="p0030" view="all">The study sites also differ in the level of anthropogenic impact on the river networks. The Morava River at the Bahna study site forms an anastomosing river system and the alluvial forest is flooded annually, usually in spring. At the Vrapač study site, the Morava River was regulated (straightened and enclosed in dykes) in the 1920s, as part of a flood protection project for the town of Litovel. Floods are very rare at the Vrapač study site and occur only during extreme flood events, e.g. in 1997 (<ce:cross-ref refid="bb8000" id="cf1850">Mácka 2009</ce:cross-ref>).</ce:para>
+                     <ce:para id="p0035" view="all">Sustainable forest management is currently applied consistently at both study sites, as so called non-intervention management, aimed at protecting biodiversity and the natural character of hardwood floodplain-forest habitat. This management complies with the requirements of Czech national legislation applicable to Natura 2000 priority habitat types and reflects a basic requirement for long-term maintenance of the habitat type and character (<ce:cross-ref refid="bb0080" id="cf0070">Miko, 2012</ce:cross-ref>).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0025" view="all">
+                     <ce:label>2.3</ce:label>
+                     <ce:section-title id="st0035">Forest growth-simulation model and its verification by the method of acoustic-wood tomography</ce:section-title>
+                     <ce:para id="p0040" view="all">Predictions of the forest ecosystems' future development under the current non-intervention management were simulated for both study sites focused on the future development of the forest ecosystems' dominant trees. To create the model, tree-growth simulator SIBYLA was used, which consists of a set of mathematical algorithms in a comprehensive program package (<ce:cross-ref refid="bb0020" id="cf0075">Fabrika, Vaculciak, 2009</ce:cross-ref>). Dendrometric data on individual trees at the study sites (girth, height, horizontal and height position of the tree in the stand, trunk height, crown diameter, and the quality of the tree) were used as growth-simulation input data. This information was then displayed by the growth simulator in a specified future time period, as a 3-D model of a forest stand, for which biometric and ecological characteristics were generated (<ce:cross-ref refid="bb0095" id="cf0080">Pretzsch et al., 2002</ce:cross-ref>). Model visualizations and forest stand development simulations were performed for the time horizons of 20 and 40<ce:hsp sp="0.25"/>years for both study sites.</ce:para>
+                     <ce:para id="p0045" view="all">To verify these growth models, a non-invasive analysis of the bole of selected individual trees was performed at both study sites using acoustic-wood tomography (<ce:cross-ref refid="bb0005" id="cf0085">Arciniegas et al., in press</ce:cross-ref>). The analysis was conducted with ARBOTOM impulse tomograph (<ce:cross-ref refid="bb0105" id="cf0090">Rinn, 1999</ce:cross-ref>), which is based on the finding that intact wood conducts sound faster than damaged wood with defects (<ce:cross-ref refid="bb9000" id="cf5550">Dackermann et al. 2014</ce:cross-ref>). The ARBOTOM measures the time it takes a mechanical pulse (a shock wave) to travel the distance between sensors placed on the tree trunk. The evaluation of the trunk measurements in two-dimensional tomograms then shows and quantifies cracks and cavities in the measured cross-section of the trunk (<ce:cross-ref refid="bb0145" id="cf0095">Yang, Luo, 2011</ce:cross-ref>). Sixty trees from the upper storey (30 oak and 30 ash) were analysed by the ARBOTOM device at each study site. Measured data from the tomograms at the two study sites were compared and statistically evaluated by a two-sample <ce:italic>t</ce:italic>-test involving two independent samples. To determine a potential relationship between the age of the tree (expressed as a trunk girth measured at a height of 130<ce:hsp sp="0.25"/>cm above the ground) and the level of internal damage to the tree (expressed as a percentage of cracks from mechanical damage to the trunk according to the tomogram), Spearman's rank correlation coefficient was used and statistical significance was validated by a test criterion <ce:italic>t</ce:italic> using STATISTICA 6.0 CZ package (<ce:cross-ref refid="bb0165" id="cf0100">Zvára, 2003</ce:cross-ref>).</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0030" view="all">
+                  <ce:label>3</ce:label>
+                  <ce:section-title id="st0040">Results</ce:section-title>
+                  <ce:section id="s0035" view="all">
+                     <ce:label>3.1</ce:label>
+                     <ce:section-title id="st0045">Results of growth-simulation models</ce:section-title>
+                     <ce:para id="p0050" view="all">Growth-simulation models showed different predictions of the forest stand's future development for each of the study sites. The model of the forest ecosystem at the Bahna study site (<ce:cross-ref refid="bb0135" id="cf0105">Simon et al., 2014</ce:cross-ref>) showed that no significant changes in the structure and diversity of the tree composition are expected within a 20-year time horizon. However, some changes in the structure of the ecosystem will occur within 40-year time horizon, because the character of the forest stand will gradually change from the former coppice to high forest. The gradual spontaneous increase in the internal differentiation of the stand structure will lead to the reduction of stand density and the initiation of the expansion of free unstocked areas. Tree species composition will be similar to the current state.</ce:para>
+                     <ce:para id="p0055" view="all">In contrast, the model of the forest ecosystem at the Vrapač study site (<ce:cross-ref refid="bb0130" id="cf0110">Simon, Machar, 2014</ce:cross-ref>) showed that at this locality the non-intervention management will lead to the homogenization of tree composition, which will manifest itself clearly, especially in the 40-year time horizon. According to the model, the oldest oak trees (<ce:italic>Q. robur</ce:italic>) will gradually disappear. Ash trees (<ce:italic>F. excelsior</ce:italic>) will dominate the upper storey of the forest ecosystem and lime (<ce:italic>Tilia cordata</ce:italic>) will prevail in the lower storey of the forest stand. The structure of the tree component of the ecosystem will be similar to the floodplain-forests in the Morava River floodplain outside Litovelske Pomoravi PLA, managed under systems involving coupes (<ce:cross-ref refid="bb0070" id="cf0115">Maděra, Řepka, 2010</ce:cross-ref>).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0040" view="all">
+                     <ce:label>3.2</ce:label>
+                     <ce:section-title id="st0050">Results</ce:section-title>
+                     <ce:para id="p0060" view="all">The results of non-invasive analysis of the boles of selected oak and ash trees by wood-acoustic tomography support the interpretation of growth-simulation models at both study sites. At the Bahna study site, the tomograms of boles of the studied trees showed a low level of internal mechanical damage (up to 19.6% for oaks and up to 17.4% for ash trees), at the Vrapač study site. However, the tomograms showed a markedly higher level of internal mechanical damage to the boles, especially for oak trees (up to 76.9% for oaks and up to 22.4% for ash trees). The results from the two study sites are significantly different (<ce:italic>t</ce:italic>
+                        <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>2.071; P<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>2.014). The better health of the dominant trees at the Bahna site study may explain the predicted state of the forest in 40-year time horizon (only a change in the stand structure without any significant changes in the species composition was predicted). No statistically significant relationship was found between the age of the trees and the degree of internal damage to the boles for either of the two analysed tree species (oak and ash) at the Bahna study site.</ce:para>
+                     <ce:para id="p0065" view="all">In contrast, a statistically highly significant correlation between the age of measured oak trees and the degree of internal trunk damage was found at the Vrapač study site (calculated value of the Spearman correlation coefficient r<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.79). The test criterion <ce:italic>t</ce:italic>
+                        <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>3.21 at significance level α<ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>0.05 exceeds the critical value and, thus, confirms the existence of a real relationship (the older the oaks, the greater the degree of internal trunk base damage). No significant relationship was found between the age of ash trees and the degree of internal damage to their trunks at Vrapač study site. These results of wood-acoustic tomography, thus, partly explain the results of the growth-simulation model of the forest ecosystem at the Vrapač study site, which showed a development trend towards homogenization of the tree-species composition. The disappearance of oak, as a dominant of the main stand level, within, next 40<ce:hsp sp="0.25"/>years predicted by the model can be attributed to the high degree of internal trunk damage. This could be reflected in the overall vitality of the trees (moreover, the results show that the older the oaks, the greater the degree of internal bole damage).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0045" view="all">
+                     <ce:label>3.3</ce:label>
+                     <ce:section-title id="st0055">Combining both methods as a decision-support tool</ce:section-title>
+                     <ce:para id="p0070" view="all">No significant changes in the character of the hardwood floodplain-forest, defined within the Natura 2000 habitat-type classification, are predicted for the Bahna study site. Simulation indicates that the current structure of the forest stand, which was created by historical management, will gradually change from coppice towards high forest but, within a 40-year time horizon, the growth-simulation model does not show any trends in the forest development that would be relevant in terms of biodiversity protection. Therefore, it can be concluded that over the next 40<ce:hsp sp="0.25"/>years there is no major conflict between the current conservation management strategy and the requirements for the protection of the habitat type within the Natura 2000 network. From this point of view, the strategy of the protection and management of the forest ecosystem at the Bahna study site does not need any revisions.</ce:para>
+                     <ce:para id="p0075" view="all">At the Vrapač study site on the other hand, it was predicted that the current non-intervention management strategy could lead to changes in the habitat character within 40<ce:hsp sp="0.25"/>years and the predicted disappearance of the currently dominant oak trees could result in significant changes in the forest's biodiversity, which contravening with the objective of Natura 2000 network which is a long-term maintenance of the habitat type. The prediction, therefore, provides evidence-based information, which can be used to evaluate the current strategy of the protection and management of the forest ecosystem at the study site and indicates a possible need to revise the current protection management of the forest ecosystem.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0050" view="all">
+                  <ce:label>4</ce:label>
+                  <ce:section-title id="st0060">Discussion</ce:section-title>
+                  <ce:para id="p0080" view="all">The efficiency of sustainable forest management actions implemented for the conservation of biodiversity could be enhanced by the application of decision-support tools based on quantitative methods used to define conservation targets (<ce:cross-ref refid="bb0035" id="cf0120">Jonsson, Villard, 2009</ce:cross-ref>). The experience with the growth-simulation models in forest ecosystems of various geographic regions showed that these models are a promising and reliable quantitative tool for the forest policy and management (<ce:cross-ref refid="bb0040" id="cf0125">Kangas et al., 2008</ce:cross-ref>). Recent development trends in forest simulation for decision-support are related to the development of robust tools with comfortable user interface and the combination of simulation tools with the optimization and choice algorithms eliminates the difference between simulators and decision-support systems (<ce:cross-ref refid="bb0085" id="cf0130">Muys et al., 2010</ce:cross-ref>). The advantage of forest ecosystem growth simulators is their ability to predict a range of outcomes in terms of ecosystem services and sustainability indicators (<ce:cross-ref refid="bb0100" id="cf0135">Pukkala, 2002</ce:cross-ref>). Related to this is the need to develop methods to verify growth-simulation models on the basis of empirical data (<ce:cross-ref refid="bb0015" id="cf0140">Fabrika, Ďurský, 2006</ce:cross-ref>). The presented combination of the growth-simulation model and wood-acoustic tomography in this article demonstrates new possibilities for the application and verification of growth-simulation models for adaptive ecosystem management of forests.</ce:para>
+                  <ce:para id="p0085" view="all">Long-term non-intervention floodplain-forest management leads to an increase in the proportion of dead wood in the ecosystem, which results in promoted biodiversity linked to various forms of rotting wood and dying old trees (<ce:cross-ref refid="bb0155" id="cf0145">Vandekerkhove et al., 2009</ce:cross-ref>). However, the results of growth-simulations, which were performed for both study sites, showed that the non-intervention management applied to hardwood floodplain-forest habitat at the Vrapač study site would lead to a homogenization of tree-species composition. This is an important finding, because it means that the current nature of the hardwood floodplain-forest ecosystem will gradually change under the non-intervention regime — oak trees, which support a significant proportion of the forest's biodiversity, will gradually disappear (<ce:cross-ref refid="bb0030" id="cf0150">Johnson et al., 2002</ce:cross-ref>). The predicted gradual loss in biodiversity is evidently problematic if it occurs in a protected area. In addition, the change in the habitat character (resulting from the loss of pedunculate oak, a species that defines the habitat) is in conflict with the long-term objectives of the Natura 2000 network. In view of these findings, from the application of the growth-simulation model combined with wood-acoustic tomography, the current non-intervention management strategy applied at Vrapač study site should be revised.</ce:para>
+                  <ce:para id="p0090" view="all">An advantage of combining the tomography is the possibility of quantifying to a certain extent the future changes in the dominant tree component of a studied forest ecosystem and, thus, applying, as appropriate, the principles of adaptive ecosystem management. This brings the method presented in this article closer to foresight tools, which are now, developed in ecology to inform strategies for biodiversity protection (<ce:cross-ref refid="bb0010" id="cf0155">Cook et al., 2014</ce:cross-ref>). Further potential for the development of the method, combining growth-simulation models and acoustic wood-tomography could aid evaluation of changes in ecosystem functions of forests in the context of predicted climate change (<ce:cross-ref refid="bb0150" id="cf0160">Yu et al., 2014</ce:cross-ref>).</ce:para>
+               </ce:section>
+               <ce:section id="s0055" view="all">
+                  <ce:label>5</ce:label>
+                  <ce:section-title id="st0065">Conclusion</ce:section-title>
+                  <ce:para id="p0095" view="all">This article demonstrates the application of the growth-simulation model combined with acoustic wood tomography as a decision-support tool for the evaluation and revision of management strategies applied to the hardwood floodplain-forests of lowland rivers in the European temperate zone.</ce:para>
+                  <ce:para id="p0100" view="all">Needs indenting of the conservation management of floodplain-forest ecosystems is (consistent with the objectives of the Natura 2000 network) to maintain the character of the habitat type. At both study sites growth-simulation models enabled prediction of the development of the forest ecosystem's dominant tree component and showed the predicted status of the habitat within a 40-year time horizon, which would be the result of natural succession under the current non-intervention management regime. Non-invasive analyses of dominant trees at both study sites, which were performed using wood-acoustic tomography, helped to shed light on these development trends modelled by growth-simulations. The results permitted the evaluation of the management that is currently applied to the studied floodplain-forest ecosystem in the protected area and provide a basic framework for the adaptive adjustment of the management strategy. Growth-simulation models and acoustic wood tomography are modern and non-invasive research methods and the authors of this article consider their combination as a perspective-support tool for the development and adaptive revisions of the strategies for ecosystem management and protection of forest ecosystems in protected areas. Moreover this method can be used as an important tool in forest management and vulnerability analysis (<ce:cross-ref refid="bb0140" id="cf0165">Tuček et al., 2014</ce:cross-ref>).</ce:para>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment id="ac0005" view="all">
+               <ce:section-title id="st0070">Acknowledgement</ce:section-title>
+               <ce:para id="p0105" view="all">This work was founded by a grant from the Czech <ce:grant-sponsor id="gts0010" sponsor-id="http://dx.doi.org/10.13039/501100004171" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">Ministry of Environment</ce:grant-sponsor> (SP/2D4/59/07): “Target management of endangered species in habitats of coppice and coppice-with-standards forests of the Natura 2000 network”; and POST-UP II, CZ.1.07/2.3.00/30.0041 financed by the <ce:grant-sponsor id="gts0005" sponsor-id="http://dx.doi.org/10.13039/501100004895" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">European Social Fund</ce:grant-sponsor> and the state budget of the Czech Republic.</ce:para>
+            </ce:acknowledgment>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="bi0005" view="all">
+               <ce:section-title id="st0075">References</ce:section-title>
+               <ce:bibliography-sec id="bs0005" view="all">
+                  <ce:bib-reference id="bb0005">
+                     <ce:label>Arciniegas et al., in press</ce:label>
+                     <sb:reference id="rf0135">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Arciniegas</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Prieto</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Brancheriau</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Lasaygues</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Literature review of acoustic and ultrasonic tomography in standing trees</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Trees</sb:maintitle>
+                                 </sb:title>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <ce:doi>10.1007/s00468-014-1062-6</ce:doi>
+                        </sb:host>
+                        <sb:comment>(in press)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0010">
+                     <ce:label>Cook et al., 2014</ce:label>
+                     <sb:reference id="rf0005">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.N.</ce:given-name>
+                                 <ce:surname>Cook</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Inayatullah</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.A.</ce:given-name>
+                                 <ce:surname>Burgman</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.J.</ce:given-name>
+                                 <ce:surname>Sutherland</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.A.</ce:given-name>
+                                 <ce:surname>Wintle</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Strategic foresight: how planning for the unpredictable can improve environmental decision-making</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Trends Ecol. Evol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>29</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>9</sb:issue-nr>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>531</sb:first-page>
+                              <sb:last-page>541</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb9000">
+                     <ce:label>Dackermann et al., 2014</ce:label>
+                     <sb:reference id="rf9000">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>U.</ce:given-name>
+                                 <ce:surname>Dackermann</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Crews</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Kasal</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Riggio</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Rinn</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Tannert</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>In situ assessment of structural timber using stress-wave measurements</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Materials and Structures.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>47</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>5</sb:issue-nr>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>787</sb:first-page>
+                              <sb:last-page>803</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0015">
+                     <ce:label>Fabrika and Ďurský, 2006</ce:label>
+                     <sb:reference id="rf0140">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fabrika</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Ďurský</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Implementing tree growth models in Slovakia</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>H.</ce:given-name>
+                                    <ce:surname>Hasenauer</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Sustainable Forest Management: Growth Models for, Europe</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2006</sb:date>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>315</sb:first-page>
+                              <sb:last-page>341</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0020">
+                     <ce:label>Fabrika and Vaculciak, 2009</ce:label>
+                     <sb:reference id="rf0010">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fabrika</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Vaculciak</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Modeling Natural Disturbances in Tree Growth Model SIBYLA</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>K.</ce:given-name>
+                                    <ce:surname>Strelcova</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Bioclimatology and Natural Hazards</sb:name>
+                                 <sb:location>Polana, Slovakia</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>155</sb:first-page>
+                              <sb:last-page>164</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0025">
+                     <ce:label>Fliervoet et al., 2013</ce:label>
+                     <sb:reference id="rf0015">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.M.</ce:given-name>
+                                 <ce:surname>Fliervoet</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.J.G.</ce:given-name>
+                                 <ce:surname>Van den Born</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.J.M.</ce:given-name>
+                                 <ce:surname>Smits</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Knippenberg</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Combining safety and nature: a multi-stakeholder perspective on integrated floodplain management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Environ. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>128</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1033</sb:first-page>
+                              <sb:last-page>1042</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0030">
+                     <ce:label>Johnson et al., 2002</ce:label>
+                     <sb:reference id="rf0020">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.S.</ce:given-name>
+                                 <ce:surname>Johnson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.R.</ce:given-name>
+                                 <ce:surname>Shifley</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Rogers</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The Ecology and Silviculture of Oaks</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2002</sb:date>
+                              <sb:publisher>
+                                 <sb:name>CABI Publishing</sb:name>
+                                 <sb:location>New York</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0035">
+                     <ce:label>Jonsson and Villard, 2009</ce:label>
+                     <sb:reference id="rf0025">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.G.</ce:given-name>
+                                 <ce:surname>Jonsson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.A.</ce:given-name>
+                                 <ce:surname>Villard</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Setting conservation targets: past and present approaches</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>M.A.</ce:given-name>
+                                    <ce:surname>Villard</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>B.G.</ce:given-name>
+                                    <ce:surname>Jonsson</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Setting Conservation Targets for Managed Forest Landscapes</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Cambridge Univ</sb:name>
+                                 <sb:location>Press</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>9</sb:first-page>
+                              <sb:last-page>29</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0040">
+                     <ce:label>Kangas et al., 2008</ce:label>
+                     <sb:reference id="rf0145">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Kangas</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Kangas</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kurttila</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Decision-support for forest management</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:title>
+                                 <sb:maintitle>Managing Forest Ecosystems</sb:maintitle>
+                              </sb:title>
+                              <sb:book-series>
+                                 <sb:series>
+                                    <sb:volume-nr>vol.16</sb:volume-nr>
+                                 </sb:series>
+                              </sb:book-series>
+                              <sb:date>2008</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Springer</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                           <sb:pages>
+                              <sb:first-page>222</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0055">
+                     <ce:label>Klimo et al., 2008</ce:label>
+                     <sb:reference id="rf0045">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Klimo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Hager</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Matić</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Kulhavý</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Floodplain-forests of the temperate zone of Europe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Lesn. pr. Kostelec nad Čern. lesy</sb:maintitle>
+                                 </sb:title>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>623</sb:first-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb8000">
+                     <ce:label>Mácka, 2009</ce:label>
+                     <sb:reference id="rf5140">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Mácka</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Geology, geomorphology and human impact over the fluvial system</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:title>
+                                 <sb:maintitle>History, Biodiversity, and Management of Floodplain Forest (Case Study of National Nature Reserve Vrapac, Czech Republic).</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Univerzita Palackého</sb:name>
+                                 <sb:location>Olomouc</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>27</sb:first-page>
+                              <sb:last-page>40</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>ISBN 978-80-244-2356-2</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0060">
+                     <ce:label>Machar et al., 2009</ce:label>
+                     <sb:reference id="rf0050">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Machar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.</ce:given-name>
+                                 <ce:surname>Antonin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Cermak</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>History, Biodiversity, and Management of Floodplain-forest (Case Study of National Nature Reserve of Vrapac, Czech Republic)</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Palacky University</sb:name>
+                                 <sb:location>Olomouc</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(140<ce:hsp sp="0.25"/>pp.)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0065">
+                     <ce:label>Machar et al., 2012</ce:label>
+                     <sb:reference id="rf0055">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Machar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Hradilek</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Madera</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Repka</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Cermak</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>History, Biodiversity and Management of the Floodplain-forest in the Reserve: Case Study From Locality Bahna Near Litovel (Czech Republic)</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2012</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Palacky University</sb:name>
+                                 <sb:location>Olomouc</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(65<ce:hsp sp="0.25"/>pp.)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0070">
+                     <ce:label>Maděra and Řepka, 2010</ce:label>
+                     <sb:reference id="rf0155">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Maděra</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Řepka</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Evaluation of biodiversity of vascular plants in floodplain-forests of the Morava River aluvium</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>I.</ce:given-name>
+                                    <ce:surname>Machar</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Biodiversity and Target Management of Floodplain-Forests in the Morava River Basin</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2010</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Palacky University</sb:name>
+                                 <sb:location>Olomouc</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>54</sb:first-page>
+                              <sb:last-page>80</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0080">
+                     <ce:label>Miko, 2012</ce:label>
+                     <sb:reference id="rf0160">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Miko</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Nature and landscape protection in the European context</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>I.</ce:given-name>
+                                    <ce:surname>Machar</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>L.</ce:given-name>
+                                    <ce:surname>Drobilová</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Ochr. přír. a kraj. v Ceske republice</sb:maintitle>
+                              </sb:title>
+                              <sb:book-series>
+                                 <sb:series>
+                                    <sb:volume-nr>vol.I</sb:volume-nr>
+                                 </sb:series>
+                              </sb:book-series>
+                              <sb:date>2012</sb:date>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>43</sb:first-page>
+                              <sb:last-page>49</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0085">
+                     <ce:label>Muys et al., 2010</ce:label>
+                     <sb:reference id="rf0165">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Muys</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Hynynen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Palahi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.J.</ce:given-name>
+                                 <ce:surname>Lexer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fabrika</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Pretzsch</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Gillet</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Briceno</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.</ce:given-name>
+                                 <ce:surname>Nabuurus</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.</ce:given-name>
+                                 <ce:surname>Kint</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Simulation tools for decision-support to adaptive forest management in Europe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>For. syst.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>19</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>SI</sb:issue-nr>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>86</sb:first-page>
+                              <sb:last-page>99</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0095">
+                     <ce:label>Pretzsch et al., 2002</ce:label>
+                     <sb:reference id="rf0075">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Pretzsch</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Biber</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Dursky</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The single tree-based stand simulator SILVA: construction, application and evaluation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>For. Ecol. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>162</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>3</sb:first-page>
+                              <sb:last-page>21</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0100">
+                     <ce:label>Pukkala, 2002</ce:label>
+                     <sb:reference id="rf0170">
+                        <sb:contribution langtype="en">
+                           <sb:title>
+                              <sb:maintitle>Multi-objective forest planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:title>
+                                 <sb:maintitle>Managing Forest Ecosystems</sb:maintitle>
+                              </sb:title>
+                              <sb:book-series>
+                                 <sb:editors>
+                                    <sb:editor>
+                                       <ce:given-name>T.</ce:given-name>
+                                       <ce:surname>Pukkala</ce:surname>
+                                    </sb:editor>
+                                 </sb:editors>
+                                 <sb:series>
+                                    <sb:volume-nr>vol. 6</sb:volume-nr>
+                                 </sb:series>
+                              </sb:book-series>
+                              <sb:date>2002</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Kluwer</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(207<ce:hsp sp="0.25"/>pp.)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0105">
+                     <ce:label>Rinn, 1999</ce:label>
+                     <sb:reference id="rf0175">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Rinn</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Device for Investigation Materials: Combined Three-Dimensional Stress-Wave and Impedance Tomography Using Senzor Chains</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>1999</sb:date>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(PCT/DE00/01467(1999.05.11))</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0110">
+                     <ce:label>Romportl et al., 2013</ce:label>
+                     <sb:reference id="rf0085">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Romportl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Chuman</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Lipský</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Landscape typology of Czechia</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Geografie</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>118</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>16</sb:first-page>
+                              <sb:last-page>39</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0115">
+                     <ce:label>Schnitzler and Hale, 2005</ce:label>
+                     <sb:reference id="rf0090">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Schnitzler</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.W.</ce:given-name>
+                                 <ce:surname>Hale</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Biodiversity of floodplain-forests in Europe and eastern North America: a comparative study of the Rhine and Mississippi Valleys</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biodivers. Conserv.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>14</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>97</sb:first-page>
+                              <sb:last-page>117</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0120">
+                     <ce:label>Schubert et al., 2009</ce:label>
+                     <sb:reference id="rf0095">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Schubert</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Gsell</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Dual</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Motavalli</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Niemz</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Acoustic wood tomography on trees and the challenge of wood heterogeneity</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Holzforschung</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>63</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>107</sb:first-page>
+                              <sb:last-page>112</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0125">
+                     <ce:label>Sedmak et al., 2013</ce:label>
+                     <sb:reference id="rf0180">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Sedmak</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Fabrika</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Bahyl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Pobis</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Tucek</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Application of simulation and optimization tools for developing forest management plans in the Slovak natural and management conditions</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>J.</ce:given-name>
+                                    <ce:surname>Tucek</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Implementation of DSS Tools Into the Forestry Practice, Zvolen</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2013</sb:date>
+                           </sb:edited-book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0130">
+                     <ce:label>Simon and Machar, 2014</ce:label>
+                     <sb:reference id="rf0100">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Simon</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Machar</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Assessment of management strategy for hardwood floodplain-forest ecosystem in protected area</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Acta Univ. Agric. Silvic. Mendel. Brun.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>62</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>213</sb:first-page>
+                              <sb:last-page>224</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0135">
+                     <ce:label>Simon et al., 2014</ce:label>
+                     <sb:reference id="rf0195">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Simon</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.</ce:given-name>
+                                 <ce:surname>Machar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Buček</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Linking the historical research with the growth-simulation model of hardwood floodplain-forests</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Pol. J. Ecol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>62</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>273</sb:first-page>
+                              <sb:last-page>288</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0140">
+                     <ce:label>Tuček et al., 2014</ce:label>
+                     <sb:reference id="rf0110">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Tuček</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Caha</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Janoška</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Vondráková</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Samec</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Bojko</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.</ce:given-name>
+                                 <ce:surname>Voženílek</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Forest vulnerability zones in the Czech Republic</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Maps</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>10</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>179</sb:first-page>
+                              <sb:last-page>182</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0155">
+                     <ce:label>Vandekerkhove et al., 2009</ce:label>
+                     <sb:reference id="rf0125">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Vandekerkhove</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Keersmaer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Menke</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Meyer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Verscelde</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>When nature takes over from man: dead wood accumulation in previously managed oak and beech woodlands in North-Western and Central Europe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>For. Ecol. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>258</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>425</sb:first-page>
+                              <sb:last-page>435</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0160">
+                     <ce:label>Wang et al., 2009</ce:label>
+                     <sb:reference id="rf0130">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>X.</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Wiedenbeck</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Liang</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Acoustic tomography for decay detection in black cherry trees</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Wood Fiber Sci.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>41</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>2</sb:issue-nr>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>127</sb:first-page>
+                              <sb:last-page>137</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0145">
+                     <ce:label>Yang and Luo, 2011</ce:label>
+                     <sb:reference id="rf0185">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>X.</ce:given-name>
+                                 <ce:surname>Yang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Luo</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Study on correlation between mechanical characteristics and non-destructive testing of stress wave in poplar logs</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>X.</ce:given-name>
+                                    <ce:surname>Zhou</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Int. Conference on Energy and Environmental Science</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2011</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Elsevier</sb:name>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>2270</sb:first-page>
+                              <sb:last-page>2276</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0150">
+                     <ce:label>Yu et al., 2014</ce:label>
+                     <sb:reference id="rf0120">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Yu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Wan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Han</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Q.</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Nie</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A model-based method to evaluate the ability of nature reserves to protect endangered tree species in the context of climate change</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>For. Ecol. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>327</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>48</sb:first-page>
+                              <sb:last-page>54</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0165">
+                     <ce:label>Zvára, 2003</ce:label>
+                     <sb:reference id="rf0190">
+                        <sb:contribution langtype="iso" xml:lang="su">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Zvára</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Biostatistika</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2003</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Karolinum</sb:name>
+                              </sb:publisher>
+                              <sb:isbn>80-246-0739-5</sb:isbn>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>(213<ce:hsp sp="0.25"/>pp.)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

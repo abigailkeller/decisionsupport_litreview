@@ -1,0 +1,2733 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S096456911530017X</prism:url><dc:identifier>doi:10.1016/j.ocecoaman.2015.08.018</dc:identifier><eid>1-s2.0-S096456911530017X</eid><prism:doi>10.1016/j.ocecoaman.2015.08.018</prism:doi><pii>S0964-5691(15)30017-X</pii><dc:title>Explicitly incorporating socioeconomic criteria and data into marine protected area zoning </dc:title><prism:publicationName>Ocean &amp; Coastal Management</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>09645691</prism:issn><prism:volume>116</prism:volume><prism:startingPage>523</prism:startingPage><prism:endingPage>529</prism:endingPage><prism:pageRange>523-529</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2015-11-30</prism:coverDate><prism:coverDisplayDate>November 2015</prism:coverDisplayDate><prism:copyright>Copyright © 2015 Elsevier Ltd. All rights reserved.</prism:copyright><prism:publisher>Elsevier Ltd.</prism:publisher><dc:creator>Mangubhai, Sangeeta</dc:creator><dc:creator>Wilson, Joanne R.</dc:creator><dc:creator>Rumetna, Lukas</dc:creator><dc:creator>Maturbongs, Yohanes</dc:creator><dc:creator>Purwanto, </dc:creator><dc:description>
+                  Addressing community needs or aspirations is critical for the success of marine protected areas (MPAs). However MPA design based on the results of systematic conservation planning tools alone does not fully represent important information on socioeconomic factors. This is because of the reliance of conservation planning tools on spatial data which is better suited to ecological rather than socioeconomic factors which are predominantly non-spatial. We present a case study from Raja Ampat in Indonesia, to demonstrate how we developed MPA zoning plans for six multiple use MPAs that encompass more than 1 million ha of the world's most diverse coral reef ecosystems. These were developed by combining analysis of ecological and spatial socioeconomic data using decision support tools (Marzone), and incorporation of non-spatial socioeconomic data from experts, stakeholders, and local communities. By explicitly including socioeconomic criteria and data into MPA zoning, the final zoning plans recognize community use and governance of resources, maximize equity and access to traditional fishing grounds, and better support long-term food security and livelihoods of local communities. These plans also met recommended guidelines for resilient MPA design and were supported by the community and MPA managers (i.e. Raja Ampat Regency and Indonesian National Government). This case study can act as a guide to other MPA managers and conservation practitioners to better incorporate socioeconomic considerations into MPA zoning plans and systematic marine conservation planning.
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><dcterms:subject>Tenure</dcterms:subject><dcterms:subject>Zones</dcterms:subject><dcterms:subject>Marine spatial planning</dcterms:subject><dcterms:subject>Conservation planning</dcterms:subject><dcterms:subject>Indonesia</dcterms:subject><dcterms:subject>Coral triangle</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S096456911530017X" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S096456911530017X" rel="scidir"/></coredata><objects><object ref="gr1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="149" size="16559">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr1.sml?httpAccept=%2A%2F%2A</object><object ref="gr2" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="152" height="164" size="17234">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr2.sml?httpAccept=%2A%2F%2A</object><object ref="gr1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="802" height="547" size="106424">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="514" height="555" size="99598">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr2.jpg?httpAccept=%2A%2F%2A</object><object ref="gr1" category="high" type="IMAGE-HIGH-RES" multimediatype="JPEG image file" mimetype="image/jpeg" width="3551" height="2422" size="642837">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr1_lrg.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="high" type="IMAGE-HIGH-RES" multimediatype="JPEG image file" mimetype="image/jpeg" width="2278" height="2461" size="570771">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-gr2_lrg.jpg?httpAccept=%2A%2F%2A</object><object ref="mmc1" category="standard" type="APPLICATION" multimediatype="Microsoft Word file" mimetype="application/word" size="21261">https://api.elsevier.com/content/object/eid/1-s2.0-S096456911530017X-mmc1.docx?httpAccept=%2A%2F%2A</object></objects><scopus-id>84943543438</scopus-id><scopus-eid>2-s2.0-84943543438</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84943543438" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>271816</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291768</xocs:ssid>
+         <xocs:ssid type="subj">291799</xocs:ssid>
+         <xocs:ssid type="subj">291887</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Ocean &amp; Coastal Management</xocs:srctitle>
+      <xocs:normalized-srctitle>OCEANCOASTALMANAGEMENT</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20151028">2015-10-28</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20151028">2015-10-28</xocs:available-online-date>
+      <xocs:vor-load-date yyyymmdd="20151028">2015-10-28</xocs:vor-load-date>
+      <xocs:vor-available-online-date yyyymmdd="20151028">2015-10-28</xocs:vor-available-online-date>
+      <xocs:ew-transaction-id>2019-10-29T08:37:01</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S096456911530017X</xocs:eid>
+      <xocs:pii-formatted>S0964-5691(15)30017-X</xocs:pii-formatted>
+      <xocs:pii-unformatted>S096456911530017X</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.ocecoaman.2015.08.018</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.2</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S0964569115X00123</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20230428">2023-04-28T05:38:02.020898Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20151101</xocs:date-search-begin>
+      <xocs:date-search-end>20151130</xocs:date-search-end>
+      <xocs:year-nav>2015</xocs:year-nav>
+      <xocs:indexeddate epoch="1446029504">2015-10-28T10:51:44.63672Z</xocs:indexeddate>
+      <xocs:articleinfo>articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sectiontitle sortorder srctitle srctitlenorm srctype ssids alllist content subj subheadings suppl tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav figure table e-component body acknowledge affil appendices articletitle auth authfirstini authfull authkeywords authlast footnotes grantnumber grantsponsor grantsponsorid highlightsabst orcid primabst ref</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>0964-5691</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>09645691</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="1">true</xocs:crossmark>
+      <xocs:vol-first>116</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>116</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 116</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>46</xocs:sort-order>
+      <xocs:first-fp>523</xocs:first-fp>
+      <xocs:last-lp>529</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>523</xocs:first-page>
+         <xocs:last-page>529</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201511</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>November 2015</xocs:cover-date-text>
+      <xocs:cover-date-start>2015-11-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2015-11-30</xocs:cover-date-end>
+      <xocs:cover-date-year>2015</xocs:cover-date-year>
+      <xocs:hub-sec>
+         <xocs:hub-sec-title>Regular Papers</xocs:hub-sec-title>
+      </xocs:hub-sec>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2015 Elsevier Ltd. All rights reserved.</xocs:copyright-line>
+      <xocs:normalized-article-title>EXPLICITLYINCORPORATINGSOCIOECONOMICCRITERIADATAMARINEPROTECTEDAREAZONING</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>MANGUBHAI</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>S</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>1.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Site description</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>2</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Incorporating socio-economic factors into MPA zoning – a case study</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Setting objectives and MPA design criteria</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Collation and collection of spatial and non-spatial socioeconomic data</xocs:item-toc-section-title>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.1</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Spatial data</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>2.2.2</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Non-spatial data</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Decision support tools</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.4</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Modification of zoning scenarios to take account of non-spatial data</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.5</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Multiple reviews of draft zoning plans by stakeholders</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>3</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Formalising and implementing the MPA zoning plans</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Community support for zoning</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Measuring progress</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>4</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Discussion</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgments</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:appendices">
+            <xocs:item-toc-label>Appendix A</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Supplementary data</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="sref1">
+            <xocs:ref-normalized-surname>ABRAMS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>799</xocs:ref-first-fp>
+            <xocs:ref-last-lp>804</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref2">
+            <xocs:ref-normalized-surname>ARKEMA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>525</xocs:ref-first-fp>
+            <xocs:ref-last-lp>532</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref3">
+            <xocs:ref-normalized-surname>ARPONEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1198</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1204</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref4">
+            <xocs:ref-normalized-surname>ASWANI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>81</xocs:ref-first-fp>
+            <xocs:ref-last-lp>102</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref5">
+            <xocs:ref-normalized-surname>BAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>794</xocs:ref-first-fp>
+            <xocs:ref-last-lp>800</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref6">
+            <xocs:ref-normalized-surname>BAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>194</xocs:ref-first-fp>
+            <xocs:ref-last-lp>202</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref7">
+            <xocs:ref-normalized-surname>BOLI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>131</xocs:ref-first-fp>
+            <xocs:ref-last-lp>139</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref8">
+            <xocs:ref-normalized-surname>BURKE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>REEFSRISKREVISITED</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref9">
+            <xocs:ref-normalized-surname>CHAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>59</xocs:ref-first-fp>
+            <xocs:ref-last-lp>68</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref10">
+            <xocs:ref-normalized-surname>CHEUNG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>193</xocs:ref-first-fp>
+            <xocs:ref-last-lp>210</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>W</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref11">
+            <xocs:ref-normalized-surname>CINNER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1035</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1045</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref12">
+            <xocs:ref-normalized-surname>CORALTRIANGLEINITIATIVECTISECRETARIAT</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-normalized-srctitle>REGIONALACTIONPLANACTION</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref13">
+            <xocs:ref-normalized-surname>CURTIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>821</xocs:ref-first-fp>
+            <xocs:ref-last-lp>830</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref14">
+            <xocs:ref-normalized-surname>DELCAMPO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>25</xocs:ref-first-fp>
+            <xocs:ref-last-lp>36</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref15">
+            <xocs:ref-normalized-surname>FERNANDES</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1733</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1744</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref16">
+            <xocs:ref-normalized-surname>FRIEDLANDER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1769</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1784</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref17">
+            <xocs:ref-normalized-surname>GRANTHAM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>184</xocs:ref-first-fp>
+            <xocs:ref-last-lp>194</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref18">
+            <xocs:ref-normalized-surname>GREEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>488</xocs:ref-first-fp>
+            <xocs:ref-last-lp>498</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref19">
+            <xocs:ref-normalized-surname>GREEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>143</xocs:ref-first-fp>
+            <xocs:ref-last-lp>159</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref20">
+            <xocs:ref-normalized-surname>HALPERN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>948</xocs:ref-first-fp>
+            <xocs:ref-last-lp>952</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref21">
+            <xocs:ref-normalized-surname>HESS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>TNCRAJAAMPATMARINEPROTECTEDAREAPERCEPTIONMONITORINGTRENDANALYSIS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref22">
+            <xocs:ref-normalized-surname>KATSANEVAKIS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>807</xocs:ref-first-fp>
+            <xocs:ref-last-lp>820</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref23">
+            <xocs:ref-normalized-surname>LARSEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2015</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref24">
+            <xocs:ref-normalized-surname>LEISHER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1005</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1011</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref25">
+            <xocs:ref-normalized-surname>LUBCHENCO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>S3</xocs:ref-first-fp>
+            <xocs:ref-last-lp>S5</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref26">
+            <xocs:ref-normalized-surname>MANGUBHAI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>2279</xocs:ref-first-fp>
+            <xocs:ref-last-lp>2295</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref27">
+            <xocs:ref-normalized-surname>MCCOOK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>18278</xocs:ref-first-fp>
+            <xocs:ref-last-lp>18285</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref28">
+            <xocs:ref-normalized-surname>MCLEOD</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>656</xocs:ref-first-fp>
+            <xocs:ref-last-lp>676</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref29">
+            <xocs:ref-normalized-surname>MCLEOD</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref30">
+            <xocs:ref-normalized-surname>MILLER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>948</xocs:ref-first-fp>
+            <xocs:ref-last-lp>957</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>T</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref31">
+            <xocs:ref-normalized-surname>MILLS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>418</xocs:ref-first-fp>
+            <xocs:ref-last-lp>429</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref32">
+            <xocs:ref-normalized-surname>MUHAJIR</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>MARINERESOURCEUSEMONITORINGINKOFIAUBOOISLANDSMARINEPROTECTEDAREARAJAAMPATWESTPAPUA20062011</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref33">
+            <xocs:ref-normalized-surname>MUHAJIR</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>P</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>MARINERESOURCEUSEMONITORINGINMISOOLMARINEPROTECTEDAREARAJAAMPATWESTPAPUANATURECONSERVANCYTECHNICALREPORT20062011</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref34">
+            <xocs:ref-normalized-surname>NAIDOO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>681</xocs:ref-first-fp>
+            <xocs:ref-last-lp>687</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref35">
+            <xocs:ref-normalized-surname>NEWTON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>655</xocs:ref-first-fp>
+            <xocs:ref-last-lp>658</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref37">
+            <xocs:ref-normalized-surname>PRESSEY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1340</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1345</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref38">
+            <xocs:ref-normalized-surname>PRESSEY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>583</xocs:ref-first-fp>
+            <xocs:ref-last-lp>592</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref39">
+            <xocs:ref-normalized-surname>RICHARDSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1191</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1202</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref40">
+            <xocs:ref-normalized-surname>STEPHANSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1236</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1248</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref41">
+            <xocs:ref-normalized-surname>STMARTIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>779</xocs:ref-first-fp>
+            <xocs:ref-last-lp>786</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref42">
+            <xocs:ref-normalized-surname>VERON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2009</xocs:ref-pub-year>
+            <xocs:ref-first-fp>91</xocs:ref-first-fp>
+            <xocs:ref-last-lp>100</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref43">
+            <xocs:ref-normalized-surname>WHITE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>87</xocs:ref-first-fp>
+            <xocs:ref-last-lp>106</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref44">
+            <xocs:ref-normalized-surname>WILSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2007</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1850</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1861</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="sref45">
+            <xocs:ref-normalized-surname>WORLDBANK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2004</xocs:ref-pub-year>
+            <xocs:ref-normalized-srctitle>SCORECARDASSESSPROGRESSINACHIEVINGMANAGEMENTEFFECTIVENESSGOALSFORMARINEPROTECTEDAREAS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>MANGUBHAIX2015X523</xocs:refkey3>
+         <xocs:refkey4lp>MANGUBHAIX2015X523X529</xocs:refkey4lp>
+         <xocs:refkey4ai>MANGUBHAIX2015X523XS</xocs:refkey4ai>
+         <xocs:refkey5>MANGUBHAIX2015X523X529XS</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+      </xocs:open-access>
+      <xocs:self-archiving>
+         <xocs:sa-start-date>2017-10-28T00:00:00Z</xocs:sa-start-date>
+         <xocs:sa-user-license>http://creativecommons.org/licenses/by-nc-nd/4.0/</xocs:sa-user-license>
+      </xocs:self-archiving>
+      <xocs:funding-list has-funding-info="1">
+         <xocs:funding-addon-generated-timestamp>2019-03-15T17:56:43.275Z</xocs:funding-addon-generated-timestamp>
+         <xocs:funding-addon-type>http://vtw.elsevier.com/data/voc/AddOnTypes/50.7/nlp</xocs:funding-addon-type>
+         <xocs:funding-source-document source-document-type="pii">S096456911530017X</xocs:funding-source-document>
+         <xocs:funding>
+            <xocs:funding-agency-matched-string>USAID</xocs:funding-agency-matched-string>
+            <xocs:funding-agency>United States Agency for International Development</xocs:funding-agency>
+            <xocs:funding-agency-id>http://data.elsevier.com/vocabulary/SciValFunders/100000200</xocs:funding-agency-id>
+            <xocs:funding-agency-country>http://sws.geonames.org/6252001/</xocs:funding-agency-country>
+         </xocs:funding>
+         <xocs:funding>
+            <xocs:funding-agency-matched-string>Walton Family Foundation , David and Lucile Packard Foundation</xocs:funding-agency-matched-string>
+            <xocs:funding-id>2007-31720</xocs:funding-id>
+            <xocs:funding-agency>David and Lucile Packard Foundation</xocs:funding-agency>
+            <xocs:funding-agency-id>http://data.elsevier.com/vocabulary/SciValFunders/100000008</xocs:funding-agency-id>
+            <xocs:funding-agency-country>http://sws.geonames.org/6252001/</xocs:funding-agency-country>
+         </xocs:funding>
+         <xocs:funding-text>Foremost we would like to acknowledge the role of village community organizers who led the collection of data and information that informed the MPA zonation process, as well as village, adat and religious leaders. This work could not have been possible without the support of staff from DKP, BBKSDA, TNC and CI. We thank V. Agostini, H. Grantham, M. Beck and H.P. Possingham for assisting with the application of decision support tools. We are grateful to R. Weeks for her inputs into this manuscript. This work would not have been possible without the funding support of Walton Family Foundation , David and Lucile Packard Foundation ( 2007-31720 ), USAID , and private donors. We dedicate this paper to T. C. Hitipeuw from Ambon, Indonesia who spent a large portion of her brief but inspirational life working for the conservation of Papua and its people.  Appendix A </xocs:funding-text>
+      </xocs:funding-list>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S0964-5691(15)30017-X</xocs:pii-formatted>
+         <xocs:pii-unformatted>S096456911530017X</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S096456911530017X</xocs:eid>
+         <xocs:doi>10.1016/j.ocecoaman.2015.08.018</xocs:doi>
+         <xocs:cid>271816</xocs:cid>
+         <xocs:timestamp>2023-04-28T05:38:02.020898Z</xocs:timestamp>
+         <xocs:cover-date-start>2015-11-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2015-11-30</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/MAIN/application/pdf/5b0e4b1b0570d2ff6894af3ab08715ef/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>756198</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>7</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S096456911530017X-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/PREVIEW/image/png/48ac947a0f0a7dcc2308213b8ec57300/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>55108</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr1/THUMBNAIL/image/gif/661e4868e99f3d38720562d12ec05413/gr1.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>16559</xocs:filesize>
+               <xocs:pixel-height>149</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr2.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr2/THUMBNAIL/image/gif/99ba8f3e057c814738363eebcb0049c6/gr2.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>17234</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>152</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr1/DOWNSAMPLED/image/jpeg/ba7e7c2bc7e1e5628186050117566290/gr1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>106424</xocs:filesize>
+               <xocs:pixel-height>547</xocs:pixel-height>
+               <xocs:pixel-width>802</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr2.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr2/DOWNSAMPLED/image/jpeg/a1f67724ad206a1ad341a9bf791bc2ce/gr2.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>99598</xocs:filesize>
+               <xocs:pixel-height>555</xocs:pixel-height>
+               <xocs:pixel-width>514</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr1_lrg.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr1/HIGHRES/image/jpeg/5db24a3d4fcc3c771b6b2053251e85cc/gr1_lrg.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1_lrg.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>642837</xocs:filesize>
+               <xocs:pixel-height>2422</xocs:pixel-height>
+               <xocs:pixel-width>3551</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-HIGH-RES</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-gr2_lrg.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/gr2/HIGHRES/image/jpeg/8206290759cb228b4ebefc2ef1f3469a/gr2_lrg.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2_lrg.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>570771</xocs:filesize>
+               <xocs:pixel-height>2461</xocs:pixel-height>
+               <xocs:pixel-width>2278</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-HIGH-RES</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S096456911530017X-mmc1.docx</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S096456911530017X/mmc1/MAIN/application/msword/d1895ce4e2c1d0c89999d68596752345/mmc1.docx</xocs:ucs-locator>
+               <xocs:file-basename>mmc1</xocs:file-basename>
+               <xocs:filename>mmc1.docx</xocs:filename>
+               <xocs:extension>docx</xocs:extension>
+               <xocs:filesize>21261</xocs:filesize>
+               <xocs:attachment-type>APPLICATION</xocs:attachment-type>
+            </xocs:attachment>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" docsubtype="fla" version="5.4" xml:lang="en">
+         <item-info>
+            <jid>OCMA</jid>
+            <aid>3780</aid>
+            <ce:pii>S0964-5691(15)30017-X</ce:pii>
+            <ce:doi>10.1016/j.ocecoaman.2015.08.018</ce:doi>
+            <ce:copyright type="full-transfer" year="2015">Elsevier Ltd</ce:copyright>
+         </item-info>
+         <ce:floats>
+            <ce:figure id="fig1">
+               <ce:label>Fig. 1</ce:label>
+               <ce:caption id="cap0010">
+                  <ce:simple-para id="fspara0010" view="all">Map of the Bird's Head Seascape showing the location of major towns, islands, and regency and marine protected area (MPA) boundaries. MPAs shown are: 1 = Kaimana, 2 = Sabuda Tataruga, 3 = Southeast Misool (343,200 ha), 4 = Kofiau and Boo Islands (170,000 ha), 5 = Dampier Strait (303,200 ha), 6 = Mayalibit Bay (53,100 ha), 7 = Kawe (155,000 ha), 8 = Ayau-Asia Islands (101,440 ha), 9 = Panjang Islands (previously West Waigeo), 10 = Abun, 11 = Padaido, 12 = Cendrawasih Bay. Sizes of MPAs are provided for those located within the Raja Ampat Regency.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr1"/>
+            </ce:figure>
+            <ce:figure id="fig2">
+               <ce:label>Fig. 2</ce:label>
+               <ce:caption id="cap0015">
+                  <ce:simple-para id="fspara0015" view="all">Steps taken in the Raja Ampat case study to incorporate socioeconomic objectives and criteria into MPA design.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr2"/>
+            </ce:figure>
+            <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="tbl1" frame="topbot" colsep="0" rowsep="0">
+               <ce:label>Table 1</ce:label>
+               <ce:caption id="cap0020">
+                  <ce:simple-para id="tspara0010" view="all">Socioeconomic objectives and criteria used to address objective 1 (to support and promote sustainable livelihoods and the sustainable growth that results in a healthy marine ecosystems and food security and increased public welfare) in the development of zoning plans for the Raja Ampat Marine Protected Area network. S = spatial dataset, NS = non-spatial dataset.</ce:simple-para>
+               </ce:caption>
+               <tgroup cols="4">
+                  <colspec colnum="1" colname="col1" colwidth="25*"/>
+                  <colspec colnum="2" colname="col2" colwidth="35*"/>
+                  <colspec colnum="3" colname="col3" colwidth="2*"/>
+                  <colspec colnum="4" colname="col4" colwidth="35*"/>
+                  <thead>
+                     <row rowsep="1" valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Criteria</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Data set</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S/NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">How it was incorporated in zoning</entry>
+                     </row>
+                  </thead>
+                  <tbody>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2">Allow for current and future multiple uses, including sustainable fishing, tourism, aquaculture, education and research.</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Identify a range of zones, their purpose and permitted uses</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="2">Design zone types to meet existing and potential future uses, address threats and align with community input and Indonesian law</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Identify existing and potential future uses in the MPA and surrounding area</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S/NS</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Identify threats and their relative impact</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S/NS</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="1">Incorporate government development plans, including land use zoning.</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Governance boundaries (Sub-districts)</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Used to ensure where possible, equity contributions from different sub-districts</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Regency and provincial spatial plans</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Reviewed draft Regency and Provincial spatial plans to ensure MPA zone types were compatible with spatial plan zones, and development plans</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3">Minimize negative impacts on existing local livelihoods.<br/>Maximizing opportunities for alternative incomes for local communities from sustainable uses.<br/>Minimize conflict among users</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Location and extent of all uses of land, reefs and ocean (e.g. towns, logging, plantation, agriculture, mangrove harvesting, pearl farms, resorts, artisanal fishing, industrial fishing, shipping lanes and other government or private infrastructure)</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Design zoning so it did not conflict with existing (sustainable) uses by prohibiting that activity or restricting access or use.</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Community development aspirations incorporated into the final zoning plan</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Design zoning so it did not restrict (sustainable) future uses identified by the community (e.g. options for future fisheries and tourism incorporated in zoning and regulations)</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Spatial and temporal patterns of existing marine resource use by local and ‘outsider’ fishers</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Targets set in zoning analysis to protect subsistence fisheries (in use zones) and minimize impacts to local fishers.<br/>Designing zoning to reduce the likelihood of outside fishers coming in to fish (e.g. large portions of the MPA designated as no-take and for traditional use only, and restricting fishing gear types used by outside fishers)</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">All current and potential future dive tourism sites mapped</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Targets set in zoning analysis to protect dive tourism sites (in no-take zones) and therefore avoid overlaps between conflicting uses</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="1">Support sustainable subsistence fisheries to improve food security in the medium- to long-term</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Gear type and target species documented for sustainable subsistence fisheries</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Zones designed to support subsistence (artisanal) fisheries<br/>Regulations developed on permitted and prohibited gear types</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Location and extent of subsistence (artisanal) fishing grounds mapped</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Targets set in decision support tool to protect subsistence fisheries (in use zones), and prioritize subsistence fishing grounds as identified by local communities.<br/>No-take zones located adjacent to zones allowing subsistence fishing to maximize benefits from spillover effects</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="1">Allow for artisanal commercial fisheries</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Gear type and target species documented for sustainable artisanal fisheries</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Regulations developed on permitted and prohibited gear types</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Location and extent of artisanal commercial fishing grounds mapped</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Targets set in decision support tool to protect small scale artisanal fisheries (in use zones), and prioritize artisanal fisheries identified by local communities (e.g. sea cucumber, Trochus)<br/>No-take zones located adjacent to zones allowing for small scale artisanal fishing to maximize benefits from spillover effects</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Give special consideration to species vulnerable to over-exploitation</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Spawning aggregation sites, turtle nesting beaches and shark nursery or aggregation sites mapped</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Targets set in decision support tool to protect key sites from threats</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="3">Maximize compliance with and ease of enforcement of zoning regulations</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Enabling factors identified (i.e. distance from enforcement resources to highly protected zones, location of villages with community patrols)</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Modify zoning plan to support compliance and enable cost and time efficient enforcement</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Identification of industry partners that could assist with enforcement or act as a deterrent.</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Placement of no-take zones in areas frequented by dive live aboard vessels, or near pearl farms with armed security</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Community awareness of and attitudes to MPAs, conservation, natural resources, fisheries laws, etc. gathered through repeated perception surveys</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Materials for community consultation tailored to address individual communities level of knowledge and issues</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Willingness of communities to contribute to conservation, gathered through repeated perception surveys</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Zoning plan designed to reduce conflict with communities not supportive of conservation</entry>
+                     </row>
+                  </tbody>
+               </tgroup>
+            </ce:table>
+            <ce:table xmlns="http://www.elsevier.com/xml/common/cals/dtd" id="tbl2" frame="topbot" colsep="0" rowsep="0">
+               <ce:label>Table 2</ce:label>
+               <ce:caption id="cap0025">
+                  <ce:simple-para id="tspara0015" view="all">Socioeconomic objectives and criteria used to address objective 2 (supply and preserve local knowledge, values and resource use systems (such as sasi) through the management of the MPA network) in the development of zoning plans for the Raja Ampat Marine Protected Area network. S = spatial dataset, NS = non-spatial dataset.</ce:simple-para>
+               </ce:caption>
+               <tgroup cols="4">
+                  <colspec colnum="1" colname="col1" colwidth="30*"/>
+                  <colspec colnum="2" colname="col2" colwidth="30*"/>
+                  <colspec colnum="3" colname="col3" colwidth="2*"/>
+                  <colspec colnum="4" colname="col4" colwidth="34*"/>
+                  <thead>
+                     <row rowsep="1" valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Criteria</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Data set</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S/NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">How it was incorporated in zoning</entry>
+                     </row>
+                  </thead>
+                  <tbody>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd" morerows="1">Incorporate traditional knowledge and conservation and sustainable fisheries practices</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Identify sasi species and rules for harvesting</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Development of zone definitions</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Location and extent of sasi areas mapped and ranked</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Areas allocated appropriate zone type<br/>Targets set in decision support tool to protect sasi areas (in ‘sasi’ zones),</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd"/>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Traditional knowledge of marine resources</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS/S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Knowledge used the guide consultations or map spatial and temporal patterns of key fish and invertebrate species</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Protect areas of cultural importance to communities</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Location and extent of areas of cultural significance (e.g. sacred sites)</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Areas placed in appropriate zone type, to protect these areas</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Recognize, respect and incorporate Papuan marine tenure and local communities' rights</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Maps of broadscale land and sea tenure and access rights obtained through focal group discussions and confirmed through resource use monitoring.</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Areas using by different villages identified, and used to inform the location and size of zones</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Ensure local resource owners remain central in decision-making processes.</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Communities developed their own zoning plan, based on local knowledge of their MPA</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">S</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Zoning solution from Marzone modified to align with proposed community zoning</entry>
+                     </row>
+                     <row valign="top">
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Ensure both costs and benefits from marine protected areas are fairly and equitably distributed between communities (to the greatest extent possible).</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Fine scale tenure boundaries and arrangements, obtained through focal group discussions and individual consultations</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">NS</entry>
+                        <entry xmlns="http://www.elsevier.com/xml/common/dtd">Through focus group discussions, boundaries of no-take zones reviewed, and adjusted around an understanding of fine scale tenure arrangements to take into account equity and loss of access at a finer level (e.g. between individuals, family, clans, etc.)</entry>
+                     </row>
+                  </tbody>
+               </tgroup>
+            </ce:table>
+         </ce:floats>
+         <head>
+            <ce:title id="title0010">Explicitly incorporating socioeconomic criteria and data into marine protected area zoning</ce:title>
+            <ce:author-group id="augrp0010">
+               <ce:author id="au1" orcid="0000-0002-4728-4421">
+                  <ce:given-name>Sangeeta</ce:given-name>
+                  <ce:surname>Mangubhai</ce:surname>
+                  <ce:cross-ref refid="cor1" id="crosref0010">
+                     <ce:sup loc="post">∗</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au2">
+                  <ce:given-name>Joanne R.</ce:given-name>
+                  <ce:surname>Wilson</ce:surname>
+                  <ce:cross-ref refid="fn1" id="crosref0015">
+                     <ce:sup loc="post">1</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au3">
+                  <ce:given-name>Lukas</ce:given-name>
+                  <ce:surname>Rumetna</ce:surname>
+                  
+               </ce:author>
+               <ce:author id="au4">
+                  <ce:given-name>Yohanes</ce:given-name>
+                  <ce:surname>Maturbongs</ce:surname>
+                  
+               </ce:author>
+               <ce:author id="au5">
+                  <ce:surname>Purwanto</ce:surname>
+                  
+               </ce:author>
+               <ce:affiliation id="aff1">
+                  <ce:textfn>The Nature Conservancy, Indonesia Marine Program, Jl. Sultan Hasanudin No. 31, Sorong 98414, West Papua, Indonesia</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>The Nature Conservancy, Indonesia Marine Program</sa:organization>
+                     <sa:address-line>Jl. Sultan Hasanudin No. 31</sa:address-line>
+                     <sa:city>Sorong</sa:city>
+                     <sa:state>West Papua</sa:state>
+                     <sa:postal-code>98414</sa:postal-code>
+                     <sa:country>Indonesia</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:correspondence id="cor1">
+                  <ce:label>∗</ce:label>
+                  <ce:text>Corresponding author. Wildlife Conservation Society, Fiji Country Program, 11 Ma'afu Street, Suva, Fiji.</ce:text>
+               </ce:correspondence>
+               <ce:footnote id="fn1">
+                  <ce:label>1</ce:label>
+                  <ce:note-para id="ntpara0010" view="all">Sea Solutions, PO Box 633, Sutherland, NSW 1499, Australia.</ce:note-para>
+               </ce:footnote>
+            </ce:author-group>
+            <ce:date-received day="13" month="12" year="2014"/>
+            <ce:date-revised day="22" month="8" year="2015"/>
+            <ce:date-accepted day="29" month="8" year="2015"/>
+            <ce:abstract xml:lang="en" id="abs0010" view="all" class="author"><ce:abstract-sec id="abssec0010" view="all">
+                  <ce:simple-para id="abspara0010" view="all">Addressing community needs or aspirations is critical for the success of marine protected areas (MPAs). However MPA design based on the results of systematic conservation planning tools alone does not fully represent important information on socioeconomic factors. This is because of the reliance of conservation planning tools on spatial data which is better suited to ecological rather than socioeconomic factors which are predominantly non-spatial. We present a case study from Raja Ampat in Indonesia, to demonstrate how we developed MPA zoning plans for six multiple use MPAs that encompass more than 1 million ha of the world's most diverse coral reef ecosystems. These were developed by combining analysis of ecological and spatial socioeconomic data using decision support tools (Marzone), and incorporation of non-spatial socioeconomic data from experts, stakeholders, and local communities. By explicitly including socioeconomic criteria and data into MPA zoning, the final zoning plans recognize community use and governance of resources, maximize equity and access to traditional fishing grounds, and better support long-term food security and livelihoods of local communities. These plans also met recommended guidelines for resilient MPA design and were supported by the community and MPA managers (i.e. Raja Ampat Regency and Indonesian National Government). This case study can act as a guide to other MPA managers and conservation practitioners to better incorporate socioeconomic considerations into MPA zoning plans and systematic marine conservation planning.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            
+            <ce:keywords xml:lang="en" id="kwrds0010" view="all" class="keyword">
+               <ce:section-title id="sectitle0020">Keywords</ce:section-title>
+               <ce:keyword id="kwrd0010">
+                  <ce:text>Tenure</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kwrd0015">
+                  <ce:text>Zones</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kwrd0020">
+                  <ce:text>Marine spatial planning</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kwrd0025">
+                  <ce:text>Conservation planning</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kwrd0030">
+                  <ce:text>Indonesia</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kwrd0035">
+                  <ce:text>Coral triangle</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="sec1" role="introduction" view="all">
+                  <ce:label>1</ce:label>
+                  <ce:section-title id="sectitle0025">Introduction</ce:section-title>
+                  <ce:para id="p0025" view="all">Overexploitation of coastal resources is causing irrevocable changes to the structure and function of our coasts and oceans (<ce:cross-refs refid="bib20 bib8" id="crosrefs0010">Halpern et al., 2008; Burke et al., 2011</ce:cross-refs>). Integrated forms of governance and management that incorporate ecological, economic, social and governance factors are essential to effectively resolve issues of unsustainable use.</ce:para>
+                  <ce:para id="p0030" view="all">Ecosystem based management (EBM) is an approach that includes humans and society as part of the ecosystem and therefore considers social, cultural, economic and ecological factors in the development of management solutions (<ce:cross-refs refid="bib2 bib13" id="crosrefs0015">Arkema et al., 2006; Curtin and Prellezo, 2010</ce:cross-refs>). Marine Protected Areas (MPAs) and MPA networks are important outcomes of an EBM approach to marine spatial planning (MSP) (<ce:cross-ref refid="bib22" id="crosref0020">Katsanevakis et al., 2011</ce:cross-ref>) and are one of the most cited management tools to conserve marine biodiversity, habitats and ecosystem services (<ce:cross-refs refid="bib25 bib27 bib19" id="crosrefs0020">Lubchenco et al., 2003; McCook et al., 2010; Green et al., 2014</ce:cross-refs>). MPAs are one of the key strategies for conservation and sustainable fisheries in the Coral Triangle (<ce:cross-ref refid="bib12" id="crosref0025">CTI Sectretariat, 2009</ce:cross-ref>). The Government of Indonesia has demonstrated its commitment to establishing a regional network of MPAs through its leadership in the Coral Triangle Initiative (<ce:inter-ref xlink:href="http://www.cti-secretariat.net/" id="intref0010" xlink:type="simple">http://www.cti-secretariat.net/</ce:inter-ref>).</ce:para>
+                  <ce:para id="p0035" view="all">However, in most parts of the Coral Triangle, the effectiveness of MPAs and MPA networks is low (<ce:cross-ref refid="bib43" id="crosref0030">White et al., 2014</ce:cross-ref>) due to a lack of local community or government awareness, support or capacity to enforce zones and regulations. Increasingly, managers and scientists are recognizing the importance of socioeconomic factors to the successful implementation of an MPA. Uses and activities in an MPA are usually regulated through a spatial plan known as an MPA zoning plan that identifies the location and definition of multiple zones (<ce:cross-refs refid="bib16 bib39 bib11 bib6" id="crosrefs0025">Friedlander et al., 2003; Richardson et al., 2006; Cinner, 2007; Ban et al., 2013</ce:cross-refs>). In particular the perceptions and aspirations of the beneficiaries of conservation and development must be recognized and incorporated into the final zoning plan. Existing novel approaches to incorporate socioeconomic factors into spatial planning include: integrating economic factors or costs (<ce:cross-refs refid="bib34 bib44 bib3" id="crosrefs0030">Naidoo et al., 2006; Wilson et al., 2007; Arponen et al., 2010</ce:cross-refs>); mapping traditional use and social assets (<ce:cross-refs refid="bib4 bib14" id="crosrefs0035">Aswani and Lauer, 2006; del Campo and Wali, 2007</ce:cross-refs>); integrating data on social institutions and governance structures (<ce:cross-refs refid="bib37 bib31" id="crosrefs0040">Pressey and Bottrill, 2008; Mills et al., 2013</ce:cross-refs>); and measuring social well-being indicators (<ce:cross-ref refid="bib40" id="crosref0035">Stephenson and Mascia, 2014</ce:cross-ref>).</ce:para>
+                  <ce:para id="p0040" view="all">Existing tools used to support the development of MPA zoning plans are designed to analyze spatial data by setting quantitative targets for representation. While these tools were originally designed to analyse biological and ecological factors, they are now being used to incorporate socioeconomic factors (e.g. <ce:cross-ref refid="bib17" id="crosref0040">Grantham et al., 2013</ce:cross-ref>). However, socioeconomic data are not always easily represented spatially (<ce:cross-refs refid="bib41 bib6" id="crosrefs0045">St. Martin and Hall-Arber, 2008; Ban et al., 2013</ce:cross-refs>) and concepts such as equity do not lend themselves to simple quantitative targets especially in hierarchical societies. In many cases of MPA zoning, socioeconomic factors are described in vague terms (e.g. minimize impact on livelihoods) (e.g. <ce:cross-ref refid="bib15" id="crosref0045">Fernandez et al., 2005</ce:cross-ref>). Social interests are more often treated as threats (<ce:cross-refs refid="bib38 bib40" id="crosrefs0050">Pressey et al., 2007; Stephanson and Mascia, 2014</ce:cross-refs>), rather than as specific objectives for MSP (<ce:cross-ref refid="bib15" id="crosref0050">Fernandez et al., 2005</ce:cross-ref>).</ce:para>
+                  <ce:para id="p0045" view="all">We found little published information on how to combine spatial and non-spatial data related to socioeconomic factors in the development of an MPA zoning plan.</ce:para>
+                  <ce:para id="p0050" view="all">We present a case study from Raja Ampat in Indonesia, to demonstrate how we developed MPA zoning plans for six multiple use MPAs that encompass &gt;1 million ha of the world's most diverse coral reef ecosystems using an EBM approach. We used ecological and spatial socioeconomic data in decision support tools for spatial planning (Marzone), and non-spatial socio-economic data from experts, stakeholders, and local communities to produce MPA zoning plans. These plans met recommended guidelines for resilient MPA design and were supported by the community and MPA managers (i.e. Raja Ampat Regency and Indonesian National Government). This case study can be used as a guide for other MPA managers and conservation practitioners to better incorporate socioeconomic considerations into MPA zoning plans and systematic marine conservation planning.</ce:para>
+                  <ce:section id="sec1.1" view="all">
+                     <ce:label>1.1</ce:label>
+                     <ce:section-title id="sectitle0030">Site description</ce:section-title>
+                     <ce:para id="p0055" view="all">The Raja Ampat Regency off the northwestern tip of West Papua in eastern Indonesia encompassing 4.5 million ha of ocean, islands and coral reefs is a global priority for conservation (<ce:cross-ref refid="bib26" id="crosref0055">Mangubhai et al., 2012</ce:cross-ref>). Sitting in the heart of the Coral Triangle, Raja Ampat has the highest diversity of corals and reef fish on the planet (<ce:cross-ref refid="bib42" id="crosref0060">Veron et al., 2009</ce:cross-ref>). These ecosystems support more than 45,000<ce:cross-ref refid="fn2" id="crosref0065">
+                           <ce:sup loc="post">2</ce:sup>
+                        </ce:cross-ref>
+                        <ce:footnote id="fn2">
+                           <ce:label>2</ce:label>
+                           <ce:note-para id="ntpara0015" view="all">2012 Census of residents, Raja Ampat Regency.</ce:note-para>
+                        </ce:footnote> people who are highly dependent on the health and abundance of natural resources for food and livelihoods (<ce:cross-ref refid="bib23" id="crosref0070">Larsen et al., 2015</ce:cross-ref>). This area is now an internationally renowned dive destination with potential to bring income to local communities through a regency dive tag system and small scale businesses associated with the tourism industry (<ce:cross-ref refid="bib26" id="crosref0075">Mangubhai et al., 2012</ce:cross-ref>).</ce:para>
+                     <ce:para id="p0060" view="all">In West Papua, tenure over both land and marine areas is supported by the 2001 Special Autonomy Law. Traditional natural resource management known as ‘sasi’ that sets restrictions on harvesting certain species at particular times and locations is still practiced (<ce:cross-refs refid="bib28 bib7" id="crosrefs0055">McLeod et al., 2009a; Boli et al., 2014</ce:cross-refs>). Despite the diversity and abundance of resources and these customary forms of management, West Papuans are among the poorest communities in Indonesia. This is driving strong pressure for rapid, large-scale development to reduce poverty in West Papua. However, West Papuan communities rely on subsistence fisheries as a key source of protein (<ce:cross-ref refid="bib23" id="crosref0080">Larsen et al., 2015</ce:cross-ref>). Therefore increasing exploitation of natural resources, both legal and illegal, and irresponsible development practices threaten the health of coastal ecosystems and local fisheries (<ce:cross-ref refid="bib26" id="crosref0085">Mangubhai et al., 2012</ce:cross-ref>) and the food security of local communities.</ce:para>
+                     <ce:para id="p0065" view="all">In 2006, local communities initiated the establishment of a network of six multiple use MPAs covering 1,185,940 ha of coral reefs and small islands (<ce:cross-ref refid="fig1" id="crosref0090">Fig. 1</ce:cross-ref>
+                        <ce:float-anchor refid="fig1"/>) and zoning plans were developed with the support of The Nature Conservancy and Conservation International. In Indonesia, decentralized governance means that regencies may legally establish protected areas under parliamentary decrees, as long as they do not conflict with national laws.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec2" role="case-study" view="all">
+                  <ce:label>2</ce:label>
+                  <ce:section-title id="sectitle0035">Incorporating socio-economic factors into MPA zoning – a case study</ce:section-title>
+                  <ce:para id="p0070" view="all">The process of incorporating socio-economic factors in the development of multiple use MPA zoning plans for the Raja Ampat MPA network involved 1) setting objectives for the MPA network and developing biological and socioeconomic MPA design criteria, 2) collation and collection of spatial (<ce:cross-ref refid="bib17" id="crosref0095">Grantham et al., 2013</ce:cross-ref>) and non-spatial data, 3) the development of zoning scenarios using a decision support tool Marzone (<ce:cross-ref refid="bib17" id="crosref0100">Grantham et al., 2013</ce:cross-ref>), 4) modification of zoning scenarios to take account of non-spatial socioeconomic data and 5) multiple reviews of draft zoning plans by stakeholders (<ce:cross-ref refid="fig2" id="crosref0105">Fig 2</ce:cross-ref>
+                     <ce:float-anchor refid="fig2"/>). Local government, local communities and other stakeholders provided input throughout this zoning process.</ce:para>
+                  <ce:section id="sec2.1" view="all">
+                     <ce:label>2.1</ce:label>
+                     <ce:section-title id="sectitle0040">Setting objectives and MPA design criteria</ce:section-title>
+                     <ce:para id="p0075" view="all">The development of biological objectives and criteria is detailed in <ce:cross-ref refid="bib17" id="crosref0110">Grantham et al. (2013)</ce:cross-ref>. Biological criteria took into account important biophysical characteristics of the region, as well as climate change-related resilience principles detailed in the scientific literature (<ce:cross-refs refid="bib29 bib18" id="crosrefs0060">McLeod et al., 2009b; Green et al., 2009</ce:cross-refs>).</ce:para>
+                     <ce:para id="p0080" view="all">Socioeconomic objectives for the MPA network were developed by government, communities and other stakeholders in Raja Ampat. The objectives are (i) support and promote sustainable livelihoods and the sustainable growth that results in a healthy marine ecosystems and food security and increased public welfare; and (ii) supply and preserve local knowledge, values and resource use systems (such as sasi) through the management of the MPA network.</ce:para>
+                     <ce:para id="p0085" view="all">We then developed 14 design criteria in consultation with local communities to meet these socio-economic objectives (<ce:cross-ref refid="tbl1" id="crosref0115">Table 1</ce:cross-ref>
+                        <ce:float-anchor refid="tbl1"/>
+                        <ce:float-anchor refid="tbl2"/>). These criteria had the same status as biological MPA design criteria (detailed in <ce:cross-ref refid="bib17" id="crosref0120">Grantham et al., 2013</ce:cross-ref>). For each socioeconomic criterion, stakeholders assessed whether it was critical for zoning, local support and engagement in implementation of the MPA. Meaning, if a criterion was not met or addressed adequately, stakeholder buy-in or support would not be forthcoming. For example, improved fisheries and greater food security were considered critical, as these are the main motivation for communities to protect or manage land and coastal waters. This was an important process for setting targets used in decision support tools (see below). Equally zoning criteria were designed to reinforce or strengthen local communities' rights to utilize and manage their natural resources (<ce:cross-ref refid="tbl2" id="crosref0125">Table 2</ce:cross-ref>).</ce:para>
+                  </ce:section>
+                  <ce:section id="sec2.2" view="all">
+                     <ce:label>2.2</ce:label>
+                     <ce:section-title id="sectitle0045">Collation and collection of spatial and non-spatial socioeconomic data</ce:section-title>
+                     <ce:para id="p0090" view="all">Once the socioeconomic criteria were agreed upon, we developed a list of the data sets needed to support the inclusion of these criteria in the final MPA network zoning design (<ce:cross-ref refid="tbl1" id="crosref0130">Table 1</ce:cross-ref>). Data and information that could be represented spatially (e.g. tenure boundaries) were termed spatial data while factors that could not be represented on a map were termed non-spatial data. Spatial and non-spatial data sets were obtained from field surveys of resource users (<ce:cross-refs refid="bib32 bib33 bib21 bib23 bib24" id="crosrefs0065">Muhajir et al., 2013a, b; Hess et al., 2011; Larsen et al., 2015; Leisher et al., 2012</ce:cross-refs>), interviews with households, government databases or documents and through interviews and workshops with stakeholders or appropriate community representatives. Data were housed in a GIS database developed specifically for Raja Ampat (<ce:cross-ref refid="bib17" id="crosref0135">Grantham et al., 2013</ce:cross-ref>).</ce:para>
+                     <ce:section id="sec2.2.1" view="all">
+                        <ce:label>2.2.1</ce:label>
+                        <ce:section-title id="sectitle0050">Spatial data</ce:section-title>
+                        <ce:para id="p0095" view="all">The three most important spatial socioeconomic datasets for zoning were land and sea tenure, subsistence and artisanal fishing grounds, and community designed zoning plans (<ce:cross-ref refid="tbl1" id="crosref0140">Table 1</ce:cross-ref>).</ce:para>
+                        <ce:para id="p0100" view="all">Understanding the nature and role of traditional tenure systems is fundamental in West Papua, and is often more important in the daily lives of local communities than provincial or national laws governing resource use. Land and sea tenure is not written into formal law, but passed on verbally from one generation to another with resource rights vested in individuals, families, clans or entire communities (<ce:cross-ref refid="bib28" id="crosref0145">McLeod et al., 2009a</ce:cross-ref>). We invested heavily in the mapping of traditional coastal and marine tenure through a series of focal group discussions, and identified areas with little conflict, or where protection could help reduce existing community conflicts.</ce:para>
+                        <ce:para id="p0105" view="all">Fisheries data from resource use surveys (<ce:cross-refs refid="bib32 bib33" id="crosrefs0070">Muhajir et al., 2013a, b</ce:cross-refs>) provided information on the spatial and temporal distribution of fishing type and effort, and the location and scale of illegal fishing activities (see detailed explanation in <ce:cross-ref refid="bib17" id="crosref0150">Grantham et al., 2013</ce:cross-ref>). It was also used to reconcile perceptions of resource use (<ce:cross-refs refid="bib21 bib24" id="crosrefs0075">Hess et al., 2011; Leisher et al., 2012</ce:cross-refs>) with actual resource use (<ce:cross-refs refid="bib32 bib33" id="crosrefs0080">Muhajir et al., 2013a, b</ce:cross-refs>), and ground-truth tenure arrangements.</ce:para>
+                        <ce:para id="p0110" view="all">Communities also developed their own versions of zoning plans based on discussions within villages on what might be suitable places for different zones (<ce:cross-ref refid="bib17" id="crosref0155">Grantham et al., 2013</ce:cross-ref>). The main zones that were considered were: (i) no-take, (ii) traditional use and sasi (where subsistence fisheries and traditional practices could occur), (iii) sustainable fisheries (where aquaculture and other commercial fisheries can be licensed), and (iv) transportation (mainly for demarking shipping lanes).</ce:para>
+                        <ce:para id="p0115" view="all">The visual display of socioeconomic data gathered through monitoring helped with discussions and negotiations for the placement and size of different zones with local communities, and enabled modifications of their early version of a zoning plan.</ce:para>
+                     </ce:section>
+                     <ce:section id="sec2.2.2" view="all">
+                        <ce:label>2.2.2</ce:label>
+                        <ce:section-title id="sectitle0055">Non-spatial data</ce:section-title>
+                        <ce:para id="p0120" view="all">We collected non-spatial data on community well-being (e.g. material assets, livelihood options, political empowerment, education, culture) as well as other factors (<ce:cross-ref refid="tbl1" id="crosref0160">Table 1</ce:cross-ref>) that might affect the support for the MPA and compliance with zones and regulations. Socioeconomic datasets that strongly influenced the MPA zoning process in Raja Ampat were equity, community perceptions, traditional knowledge and management practices, and enforcement.</ce:para>
+                     </ce:section>
+                  </ce:section>
+                  <ce:section id="sec2.3" view="all">
+                     <ce:label>2.3</ce:label>
+                     <ce:section-title id="sectitle0060">Decision support tools</ce:section-title>
+                     <ce:para id="p0125" view="all">
+                        <ce:cross-ref refid="bib17" id="crosref0165">Grantham et al. (2013)</ce:cross-ref> describes how we used the decision support tool Marzone to generate zoning scenarios for the Raja Ampat MPA network to meet multiple objectives based on biological, fisheries and spatial socioeconomic data. Briefly, we generated a series of zoning scenarios to identify areas important for biodiversity protection and for sustainable fishing, to achieve both biological and socioeconomic targets in MPA zoning design and taking into account community proposed zoning plans (<ce:cross-ref refid="bib17" id="crosref0170">Grantham et al., 2013</ce:cross-ref>). The zoning scenarios were reviewed by key stakeholders and local experts before being discussed and modified during community consultations.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec2.4" view="all">
+                     <ce:label>2.4</ce:label>
+                     <ce:section-title id="sectitle0065">Modification of zoning scenarios to take account of non-spatial data</ce:section-title>
+                     <ce:para id="p0130" view="all">Zoning scenarios produced by Marzone were modified with input from non-spatial data sets. Equity was particularly important in Raja Ampat where tenure rights occurred at the individual, family, clan, and/or village level, and differed across the regency. Focal group discussions focused on local tenure arrangements around areas proposed as no-take zones because this zone type restricts access to fishery resources and therefore has most influence on costs or benefits of zoning. Boundaries were then ‘fine-tuned’ to ensure costs and benefits were distributed equitably to the greatest extent possible.</ce:para>
+                     <ce:para id="p0135" view="all">Data collected during perception monitoring provided information on community attitudes towards protected areas, knowledge of the condition of natural resources, understanding of fisheries regulations, as well as changes in communities' reliance on marine resources for income (<ce:cross-refs refid="bib21 bib24" id="crosrefs0085">Hess et al., 2011; Leisher et al., 2012</ce:cross-refs>). Data collected on the ‘willingness to contribute’ to conservation and engage in the zoning process influenced the size and scale of community no-take zones. The level of commitment in turn influenced the amount of investment made to engage a village in zoning, and how best to tailor outreach strategies.</ce:para>
+                     <ce:para id="p0140" view="all">MPAs were delineated to align with customary tenure boundaries rather than solely administrative ones, in order to reinforce traditional tenure rights. A ‘traditional use and sasi zone’ was created to recognize traditional West Papuan practices of resource management, strengthen existing rights of local resource owners to manage their resources, and provide legal recognition of these rights. The inclusion of traditional management practices generated greater community buy-in on zoning plans and afforded an opportunity to revive cultural practices that had been lost or degraded due to a breakdown in community governance.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec2.5" view="all">
+                     <ce:label>2.5</ce:label>
+                     <ce:section-title id="sectitle0070">Multiple reviews of draft zoning plans by stakeholders</ce:section-title>
+                     <ce:para id="p0145" view="all">The zoning plans underwent numerous reviews with stakeholders, especially local communities with strong tenure rights over land and sea. Consultation occurred at all levels of the community to ensure there was understanding of the zoning plan, and consensus across groups (e.g. youth, women, religious leaders, traditional leaders, etc.), to ensure maximum compliance with the final plan. During these consultations efforts were made to include all forms of traditional management into the final management plans, and build real ownership of the final plan. At the same time, the Raja Ampat Department of Fisheries was consulted and kept informed of the zoning process. They provided input on the names and types of zones and the activities permitted or prohibited within different zone types, to ensure consistency with Indonesian law and across the Raja Ampat MPA network.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec3" view="all">
+                  <ce:label>3</ce:label>
+                  <ce:section-title id="sectitle0075">Formalising and implementing the MPA zoning plans</ce:section-title>
+                  <ce:para id="p0150" view="all">Once the government and communities agreed to the final zoning plans, a traditional ceremony was held at each of the six MPAs to symbolise their commitment to protecting and co-managing the MPA, sustainably. The final management plan for the Raja Ampat MPA network was gazetted in 2013 under a Raja Ampat Regency Decree. A single management plan for the MPA network supports management of the MPAs as an ecologically connected representative network.</ce:para>
+                  <ce:section id="sec3.1" view="all">
+                     <ce:label>3.1</ce:label>
+                     <ce:section-title id="sectitle0080">Community support for zoning</ce:section-title>
+                     <ce:para id="p0155" view="all">In the case of Raja Ampat, we found a growing body of evidence demonstrating community involvement in and support for their MPAs. Firstly, over 100 traditional management areas were declared by communities to improve invertebrate and fish populations inside MPAs. Secondly, public events held to declare zoning plans in six MPAs combined both traditional ceremonies and formal government procedures. These events symbolized both communities' and regency government's commitments to the MPAs and the adoption of zoning plans. Enforcement data showed communities within MPAs have a much higher compliance with fisheries regulations than outsiders (TNC, unpublished data). Thirdly, communities in some MPAs reinforced the zoning plan regulations by creating village regulations (<ce:italic>Peraturan Kampung</ce:italic>) that are recognized under Indonesian law. Village regulations can be enforced by traditional leaders and offenders can be prosecuted through the legal judicial system and/or the traditional system within villages.</ce:para>
+                  </ce:section>
+                  <ce:section id="sec3.2" view="all">
+                     <ce:label>3.2</ce:label>
+                     <ce:section-title id="sectitle0085">Measuring progress</ce:section-title>
+                     <ce:para id="p0160" view="all">The World Bank Scorecard was used to provide a rapid assessment technique to keep track of progress towards the establishment and implementation of the MPA network (<ce:cross-ref refid="bib45" id="crosref0175">World Bank, 2004</ce:cross-ref>). Secondly, a ‘traffic light system’ with 16 socioeconomic indicators was developed with MPA experts and social scientists to measure progress towards MPA socioeconomic objectives (Supplementary Information). Many of the indicators built upon existing long term monitoring programs that were designed to assess the impact of zoning e.g. measures of coral health and fish biomass in different zones. The results of these formal monitoring and evaluation frameworks were used to modify annual work plans and investments within individual MPAs.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="sec4" role="discussion" view="all">
+                  <ce:label>4</ce:label>
+                  <ce:section-title id="sectitle0090">Discussion</ce:section-title>
+                  <ce:para id="p0165" view="all">The critical influence of socioeconomic and cultural factors on the success of MPAs must be recognized. In order for conservation efforts to work, they need to support sustainable development aspirations of local people and their governments. The Raja Ampat case study demonstrates how to incorporate an EBM approach including non-spatial socioeconomic factors to MPA zoning.</ce:para>
+                  <ce:para id="p0170" view="all">There are a number of important differences in conservation planning between developed versus developing countries. There are differences in socioeconomic, cultural and legislative contexts, as well as differences in the way people/communities interact with, and are directly dependent on nature for basic life functions (<ce:cross-refs refid="bib1 bib5" id="crosrefs0090">Abrams et al., 2009; Ban et al., 2009</ce:cross-refs>). Rapid human growth and increased poverty in developing countries makes it imperative to consider how any management action to achieve conservation of natural resources will affect basic human needs and survival (<ce:cross-refs refid="bib9 bib1" id="crosrefs0095">Chan et al., 2007; Abrams et al., 2009</ce:cross-refs>). Conservation can often be in conflict with community or government development goals and aspirations, especially if local and national economies rely heavily on revenues generated by the harvesting and exploitation of natural resources (<ce:cross-refs refid="bib35 bib10" id="crosrefs0100">Newton et al., 2007; Cheung and Sumaila, 2008</ce:cross-refs>). Under these socioeconomic conditions utilitarian arguments for conservation fail to resonate with communities (<ce:cross-refs refid="bib9 bib30" id="crosrefs0105">Chan et al., 2007; Miller et al., 2011</ce:cross-refs>) and lead to lack of compliance with zoning and regulations.</ce:para>
+                  <ce:para id="p0175" view="all">In the case of Raja Ampat, socioeconomic considerations had a strong influence on the declaration of the MPA network and the design of the final zoning plans. Socioeconomic data improved spatial configurations of zones to achieve socioeconomic objectives, but also influenced the types of activities allowed in each zone. Through the consultation process the community came to understand the global importance of the regions biodiversity and the potenital for eco-tourism which improved their understanding of the tradeoffs as they suggested changes to the size, location and boundaries of zones in the MPA. Communities were generally more receptive to adjustments to zones once their primary socioeconomic criteria and considerations were addressed. This generated a greater sense of environmental stewardship and communities were then more open to identifying no take zones and adopting more sustainable harvesting practices. Similar findings were recorded in Roviana and Vonavona lagoons in New Georgia, Solomon Islands (<ce:cross-ref refid="bib4" id="crosref0180">Aswani and Lauer, 2006</ce:cross-ref>).</ce:para>
+                  <ce:para id="p0180" view="all">The case study from Raja Ampat demonstrates that an EBM approach to MPA zoning that takes into account social, cultural and economic will likely have more community buy in, and support during its implementation. The case study detailed in this paper can help guide managers and conservation practitioners incorporate socioeconomic factors into conservation planning.</ce:para>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment id="ack0010" view="all">
+               <ce:section-title id="sectitle0095">Acknowledgments</ce:section-title>
+               <ce:para id="p0185" view="all">Foremost we would like to acknowledge the role of village community organizers who led the collection of data and information that informed the MPA zonation process, as well as village, <ce:italic>adat</ce:italic> and religious leaders. This work could not have been possible without the support of staff from DKP, BBKSDA, TNC and CI. We thank V. Agostini, H. Grantham, M. Beck and H.P. Possingham for assisting with the application of decision support tools. We are grateful to R. Weeks for her inputs into this manuscript. This work would not have been possible without the funding support of <ce:grant-sponsor id="gs1" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">Walton Family Foundation</ce:grant-sponsor>, <ce:grant-sponsor id="gs2" sponsor-id="http://dx.doi.org/10.13039/100000008" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">David and Lucile Packard Foundation</ce:grant-sponsor> (<ce:grant-number refid="gs2">2007-31720</ce:grant-number>), <ce:grant-sponsor id="gs3" sponsor-id="http://dx.doi.org/10.13039/100000200" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">USAID</ce:grant-sponsor>, and private donors. We dedicate this paper to T. C. Hitipeuw from Ambon, Indonesia who spent a large portion of her brief but inspirational life working for the conservation of Papua and its people.</ce:para>
+            </ce:acknowledgment>
+            <ce:appendices view="all">
+               <ce:section id="appsec1" view="extended">
+                  <ce:label>Appendix A</ce:label>
+                  <ce:section-title id="sectitle0100">Supplementary data</ce:section-title>
+                  <ce:para id="p0190" view="all">The following is the supplementary data (Socioeconomic outcome indicators or ‘traffic lights’ developed for Raja Ampat MPA network) related to this article:<ce:display>
+                        <ce:e-component id="ec1">
+                           <ce:link locator="mmc1"/>
+                        </ce:e-component>
+                     </ce:display>
+                  </ce:para>
+               </ce:section>
+               <ce:section id="appsec2" view="compact-standard">
+                  <ce:label>Appendix A</ce:label>
+                  <ce:section-title id="sectitle0105">Supplementary data</ce:section-title>
+                  <ce:para id="p0195" view="all">Supplementary data (Socioeconomic outcome indicators or ‘traffic lights’ developed for Raja Ampat MPA network) related to this article can be found at <ce:inter-ref xlink:href="doi:10.1016/j.ocecoaman.2015.08.018" id="intref0015" xlink:type="simple">http://dx.doi.org/10.1016/j.ocecoaman.2015.08.018</ce:inter-ref>.</ce:para>
+               </ce:section>
+            </ce:appendices>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="cebib0010" view="all">
+               <ce:section-title id="sectitle0115">References</ce:section-title>
+               <ce:bibliography-sec id="cebibsec0010" view="all">
+                  <ce:bib-reference id="bib1">
+                     <ce:label>Abrams et al., 2009</ce:label>
+                     <sb:reference id="sref1">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.W.</ce:given-name>
+                                 <ce:surname>Abrams</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.D.</ce:given-name>
+                                 <ce:surname>Anwana</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Ormsby</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.B.K.</ce:given-name>
+                                 <ce:surname>Dovie</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Ajagbe</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Abrams</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Integrating top-down with bottom-up conservation policy in Africa</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>23</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>799</sb:first-page>
+                              <sb:last-page>804</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib2">
+                     <ce:label>Arkema et al., 2006</ce:label>
+                     <sb:reference id="sref2">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.K.</ce:given-name>
+                                 <ce:surname>Arkema</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.C.</ce:given-name>
+                                 <ce:surname>Abramson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.M.</ce:given-name>
+                                 <ce:surname>Dewsbury</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marine ecosystem-based management: from characterization to implementation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Front. Ecol. Environ.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>4</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>525</sb:first-page>
+                              <sb:last-page>532</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib3">
+                     <ce:label>Arponen et al., 2010</ce:label>
+                     <sb:reference id="sref3">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Arponen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Cabeza</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Eklund</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Kujala</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Costs of integrating economics and conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>25</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1198</sb:first-page>
+                              <sb:last-page>1204</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib4">
+                     <ce:label>Aswani and Lauer, 2006</ce:label>
+                     <sb:reference id="sref4">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Aswani</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Lauer</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Incorporating fishermen's local knowledge and behavior into geographical information systems (GIS) for designing marine protected areas in Oceania</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Hum. Organ.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>65</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>81</sb:first-page>
+                              <sb:last-page>102</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib5">
+                     <ce:label>Ban et al., 2009</ce:label>
+                     <sb:reference id="sref5">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.C.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.A.</ce:given-name>
+                                 <ce:surname>Hansen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Jones</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.C.J.</ce:given-name>
+                                 <ce:surname>Vincent</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Systematic marine conservation planning in data-poor regions: socioeconomic data is essential</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>33</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>794</sb:first-page>
+                              <sb:last-page>800</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib6">
+                     <ce:label>Ban et al., 2013</ce:label>
+                     <sb:reference id="sref6">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.C.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A social-ecological approach to conservation planning: embedding social considerations</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Front. Ecol. Environ.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>11</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>194</sb:first-page>
+                              <sb:last-page>202</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib7">
+                     <ce:label>Boli et al., 2014</ce:label>
+                     <sb:reference id="sref7">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Boli</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Yulianda</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Damar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Soedharma</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Kinseng</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Benefits of Sasi for conservation of marine resources in Raja Ampat, Papua</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Jurnal Manajamen Hutan Tropika J. Trop. For. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>131</sb:first-page>
+                              <sb:last-page>139</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib8">
+                     <ce:label>Burke et al., 2011</ce:label>
+                     <sb:reference id="sref8">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.M.</ce:given-name>
+                                 <ce:surname>Burke</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Reytar</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Spalding</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Perry</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Reefs at Risk Revisited</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2011</sb:date>
+                              <sb:publisher>
+                                 <sb:name>World Resources Institute</sb:name>
+                                 <sb:location>Washington D.C</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib9">
+                     <ce:label>Chan et al., 2007</ce:label>
+                     <sb:reference id="sref9">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.M.A.</ce:given-name>
+                                 <ce:surname>Chan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.M.</ce:given-name>
+                                 <ce:surname>Pringle</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Ranganathan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.L.</ce:given-name>
+                                 <ce:surname>Boggs</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.L.</ce:given-name>
+                                 <ce:surname>Chan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.R.</ce:given-name>
+                                 <ce:surname>Ehrlich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.K.</ce:given-name>
+                                 <ce:surname>Haff</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.E.</ce:given-name>
+                                 <ce:surname>Heller</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Al-Khafaji</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.P.</ce:given-name>
+                                 <ce:surname>MacMynowski</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>When agendas collide: human welfare and biological conservation</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>21</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>59</sb:first-page>
+                              <sb:last-page>68</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib10">
+                     <ce:label>Cheung and Sumaila, 2008</ce:label>
+                     <sb:reference id="sref10">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>W.W.L.</ce:given-name>
+                                 <ce:surname>Cheung</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>U.R.</ce:given-name>
+                                 <ce:surname>Sumaila</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Trade-offs between conservation and socio-economic objectives in managing a tropical marine ecosystem</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecol. Econ.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>66</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>193</sb:first-page>
+                              <sb:last-page>210</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib11">
+                     <ce:label>Cinner, 2007</ce:label>
+                     <sb:reference id="sref11">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Cinner</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing marine reserves to reflect local socioeconomic conditions: lessons from long-enduring customary management systems</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Coral Reefs</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>26</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1035</sb:first-page>
+                              <sb:last-page>1045</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib12">
+                     <ce:label>Coral Triangle Initiative (CTI) Secretariat, 2009</ce:label>
+                     <sb:reference id="sref12">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:surname>Coral Triangle Initiative (CTI) Secretariat</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Regional Action Plan of Action</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2009</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Interim Regional CTI Secretariat</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib13">
+                     <ce:label>Curtin and Prellezo, 2010</ce:label>
+                     <sb:reference id="sref13">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Curtin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Prellezo</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Understanding marine ecosystem based management: a literature review</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>34</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>821</sb:first-page>
+                              <sb:last-page>830</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib14">
+                     <ce:label>del Campo and Wali, 2007</ce:label>
+                     <sb:reference id="sref14">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>del Campo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Wali</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Applying asset mapping to protected area planning and management in the Cordillera Azul National Park, Peru</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ethnobot. Res. Appl.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>5</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>25</sb:first-page>
+                              <sb:last-page>36</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib15">
+                     <ce:label>Fernandes et al., 2005</ce:label>
+                     <sb:reference id="sref15">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Fernandes</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Establishing representative no-take areas in the Great Barrier Reef: large-scale implementation of theory on marine protected areas</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>19</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1733</sb:first-page>
+                              <sb:last-page>1744</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib16">
+                     <ce:label>Friedlander et al., 2003</ce:label>
+                     <sb:reference id="sref16">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Friedlander</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing effective marine protected areas in seaflower biosphere reserve, Colombia, based on biological and socioeconomic information</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>17</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1769</sb:first-page>
+                              <sb:last-page>1784</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib17">
+                     <ce:label>Grantham et al., 2013</ce:label>
+                     <sb:reference id="sref17">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.S.</ce:given-name>
+                                 <ce:surname>Grantham</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A comparison of zoning analyses to inform the planning of a marine protected area network in Raja Ampat, Indonesia</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>38</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>184</sb:first-page>
+                              <sb:last-page>194</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib18">
+                     <ce:label>Green et al., 2009</ce:label>
+                     <sb:reference id="sref18">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.L.</ce:given-name>
+                                 <ce:surname>Green</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing a resilient network of marine protected areas for Kimbe Bay, Papua New Guinea</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Oryx</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>43</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>488</sb:first-page>
+                              <sb:last-page>498</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib19">
+                     <ce:label>Green et al., 2014</ce:label>
+                     <sb:reference id="sref19">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.L.</ce:given-name>
+                                 <ce:surname>Green</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing marine reserves for fisheries management, biodiversity conservation and climate change</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Coast. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>42</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>143</sb:first-page>
+                              <sb:last-page>159</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib20">
+                     <ce:label>Halpern et al., 2008</ce:label>
+                     <sb:reference id="sref20">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B.S.</ce:given-name>
+                                 <ce:surname>Halpern</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A global map of human impact on marine ecosystems</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Science</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>319</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>948</sb:first-page>
+                              <sb:last-page>952</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib21">
+                     <ce:label>Hess et al., 2011</ce:label>
+                     <sb:reference id="sref21">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Hess</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.N.</ce:given-name>
+                                 <ce:surname>Larsen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Leisher</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>TNC Raja Ampat Marine Protected Area: Perception Monitoring Trend Analysis</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book class="report">
+                              <sb:date>2011</sb:date>
+                              <sb:publisher>
+                                 <sb:name>The Nature Conservancy</sb:name>
+                                 <sb:location>Bali</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>Report 4/11</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib22">
+                     <ce:label>Katsanevakis et al., 2011</ce:label>
+                     <sb:reference id="sref22">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Katsanevakis</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Ecosystem-based marine spatial management: review of concepts, policies, tools, and critical issues</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ocean Coast. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>54</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>807</sb:first-page>
+                              <sb:last-page>820</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib23">
+                     <ce:label>Larsen et al., in press</ce:label>
+                     <sb:reference id="sref23">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.N.</ce:given-name>
+                                 <ce:surname>Larsen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Leisher</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Mangubhai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Muljadi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.F.</ce:given-name>
+                                 <ce:surname>Tapilatu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Sanjayan</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Fisher perceptions in the heart of the Coral Triangle</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Indones. Coral Reefs</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>1</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2015</sb:date>
+                           </sb:issue>
+                        </sb:host>
+                        <sb:comment>(in press)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib24">
+                     <ce:label>Leisher et al., 2012</ce:label>
+                     <sb:reference id="sref24">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Leisher</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Mangubhai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Hess</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Widodo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Soekirman</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Tjoe</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Wawiyai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.N.</ce:given-name>
+                                 <ce:surname>Larsen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Rumetna</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Halim</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Measuring the benefits and costs of community education and outreach in marine protected areas</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>36</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1005</sb:first-page>
+                              <sb:last-page>1011</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib25">
+                     <ce:label>Lubchenco et al., 2003</ce:label>
+                     <sb:reference id="sref25">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Lubchenco</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Palumbu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Gaines</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Adelman</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Plugging a hole in the ocean: the merging science of marine reserves</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Ecol. Appl.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>13</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>S3</sb:first-page>
+                              <sb:last-page>S5</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib26">
+                     <ce:label>Mangubhai et al., 2012</ce:label>
+                     <sb:reference id="sref26">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Mangubhai</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Papua Bird's head seascape: emerging threats and challenges in the global center of marine biodiversity</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Pollut. Bull.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>64</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>2279</sb:first-page>
+                              <sb:last-page>2295</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib27">
+                     <ce:label>McCook et al., 2010</ce:label>
+                     <sb:reference id="sref27">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>McCook</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Adaptive management of the Great Barrier Reef: a globally significant demonstration of the benefits of networks of marine reserves</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Proc. Natl. Acad. Sci.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>107</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>18278</sb:first-page>
+                              <sb:last-page>18285</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib28">
+                     <ce:label>McLeod et al., 2009a</ce:label>
+                     <sb:reference id="sref28">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>McLeod</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.</ce:given-name>
+                                 <ce:surname>Szuster</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Salm</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Sasi and marine conservation in Raja Ampat, Indonesia</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Coast. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>37</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>656</sb:first-page>
+                              <sb:last-page>676</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib29">
+                     <ce:label>McLeod et al., 2009b</ce:label>
+                     <sb:reference id="sref29">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>McLeod</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Salm</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Green</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Almany</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing marine protected area networks to address the impacts of climate change</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Front. Ecol. Environ.</sb:maintitle>
+                                 </sb:title>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <ce:doi>10.1890/070211</ce:doi>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib30">
+                     <ce:label>Miller et al., 2011</ce:label>
+                     <sb:reference id="sref30">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>T.R.</ce:given-name>
+                                 <ce:surname>Miller</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.A.</ce:given-name>
+                                 <ce:surname>Minteer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.-C.</ce:given-name>
+                                 <ce:surname>Malan</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The new conservation debate: the view from practical ethics</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Biol. Conserv.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>144</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>948</sb:first-page>
+                              <sb:last-page>957</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib31">
+                     <ce:label>Mills et al., 2013</ce:label>
+                     <sb:reference id="sref31">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Mills</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.L.</ce:given-name>
+                                 <ce:surname>Pressey</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.C.</ce:given-name>
+                                 <ce:surname>Ban</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Foale</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Aswani</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.T.</ce:given-name>
+                                 <ce:surname>Knight</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Understanding characteristics that define the feasibility of conservation actions in a common pool marine resource governance system</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Lett.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>6</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>418</sb:first-page>
+                              <sb:last-page>429</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib32">
+                     <ce:label>Muhajir et al., 2013a</ce:label>
+                     <sb:reference id="sref32">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Purwanto</ce:given-name>
+                                 <ce:surname>Muhajir</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Mangubhai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Wilson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Ardiwijaya</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marine resource Use Monitoring in Kofiau and Boo Islands Marine Protected Area, Raja Ampat, West Papua. 2006-2011</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book class="report">
+                              <sb:date>2013</sb:date>
+                              <sb:publisher>
+                                 <sb:name>The Nature Conservancy</sb:name>
+                                 <sb:location>Bali</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>Report No. 3/12</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib33">
+                     <ce:label>Muhajir et al., 2013b</ce:label>
+                     <sb:reference id="sref33">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Purwanto</ce:given-name>
+                                 <ce:surname>Muhajir</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Mangubhai</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Wilson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Ardiwijaya</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marine resource Use Monitoring in Misool Marine Protected Area, Raja Ampat, West Papua. The Nature Conservancy, Technical Report 2006-2011</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book class="report">
+                              <sb:date>2013</sb:date>
+                              <sb:publisher>
+                                 <sb:name>The Nature Conservancy</sb:name>
+                                 <sb:location>Bali</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>Report No. 4/12</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib34">
+                     <ce:label>Naidoo et al., 2006</ce:label>
+                     <sb:reference id="sref34">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Naidoo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Balmford</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.J.</ce:given-name>
+                                 <ce:surname>Ferraro</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Polasky</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.H.</ce:given-name>
+                                 <ce:surname>Ricketts</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Rouget</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Integrating economic costs into conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Trends Ecol. Evol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>21</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>681</sb:first-page>
+                              <sb:last-page>687</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib35">
+                     <ce:label>Newton et al., 2007</ce:label>
+                     <sb:reference id="sref35">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Newton</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>I.M.</ce:given-name>
+                                 <ce:surname>Coˆté</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.M.</ce:given-name>
+                                 <ce:surname>Pilling</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Jennings</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.K.</ce:given-name>
+                                 <ce:surname>Dulvy</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Current and future sustainability of island coral reef fisheries</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Curr. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>17</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>655</sb:first-page>
+                              <sb:last-page>658</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib37">
+                     <ce:label>Pressey and Bottrill, 2008</ce:label>
+                     <sb:reference id="sref37">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.L.</ce:given-name>
+                                 <ce:surname>Pressey</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.C.</ce:given-name>
+                                 <ce:surname>Bottrill</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Opportunism, threats, and the evolution of systematic conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>22</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1340</sb:first-page>
+                              <sb:last-page>1345</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib38">
+                     <ce:label>Pressey et al., 2007</ce:label>
+                     <sb:reference id="sref38">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R.L.</ce:given-name>
+                                 <ce:surname>Pressey</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Cabeza</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.E.</ce:given-name>
+                                 <ce:surname>Watts</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.M.</ce:given-name>
+                                 <ce:surname>Cowling</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.A.</ce:given-name>
+                                 <ce:surname>Wilson</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Conservation planning in a changing world</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Trends Ecol. Evol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>22</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>583</sb:first-page>
+                              <sb:last-page>592</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib39">
+                     <ce:label>Richardson et al., 2006</ce:label>
+                     <sb:reference id="sref39">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.A.</ce:given-name>
+                                 <ce:surname>Richardson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Kaiser</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Edward-Jones</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Possingham</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Sensitivity of marine-reserve design to the spatial resolution of socioeconomic data</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1191</sb:first-page>
+                              <sb:last-page>1202</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib40">
+                     <ce:label>Stephanson and Mascia, 2014</ce:label>
+                     <sb:reference id="sref40">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Stephanson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Mascia</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Putting people on the map through an approach that integrates social data in conservation planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Conserv. Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>28</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1236</sb:first-page>
+                              <sb:last-page>1248</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib41">
+                     <ce:label>St. Martin and Hall-Arber, 2008</ce:label>
+                     <sb:reference id="sref41">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>St. Martin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Hall-Arber</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The missing layer: geo-technologies, communities, and implications for marine spatial planning</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mar. Policy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>32</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>779</sb:first-page>
+                              <sb:last-page>786</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib42">
+                     <ce:label>Veron et al., 2009</ce:label>
+                     <sb:reference id="sref42">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.E.N.</ce:given-name>
+                                 <ce:surname>Veron</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.M.</ce:given-name>
+                                 <ce:surname>Devantier</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Turak</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.L.</ce:given-name>
+                                 <ce:surname>Green</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Kininmonth</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Stafford-Smith</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Petersen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Delineating the coral Triangle</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Galaxea</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>11</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2009</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>91</sb:first-page>
+                              <sb:last-page>100</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib43">
+                     <ce:label>White et al., 2014</ce:label>
+                     <sb:reference id="sref43">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.T.</ce:given-name>
+                                 <ce:surname>White</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Marine protected areas in the Coral Triangle: process, issues, and options</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Coast. Manag.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>42</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>87</sb:first-page>
+                              <sb:last-page>106</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib44">
+                     <ce:label>Wilson et al., 2007</ce:label>
+                     <sb:reference id="sref44">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Wilson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Underwood</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.</ce:given-name>
+                                 <ce:surname>Morrison</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Klausmeyer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.</ce:given-name>
+                                 <ce:surname>Murdoch</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Conserving biodiversity efficiently: what to do, where, and when</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>PLoS Biol.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>5</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2007</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1850</sb:first-page>
+                              <sb:last-page>1861</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib45">
+                     <ce:label>World Bank, 2004</ce:label>
+                     <sb:reference id="sref45">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:surname>World Bank</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Score Card to Assess Progress in Achieving Management Effectiveness Goals for Marine Protected Areas</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2004</sb:date>
+                              <sb:publisher>
+                                 <sb:name>World Bank</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                        <sb:comment>Available from:</sb:comment>
+                        <sb:host>
+                           <sb:e-host>
+                              <ce:inter-ref xlink:href="http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/2005/07/14/000160016_20050714172301/Rendered/PDF/32938a10ScoreC1rogress200401public1.pdf" id="intref0020" xlink:type="simple">http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/2005/07/14/000160016_20050714172301/Rendered/PDF/32938a10ScoreC1rogress200401public1.pdf</ce:inter-ref>
+                           </sb:e-host>
+                        </sb:host>
+                        <sb:comment>(accessed July 2014)</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>
